@@ -188,7 +188,7 @@
 
     /* 요약 */
     html += '<div class="sum-band gold-frame">' +
-      '<div class="sb-k">한 문장으로</div>' +
+      '<div class="sb-k">한 줄 요약</div>' +
       '<p class="sb-line">' + pair.title + '. ' + clip(pair.need, 1) + '</p>' +
       '<div class="sb-3">' +
       '<div><b>타고난 힘</b><span>' + sunC.keyword + '</span></div>' +

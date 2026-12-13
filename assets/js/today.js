@@ -201,7 +201,7 @@
 
     var head = '<section class="sub-head stage"><div class="starfield" data-stars="36" data-stars-seed="today-head"></div><div class="wrap">' +
       '<div class="date">' + dateLabel + ' · ' + sun.glyph + ' ' + sun.ko + '</div>' +
-      '<h1>' + (profile.name ? greeting() + ', ' + esc(profile.name) + ' 님' : '오늘의 문장') + '</h1>' +
+      '<h1>' + (profile.name ? greeting() + ', ' + esc(profile.name) + ' 님' : '오늘의 운세') + '</h1>' +
       '</div></section>';
 
     var todayPanel =
@@ -278,7 +278,7 @@
       '</div>' +
       '<div class="phone-preview">' +
       '<div class="pp-top"><span>별담</span><span>오늘 07:30</span></div>' +
-      '<div class="pp-body"><b>' + (profile.name ? profile.name + ' 님, ' : '') + '오늘의 문장이 도착했어요</b>' +
+      '<div class="pp-body"><b>' + (profile.name ? profile.name + ' 님, ' : '') + '오늘의 운세가 도착했어요</b>' +
       '<p>' + line + '</p></div>' +
       '</div>' +
       '<p class="tiny" style="margin-top:12px;">알림 미리보기입니다. 실제 발송은 정식 오픈 후 시작됩니다.</p>';
