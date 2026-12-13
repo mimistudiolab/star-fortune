@@ -1104,11 +1104,7 @@ select { background-image: linear-gradient(45deg, transparent 50%, var(--muted) 
   .sparkle-layer .sp:nth-child(8) { left: 7%; top: 60%; }
   .art-frame { padding: 1.4px; }
   .hero-sheen { animation-duration: 12s; }
-  .sub-head::after {
-    right: -2%; top: 14%; width: 180px; height: 110px;
-    background-size: 26px 26px, 18px 18px, 14px 14px;
-    background-position: 10px 4px, 62px 58px, 128px 18px;
-  }
+  .sub-head::after { display: none; }
 }
 
 /* 움직임 줄이기 설정 존중 */
