@@ -85,8 +85,25 @@
     }).join('');
   }
 
-  function weekStrip(key, today) {
-    var dow = today.getDay();
+  /* 오늘의 처방 카드 */
+  function rxMini(now, r) {
+    var D = window.StarDeep;
+    if (!D) return '';
+    var rx = D.prescription(r, dateKey(now));
+    function row(kicker, text) {
+      return '<div class="rm-row"><i>✦</i><div><b>' + kicker + '</b><span>' + text + '</span></div></div>';
+    }
+    return '<div class="rx-mini gold-frame" style="margin-top:20px;">' +
+      '<div class="rm-head"><div class="starfield" data-stars="16" data-stars-seed="rx-mini"></div><span>Prescription · 오늘</span><b>오늘의 처방</b></div>' +
+      '<div class="rm-body">' +
+      row('오늘의 한 가지', rx.today.t + '. ' + rx.today.d) +
+      row('피할 말 · 바꿀 말', rx.word.bad + ' → ' + rx.word.better) +
+      row('좋은 시간대', rx.time.split('. ')[0] + '.') +
+      row('오늘 건넬 한마디', rx.phrase) +
+      '</div></div>';
+  }
+
+  function weekStrip(key, today) {    var dow = today.getDay();
     var monday = new Date(today.getTime());
     monday.setDate(today.getDate() - ((dow + 6) % 7));
     var cells = '';
@@ -182,7 +199,7 @@
     var dateLabel = now.getFullYear() + '년 ' + (now.getMonth() + 1) + '월 ' + now.getDate() + '일 ' +
       ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'][now.getDay()];
 
-    var head = '<section class="sub-head"><div class="wrap">' +
+    var head = '<section class="sub-head stage"><div class="starfield" data-stars="36" data-stars-seed="today-head"></div><div class="wrap">' +
       '<div class="date">' + dateLabel + ' · ' + sun.glyph + ' ' + sun.ko + '</div>' +
       '<h1>' + (profile.name ? greeting() + ', ' + esc(profile.name) + ' 님' : '오늘의 문장') + '</h1>' +
       '</div></section>';
@@ -198,8 +215,9 @@
       '<div class="time-card"><div class="tk">조심할 시간</div><div class="tv">' + fmtHour(times.caution[0]) + ' – ' + fmtHour(times.caution[1]) + '</div>' +
       '<p>중요한 대화나 큰 지출은 이 시간을 피하세요. 판단이 급해지기 쉬워요.</p></div>' +
       '</div>' +
+      rxMini(now, r) +
       '<div class="week-strip-wrap" style="margin-top:30px;">' +
-      '<div class="sec-title"><span class="n">이번 주</span><h3 style="font-size:19px;">요일별 흐름</h3>' +
+      '<div class="sec-title"><span class="n">이번 주</span><h3 style="font-size:20px;">요일별 흐름</h3>' +
       '<span class="tag">100점 기준</span></div>' +
       '<div class="week-strip">' + weekStrip(key, now) + '</div>' +
       '</div>';
@@ -265,10 +283,17 @@
       '</div>' +
       '<p class="tiny" style="margin-top:12px;">알림 미리보기입니다. 실제 발송은 정식 오픈 후 시작됩니다.</p>';
 
+    /* 상담 */
+    var counselPanel =
+      '<h3 style="font-size:27px;color:var(--navy);letter-spacing:.02em;">지금 고민으로 상담 받기</h3>' +
+      '<p class="small" style="margin-top:9px;">일·사업, 재물·계약, 관계, 마음 중 지금 걸리는 주제를 고르세요. 별자리 조합에 맞춰 지금 할 것과 하지 말 것, 30일 계획까지 정리해 드립니다.</p>' +
+      '<div class="counsel" id="counsel-today" style="margin-top:18px;"></div>';
+
     var tabs = [
       ['today', '오늘', todayPanel],
       ['week', '이번 주', weekPanel],
       ['month', '이번 달', monthPanel],
+      ['counsel', '상담', counselPanel],
       ['compat', '궁합', compatPanel],
       ['alerts', '알림', alertPanel]
     ];
@@ -299,13 +324,15 @@
     bindTabs();
     bindCompat(r, profile);
     bindAlerts();
+    if (member && window.ByeoldamStars) window.ByeoldamStars('today');
+    var cRoot = $('#counsel-today');
+    if (cRoot && window.ByeoldamCounsel) window.ByeoldamCounsel.mount(cRoot, r);
     $$('[data-open-checkout]').forEach(function (b) {
       b.addEventListener('click', function () { window.ByeoldamCheckout.open(); });
     });
   }
 
-  function alertRow(id, title, sub, on) {
-    return '<div class="alert-row"><div class="ar-l">' + title + '<small>' + sub + '</small></div>' +
+  function alertRow(id, title, sub, on) {    return '<div class="alert-row"><div class="ar-l">' + title + '<small>' + sub + '</small></div>' +
       '<label class="switch"><input type="checkbox" data-alert="' + id + '"' + (on ? ' checked' : '') + '>' +
       '<span class="sl"></span></label></div>';
   }
