@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>별담 · 생년월일 하나로 보는 오늘의 운세와 맞춤 처방</title>
-<meta name="description" content="생년월일과 출생 시간으로 태양·달·상승 별자리를 읽고, 매일의 운세와 주간·월간 리포트를 받아 보는 별자리 구독 서비스입니다.">
+<meta name="description" content="생년월일과 출생 시간으로 태양·달·상승 별자리를 읽고, 오늘의 운세와 주간·월간 리포트, 고민별 상담까지 한 번의 결제로 열어 보는 별자리 리포트 서비스입니다.">
 <meta name="theme-color" content="#070C1C">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="별담">
@@ -49,7 +49,7 @@
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="hero-glow" aria-hidden="true"></div>
     <div class="hero-scrim" aria-hidden="true"></div>
-    <div class="starfield" data-stars="64" data-stars-seed="hero"></div>
+    <div class="starfield" data-stars="64" data-stars-seed="hero" data-dust></div>
     <div class="sparkle-layer" aria-hidden="true">
       <span class="sp" style="--x:4%;--y:12%;--sz:24px;--d:.2s;--dur:5.4s"></span>
       <span class="sp sp-8" style="--x:41%;--y:6%;--sz:26px;--d:.9s;--dur:6.2s"></span>
@@ -67,6 +67,18 @@
       <span class="sp" style="--x:88%;--y:94%;--sz:18px;--d:.3s;--dur:5.8s"></span>
     </div>
     <div class="hero-sheen" aria-hidden="true"></div>
+    <div class="astro" data-astro aria-hidden="true"></div>
+    <div class="meteors" aria-hidden="true">
+      <i class="meteor" style="--x:86%;--y:-8%;--len:220px;--dur:8.4s;--delay:.8s;--dist:1050px"></i>
+      <i class="meteor" style="--x:64%;--y:2%;--len:170px;--dur:10.2s;--delay:3.4s;--dist:880px"></i>
+      <i class="meteor" style="--x:98%;--y:22%;--len:190px;--dur:11.6s;--delay:5.8s;--dist:980px"></i>
+      <i class="meteor" style="--x:72%;--y:-14%;--len:260px;--dur:12.4s;--delay:7.6s;--dist:1180px"></i>
+      <i class="meteor" style="--x:92%;--y:44%;--len:150px;--dur:9.8s;--delay:2.1s;--dist:820px"></i>
+      <i class="meteor" style="--x:54%;--y:-10%;--len:200px;--dur:13.2s;--delay:9.2s;--dist:940px"></i>
+      <i class="meteor" style="--x:62%;--y:-14%;--len:150px;--dur:7.2s;--delay:1.5s;--dist:430px"></i>
+      <i class="meteor" style="--x:44%;--y:-12%;--len:210px;--dur:12.5s;--delay:4.2s;--dist:780px"></i>
+      <i class="meteor" style="--x:30%;--y:-16%;--len:170px;--dur:9.4s;--delay:6.6s;--dist:620px"></i>
+    </div>
     <svg class="constel" style="right:4%;top:6%;width:300px;height:220px" viewBox="0 0 300 220" aria-hidden="true">
       <line x1="46" y1="168" x2="104" y2="118"/><line x1="104" y1="118" x2="162" y2="140"/>
       <line x1="162" y1="140" x2="222" y2="72"/><line x1="222" y1="72" x2="268" y2="104"/>
@@ -88,7 +100,7 @@
           <div><b>3분</b>리포트 작성</div>
           <div><b>행동 처방</b>오늘·이번 주</div>
           <div><b>맞춤 상담</b>고민별 리포트</div>
-          <div><b>월 4,900원</b>구독 요금</div>
+          <div><b>6,900원</b>1회 결제로 끝</div>
         </div>
       </div>
 
@@ -176,8 +188,12 @@
 
   <!-- 리포트 -->
   <section class="report is-empty stage" id="report" aria-live="polite">
-    <div class="starfield" data-stars="58" data-stars-seed="report-stage"></div>
+    <div class="starfield" data-stars="58" data-stars-seed="report-stage" data-dust></div>
     <div class="report-glow" aria-hidden="true"></div>
+    <div class="meteors" aria-hidden="true">
+      <i class="meteor" style="--x:88%;--y:-10%;--len:180px;--dur:12s;--delay:2.4s;--dist:900px"></i>
+      <i class="meteor" style="--x:46%;--y:-16%;--len:150px;--dur:15s;--delay:8s;--dist:760px"></i>
+    </div>
     <div class="sparkle-layer sparkle-report" aria-hidden="true">
       <span class="sp sp-8" style="--x:12%;--y:4%;--sz:26px;--d:.3s;--dur:6.4s"></span>
       <span class="sp" style="--x:49%;--y:2%;--sz:16px;--d:1.4s;--dur:5.6s"></span>
@@ -205,19 +221,19 @@
     </div>
   </section>
 
-  <!-- 구독 안내 -->
+  <!-- 결제하면 열리는 것 -->
   <section class="value" id="value">
     <div class="wrap">
       <div class="value-head">
-        <div class="kicker">구독하면 달라지는 것</div>
-        <h2>한 번 본 리포트로 끝내지 않습니다.</h2>
-        <p class="lede" style="margin-top:14px;">태어난 별은 변하지 않지만, 그 별이 오늘 어떤 자리에 있는지는 매일 달라집니다. 무료 리포트가 나를 설명하는 지도라면, 구독은 그 지도를 매일 펼쳐 보는 일이에요.</p>
+        <div class="kicker">결제하면 열리는 것</div>
+        <h2>한 번 열면, 다시 결제하지 않습니다.</h2>
+        <p class="lede" style="margin-top:14px;">태어난 별은 변하지 않지만, 그 별이 오늘 어떤 자리에 있는지는 매일 달라집니다. 무료 리포트가 나를 설명하는 지도라면, 한 번의 결제는 그 지도를 끝까지 펼쳐 보는 일이에요. 매달 빠져나가는 구독이 아니라 6,900원 한 번입니다.</p>
       </div>
       <div class="value-grid">
         <div class="value-card">
           <div class="vc-n">01</div>
-          <h4>매일 아침 오늘의 운세</h4>
-          <p>일·돈·관계·몸·마음 다섯 가지를 점수와 한 줄로 정리해 07:30에 보내 드려요.</p>
+          <h4>오늘의 운세</h4>
+          <p>일·돈·관계·몸·마음 다섯 가지를 점수와 한 줄로 정리했습니다. 아침에 열면 그날의 흐름이 바로 보여요.</p>
         </div>
         <div class="value-card">
           <div class="vc-n">02</div>
@@ -227,12 +243,12 @@
         <div class="value-card">
           <div class="vc-n">03</div>
           <h4>대인관계 궁합</h4>
-          <p>가족·연인·동료의 생년월일을 넣으면 관계의 결와 대화법을 알려 드려요.</p>
+          <p>가족·연인·동료의 생년월일을 넣으면 관계의 결과 대화법을 알려 드려요.</p>
         </div>
         <div class="value-card">
           <div class="vc-n">04</div>
-          <h4>행운 알림</h4>
-          <p>행운의 시간대, 피하면 좋은 시간, 오늘의 작은 미션을 알림으로 챙겨 드립니다.</p>
+          <h4>행운의 시간</h4>
+          <p>행운의 시간대, 피하면 좋은 시간, 오늘의 작은 미션까지 함께 챙겨 드립니다.</p>
         </div>
         <div class="value-card">
           <div class="vc-n">05</div>
@@ -243,41 +259,41 @@
     </div>
   </section>
 
-  <!-- 요금제 -->
+  <!-- 요금제 · 1회 단건 결제 -->
   <section class="plan" id="plan">
     <div class="wrap">
       <div class="kicker">요금제</div>
-      <h2 style="font-size:clamp(29px,3.6vw,41px);color:var(--navy);margin-top:12px;">한 달 커피 한 잔 값</h2>
+      <h2 style="font-size:clamp(29px,3.6vw,41px);color:var(--navy);margin-top:12px;">한 번 결제하고, 계속 보세요</h2>
       <div class="plan-grid">
         <div class="plan-main gold-frame">
           <div class="starfield" data-stars="26" data-stars-seed="plan"></div>
-          <div class="p-k">Monthly Membership</div>
-          <h3>별담 멤버십</h3>
-          <p style="font-size:14.5px;color:rgba(244,236,220,.72);margin:0;">매일의 운세부터 월간 리포트까지, 한 번의 구독으로 모두 받습니다.</p>
-          <div class="price"><b>4,900</b><span>원 / 월 (부가세 포함)</span></div>
-          <p style="font-size:13px;color:rgba(244,236,220,.55);margin:0;">첫 달은 무료로 시작하고, 다음 달부터 결제됩니다.</p>
+          <div class="p-k">One-time Payment</div>
+          <h3>별담 전체 리포트</h3>
+          <p style="font-size:14.5px;color:rgba(244,236,220,.72);margin:0;">오늘의 운세부터 월간 리포트, 올해의 흐름과 맞춤 상담까지. 결제는 한 번만 합니다.</p>
+          <div class="price"><b>6,900</b><span>원 · 1회 결제 (부가세 포함)</span></div>
+          <p style="font-size:13px;color:rgba(244,236,220,.55);margin:0;">자동결제·정기결제 없음. 다음 달에 다시 청구되지 않습니다.</p>
           <ul>
-            <li><i>✦</i>매일 오늘의 운세 · 행운의 시간 알림</li>
-            <li><i>✦</i>주간 리포트 4회 · 월간 리포트 1회</li>
-            <li><i>✦</i>대인관계 궁합 무제한</li>
+            <li><i>✦</i>오늘의 운세 · 행운의 시간 · 오늘의 처방</li>
+            <li><i>✦</i>이번 주 흐름 · 이번 달 리포트</li>
+            <li><i>✦</i>대인관계 궁합</li>
             <li><i>✦</i>올해의 흐름과 달·상승 별자리 심화 해석</li>
             <li><i>✦</i>고민별 맞춤 상담과 30일 실행 계획</li>
-            <li><i>✦</i>언제든 해지, 다음 결제일부터 청구 없음</li>
+            <li><i>✦</i>한 번 결제로 기간 제한 없이 열람</li>
           </ul>
-          <button class="btn gold block" type="button" data-open-checkout>월 4,900원으로 시작하기</button>
+          <button class="btn gold block" type="button" data-open-checkout>6,900원 결제하고 열기</button>
         </div>
         <div class="plan-side">
           <div class="box">
-            <h4>결제와 해지</h4>
-            <p>카드 정기결제로 진행되며, 마이페이지에서 언제든 해지할 수 있습니다. 해지하시면 다음 결제일부터 청구되지 않고, 남은 기간까지는 그대로 이용하실 수 있어요.</p>
+            <h4>결제</h4>
+            <p>카드 또는 계좌 간편결제로 6,900원을 한 번 결제합니다. 결제가 끝나면 전체 리포트가 바로 열리고, 다음 달에 다시 청구되지 않습니다.</p>
           </div>
           <div class="box">
             <h4>환불</h4>
-            <p>결제일로부터 7일 안에 한 번도 유료 리포트를 열지 않으셨다면 전액 환불해 드립니다. 그 이후에는 남은 기간을 일할 계산해 환불합니다.</p>
+            <p>결제일로부터 7일 안에 유료 리포트를 한 번도 열지 않으셨다면 전액 환불해 드립니다. 열람한 뒤에는 콘텐츠 특성상 환불이 어렵습니다.</p>
           </div>
           <div class="box">
             <h4>지금은 체험 기간</h4>
-            <p>정식 결제를 열기 전까지는 체험용 화면으로 구독 흐름을 미리 보실 수 있습니다. 실제 금액은 청구되지 않습니다.</p>
+            <p>정식 결제를 열기 전까지는 체험용 화면으로 결제 흐름을 미리 보실 수 있습니다. 실제 금액은 청구되지 않습니다.</p>
           </div>
         </div>
       </div>
@@ -299,11 +315,15 @@
       </div>
       <div class="faq-item">
         <h4>생년월일 정보는 어디에 저장되나요?</h4>
-        <p>지금은 서버로 보내지 않고 이 기기의 브라우저에만 저장합니다. 구독을 시작하시면 리포트 발송을 위해 필요한 최소 정보만 안전하게 보관하며, 자세한 내용은 개인정보처리방침에 적어 두었습니다.</p>
+        <p>지금은 서버로 보내지 않고 이 기기의 브라우저에만 저장합니다. 결제를 하시면 결제 처리에 필요한 최소 정보만 안전하게 보관하며, 자세한 내용은 개인정보처리방침에 적어 두었습니다.</p>
       </div>
       <div class="faq-item">
-        <h4>구독을 해지하면 리포트가 사라지나요?</h4>
-        <p>아니요. 이미 받은 리포트는 남은 기간까지 그대로 보실 수 있고, 해지 후에도 무료 리포트는 계속 이용하실 수 있습니다.</p>
+        <h4>한 번 결제하면 얼마나 볼 수 있나요?</h4>
+        <p>기간 제한 없이 열람하실 수 있습니다. 매달 결제되는 구독이 아니라 6,900원 1회 결제이고, 다음 달에 다시 청구되지 않습니다.</p>
+      </div>
+      <div class="faq-item">
+        <h4>자동결제나 정기결제가 되나요?</h4>
+        <p>아니요. 별담은 1회 단건 결제만 있습니다. 카드나 계좌에서 매달 빠져나가는 자동결제·정기결제는 없습니다.</p>
       </div>
       <div class="faq-item">
         <h4>상담과 처방은 어떻게 다른가요?</h4>
@@ -333,7 +353,11 @@
       </div>
       <div>
         <h5>사업자 정보</h5>
-        <p>상호 건강환경연구소<br>사업자등록번호 651-18-01253<br>서비스 별담 · 기획·운영 미미스튜디오랩<br>고객문의 평일 10:00~18:00 (앱 채팅)</p>
+        <p>상호 건강환경연구소 · 대표자 백은미<br>
+        사업자등록번호 651-18-01253<br>
+        통신판매업 신고번호 20261208-40326481<br>
+        사업장 주소 서울특별시 서초구 서리풀2길 7, 4층 402호 (서초동, 더클래식)<br>
+        고객문의 <a class="foot-mail" href="mailto:jenifersu00@gmail.com">jenifersu00@gmail.com</a> · 평일 10:00~18:00</p>
       </div>
     </div>
     <div class="foot-legal">
@@ -350,35 +374,35 @@
     <div class="steps"><span class="on" data-step-dot="1"></span><span data-step-dot="2"></span><span data-step-dot="3"></span></div>
 
     <div data-step="1">
-      <h3 id="checkout-title">별담 멤버십 시작하기</h3>
-      <p class="m-sub">첫 달 무료, 다음 달부터 월 4,900원이 결제됩니다.</p>
-      <div class="sum-row"><span>별담 멤버십 (월)</span><b>4,900원</b></div>
-      <div class="sum-row"><span>이번 달</span><b>0원</b></div>
-      <div class="sum-row total"><span>오늘 결제 금액</span><b>0원</b></div>
-      <div class="notice"><b>체험용 화면입니다.</b> 정식 결제를 열기 전까지는 카드 정보를 받지 않고, 결제 흐름만 미리 보여 드립니다. 실제 금액은 청구되지 않습니다.</div>
+      <h3 id="checkout-title">별담 전체 리포트 열기</h3>
+      <p class="m-sub">6,900원을 한 번 결제하면 전체 리포트가 열립니다. 자동결제는 없습니다.</p>
+      <div class="sum-row"><span>별담 전체 리포트 (1회)</span><b>6,900원</b></div>
+      <div class="sum-row"><span>결제 방식</span><b>1회 결제</b></div>
+      <div class="sum-row total"><span>결제 금액</span><b>6,900원</b></div>
+      <div class="notice"><b>체험용 화면입니다.</b> 정식 결제를 열기 전까지는 카드 정보를 받지 않고, 결제 흐름만 미리 보여 드립니다. 실제 금액은 청구되지 않습니다. 정식 결제에서도 1회만 결제되고 매달 청구되지 않습니다.</div>
       <button class="btn block" type="button" data-go-step="2">결제 수단 선택하기</button>
     </div>
 
     <div data-step="2" hidden>
       <h3>결제 수단</h3>
-      <p class="m-sub">매달 같은 날 자동으로 결제됩니다.</p>
+      <p class="m-sub">6,900원을 한 번 결제합니다. 자동결제되지 않습니다.</p>
       <div class="pay-methods" role="radiogroup" aria-label="결제 수단">
         <div class="pay-method sel" role="radio" aria-checked="true" tabindex="0" data-pay="card">
-          <span class="dot"></span><span>신용·체크카드</span><span style="margin-left:auto;font-size:12.5px;color:var(--muted)">정기결제</span>
+          <span class="dot"></span><span>신용·체크카드</span><span style="margin-left:auto;font-size:12.5px;color:var(--muted)">1회 결제</span>
         </div>
         <div class="pay-method" role="radio" aria-checked="false" tabindex="0" data-pay="bank">
-          <span class="dot"></span><span>계좌 간편결제</span><span style="margin-left:auto;font-size:12.5px;color:var(--muted)">정기결제</span>
+          <span class="dot"></span><span>계좌 간편결제</span><span style="margin-left:auto;font-size:12.5px;color:var(--muted)">1회 결제</span>
         </div>
       </div>
-      <label class="consent"><input type="checkbox" id="agree-all"><span>이용약관, 개인정보처리방침, 정기결제 조건을 확인했고 이에 동의합니다.</span></label>
-      <button class="btn gold block" type="button" data-pay-submit>동의하고 시작하기</button>
-      <p class="tiny center" style="margin-top:12px;">다음 단계에서 결제창이 열립니다. 체험 기간에는 결제창이 열리지 않고 바로 완료 처리됩니다.</p>
+      <label class="consent"><input type="checkbox" id="agree-all"><span>이용약관, 개인정보처리방침과 결제 조건(6,900원 1회 결제 · 자동결제 없음)을 확인했고 이에 동의합니다.</span></label>
+      <button class="btn gold block" type="button" data-pay-submit>동의하고 결제하기</button>
+      <p class="tiny center" style="margin-top:12px;">정식 결제에서는 여기서 결제창이 열립니다. 체험 기간에는 결제창 없이 완료 처리됩니다.</p>
     </div>
 
     <div data-step="3" hidden>
       <div class="done-mark">✦</div>
-      <h3 class="center">멤버십이 시작되었습니다</h3>
-      <p class="m-sub center">내일 아침 07:30에 첫 운세가 도착합니다.</p>
+      <h3 class="center">결제가 완료되었습니다</h3>
+      <p class="m-sub center">전체 리포트가 열렸습니다. 지금 바로 오늘의 운세와 맞춤 상담을 보실 수 있어요.</p>
       <div class="receipt" id="receipt-box"></div>
       <a class="btn block" href="today.html">오늘의 운세 보러 가기</a>
       <button class="btn ghost block" type="button" data-close-modal style="margin-top:10px;">닫기</button>
@@ -393,6 +417,7 @@
 <script src="assets/js/content-daily.js"></script>
 <script src="assets/js/content-deep.js"></script>
 <script src="assets/js/stars.js"></script>
+<script src="assets/js/motion.js"></script>
 <script src="assets/js/counsel.js"></script>
 <script src="assets/js/report.js"></script>
 <script src="assets/js/subscribe.js"></script>

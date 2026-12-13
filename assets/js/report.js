@@ -291,7 +291,7 @@
       '<div class="counsel" id="counsel"></div>' +
       '</section>';
 
-    /* 10 올해의 흐름 (멤버십) */
+    /* 10 올해의 흐름 (1회 결제 후 열람) */
     var yearText = '<p>2026년, 목성은 ' + A.SIGNS[r.jupiter].ko + '에, 토성은 ' + A.SIGNS[r.saturn].ko + '에 머뭅니다. ' +
       '당신의 태양 별자리 기준으로 목성은 ' + r.jupiterHouse + '번째 자리, 토성은 ' + r.saturnHouse + '번째 자리예요.</p>' +
       '<p><b>넓어지는 곳</b> · ' + S.JUPITER[r.jupiterHouse] + '</p>' +
@@ -303,12 +303,12 @@
       ' 나타납니다. 상대가 알아차리기 어려운 방식이라는 점을 기억해 두면 관계가 한결 수월해져요.</p>';
 
     html += '<section><div class="sec-title"><span class="n">10</span><h3>올해의 흐름과 매일의 편지</h3>' +
-      '<span class="tag">' + (isMember() ? '멤버십 회원' : '멤버십 전용') + '</span></div>';
+      '<span class="tag">' + (isMember() ? '열람 중' : '1회 결제 후 열람') + '</span></div>';
 
     var inner = '<h4 style="font-family:var(--sans);font-size:17px;color:var(--navy);margin:0 0 10px;">올해의 흐름</h4>' + yearText +
       '<h4 style="font-family:var(--sans);font-size:17px;color:var(--navy);margin:26px 0 10px;">달이 보내는 신호</h4>' + deepMoon +
-      '<h4 style="font-family:var(--sans);font-size:17px;color:var(--navy);margin:26px 0 10px;">매일 아침 도착하는 것</h4>' +
-      '<p>오늘의 운세 다섯 가지 점수, 행운의 시간과 피할 시간, 오늘의 작은 미션, 그리고 한 주를 정리하는 편지까지 매일 보내 드립니다.</p>' +
+      '<h4 style="font-family:var(--sans);font-size:17px;color:var(--navy);margin:26px 0 10px;">매일 열어 보는 것</h4>' +
+      '<p>오늘의 운세 다섯 가지 점수, 행운의 시간과 피할 시간, 오늘의 작은 미션, 그리고 한 주를 정리하는 편지까지 담았습니다. 보고 싶은 날 언제든 열어 보세요.</p>' +
       '<p style="margin-top:14px;"><a class="btn ghost" href="today.html" style="padding:12px 22px;font-size:15.5px;">오늘의 운세 열기</a></p>';
 
     if (isMember()) {
@@ -316,10 +316,10 @@
     } else {
       html += '<div class="locked"><div class="locked-body">' + inner + '</div>' +
         '<div class="lock-card">' +
-        '<div class="lk-k">Membership</div>' +
-        '<h4>여기서부터는 멤버십입니다</h4>' +
-        '<p>올해의 흐름과 매일의 운세, 궁합까지 월 4,900원으로 이어서 보실 수 있어요. 첫 달은 무료입니다.</p>' +
-        '<button class="btn gold block" type="button" data-open-checkout>구독하고 이어 보기</button>' +
+        '<div class="lk-k">One-time Payment</div>' +
+        '<h4>여기서부터는 전체 리포트입니다</h4>' +
+        '<p>올해의 흐름과 오늘의 운세, 궁합과 맞춤 상담까지 6,900원 1회 결제로 모두 열립니다. 자동결제는 없습니다.</p>' +
+        '<button class="btn gold block" type="button" data-open-checkout>6,900원 결제하고 열기</button>' +
         '</div></div>';
     }
     html += '</section>';

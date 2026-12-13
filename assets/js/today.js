@@ -1,5 +1,5 @@
 /* ============================================================
-   별담 — 구독자 화면: 오늘 · 이번 주 · 이번 달 · 궁합 · 알림
+   별담 — 오늘 화면: 오늘 · 이번 주 · 이번 달 · 상담 · 궁합 · 알림
    ============================================================ */
 (function () {
   'use strict';
@@ -199,7 +199,8 @@
     var dateLabel = now.getFullYear() + '년 ' + (now.getMonth() + 1) + '월 ' + now.getDate() + '일 ' +
       ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'][now.getDay()];
 
-    var head = '<section class="sub-head stage"><div class="starfield" data-stars="36" data-stars-seed="today-head"></div><div class="wrap">' +
+    var head = '<section class="sub-head stage"><div class="starfield" data-stars="36" data-stars-seed="today-head" data-dust></div>' +
+      '<div class="astro" data-astro aria-hidden="true"></div><div class="wrap">' +
       '<div class="date">' + dateLabel + ' · ' + sun.glyph + ' ' + sun.ko + '</div>' +
       '<h1>' + (profile.name ? greeting() + ', ' + esc(profile.name) + ' 님' : '오늘의 운세') + '</h1>' +
       '</div></section>';
@@ -312,19 +313,20 @@
       body = head + '<section class="wrap" style="padding-bottom:60px;">' +
         '<div class="guest-lock"><div class="blur">' + tabBar + panels + '</div>' +
         '<div class="gl-card">' +
-        '<div class="kicker" style="font-size:11px;">Membership</div>' +
-        '<h3 style="font-size:22px;color:var(--navy);margin:8px 0 6px;">오늘의 운세는 멤버십 회원에게 열립니다</h3>' +
-        '<p class="small" style="margin-bottom:16px;">매일 아침 도착하는 한 줄, 행운의 시간, 주간·월간 리포트와 궁합까지 월 4,900원으로 이용하실 수 있어요. 첫 달은 무료입니다.</p>' +
-        '<button class="btn gold block" type="button" data-open-checkout>월 4,900원으로 시작하기</button>' +
+        '<div class="kicker" style="font-size:11px;">One-time Payment</div>' +
+        '<h3 style="font-size:22px;color:var(--navy);margin:8px 0 6px;">오늘의 운세는 전체 리포트를 연 분께 열립니다</h3>' +
+        '<p class="small" style="margin-bottom:16px;">한 번 결제(6,900원)로 오늘의 운세·행운의 시간·주간·월간 리포트와 궁합까지 모두 열립니다. 자동결제는 없습니다.</p>' +
+        '<button class="btn gold block" type="button" data-open-checkout>6,900원 결제하고 열기</button>' +
         '<a class="btn ghost block" href="index.html#report" style="margin-top:8px;">내 무료 리포트 보기</a>' +
         '</div></div></section>';
     }
 
     app.innerHTML = body;
+    if (window.ByeoldamStars) window.ByeoldamStars('today');
+    if (window.ByeoldamMotion) window.ByeoldamMotion.mount();
     bindTabs();
     bindCompat(r, profile);
     bindAlerts();
-    if (member && window.ByeoldamStars) window.ByeoldamStars('today');
     var cRoot = $('#counsel-today');
     if (cRoot && window.ByeoldamCounsel) window.ByeoldamCounsel.mount(cRoot, r);
     $$('[data-open-checkout]').forEach(function (b) {

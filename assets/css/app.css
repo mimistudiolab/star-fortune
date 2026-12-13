@@ -3,7 +3,7 @@
    밤하늘 잉크 · 아이보리 종이 · 반짝이는 황금 별 · 금장 테두리
    1. 토큰  2. 베이스·타이포  3. 별·금장 장치  4. 헤더  5. 히어로
    6. 폼  7. 리포트(밤 무대·금장 지면)  8. 처방·상담  9. 요금제·FAQ
-   10. 모달  11. 구독자 화면  12. 푸터  13. 반응형
+   10. 모달  11. 오늘 화면  12. 푸터  13. 반응형
    ============================================================ */
 
 /* ---------- 1. 토큰 ---------- */
@@ -687,7 +687,7 @@ select { background-image: linear-gradient(45deg, transparent 50%, var(--muted) 
 .center { text-align: center; }
 .receipt { font-size: 13.5px; color: var(--muted); background: var(--ivory); border: 1px dashed var(--line); border-radius: 13px; padding: 13px 15px; margin: 15px 0; line-height: 1.8; }
 
-/* ---------- 11. 구독자 화면 ---------- */
+/* ---------- 11. 오늘 화면 ---------- */
 .sub-head { position: relative; padding: 54px 0 14px; background: var(--night-2); color: var(--cream); overflow: hidden; }
 .sub-head::before {
   content: ""; position: absolute; inset: 0;
@@ -767,7 +767,7 @@ select { background-image: linear-gradient(45deg, transparent 50%, var(--muted) 
   padding: 26px; text-align: center; box-shadow: var(--shadow-l);
 }
 
-/* 오늘의 처방(구독자 화면) */
+/* 오늘의 처방(오늘 화면) */
 .rx-mini {
   margin-top: 18px; border-radius: 19px; overflow: hidden;
   background: linear-gradient(170deg, #FFFDF8, #F8F0DD); border: 1px solid rgba(201, 164, 104, .45);
@@ -1123,3 +1123,156 @@ select { background-image: linear-gradient(45deg, transparent 50%, var(--muted) 
   .sp { opacity: .85; }
   .hero-cosmos h1 .gold { background-position: 30% 50%; }
 }
+
+/* ============================================================
+   15. 모션 그래픽 강화 (2026-12-13) — 아스트롤라베 궤도 · 유성 · 성진(星塵) · 골드 스윕
+   사용자 요청: "모션 그래픽을 더 써줘."
+   모든 움직임은 transform / opacity 만 사용하고, prefers-reduced-motion 을 존중한다.
+   ============================================================ */
+
+/* 15-1. 회전하는 황금 아스트롤라베 궤도 링 (링별 SVG 레이어 회전) */
+.astro {
+  position: absolute; top: 50%; right: 2%;
+  width: min(720px, 61vw); aspect-ratio: 1 / 1;
+  transform: translateY(-50%);
+  z-index: 0; pointer-events: none;
+}
+.astro-glow {
+  position: absolute; inset: 12%; border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 214, 150, .20) 0%, rgba(201, 164, 104, .07) 46%, rgba(201, 164, 104, 0) 72%);
+  will-change: transform, opacity;
+  animation: galaxyPulse 10s ease-in-out infinite;
+}
+.astro-ring {
+  position: absolute; inset: 0; display: block; width: 100%; height: 100%;
+  transform: translateZ(0); will-change: transform; backface-visibility: hidden;
+}
+.astro-ring.r0 { animation: none; }
+.astro-ring.r1 { animation: spinSlow 140s linear infinite; }
+.astro-ring.r2 { animation: spinSlow 200s linear infinite reverse; }
+.astro-ring.r3 { animation: spinSlow 280s linear infinite; }
+.astro-ring.r4 { animation: spinSlow 82s linear infinite reverse; }
+.astro-svg .trace, .astro-ring .trace { stroke: rgba(233, 206, 150, .46); fill: none; }
+.astro-ring .trace-soft { stroke: rgba(233, 206, 150, .19); fill: none; }
+.astro-ring .glyph { fill: rgba(247, 226, 180, .66); font-size: 16px; }
+.astro-ring .node { fill: #FFEFC9; }
+.astro-ring .node-halo { fill: rgba(255, 214, 150, .26); }
+@keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes galaxyPulse {
+  0%, 100% { opacity: .5; transform: scale(.95); }
+  50%      { opacity: 1;  transform: scale(1.07); }
+}
+
+/* 15-2. 대각선으로 스쳐 가는 황금 유성 */
+.meteors { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 1; }
+.meteor {
+  position: absolute; left: var(--x, 70%); top: var(--y, -4%);
+  width: var(--len, 200px); height: var(--th, 2px); border-radius: 999px;
+  background: linear-gradient(90deg, #FFFFFF 0%, #FFF6D8 8%, rgba(255, 226, 168, .62) 38%, rgba(255, 214, 150, 0) 100%);
+  box-shadow: 0 0 12px 1px rgba(255, 240, 200, .9), 0 0 32px 6px rgba(255, 190, 110, .5);
+  opacity: 0; will-change: transform, opacity;
+  transform: rotate(var(--angle, -38deg)) translate3d(0, 0, 0);
+  animation: meteorSweep var(--dur, 8s) cubic-bezier(.42, .05, .6, .95) infinite;
+  animation-delay: var(--delay, 0s);
+}
+.meteor::after {
+  content: ""; position: absolute; left: -1px; top: 50%; width: 4px; height: 4px;
+  border-radius: 50%; transform: translateY(-50%);
+  background: #FFFEF6; box-shadow: 0 0 10px 3px rgba(255, 236, 190, .85);
+}
+@keyframes meteorSweep {
+  0%   { opacity: 0; transform: rotate(var(--angle, -38deg)) translate3d(0, 0, 0) scaleX(.5); }
+  3%   { opacity: 1; }
+  10%  { opacity: 1; }
+  23%  { opacity: 0; transform: rotate(var(--angle, -38deg)) translate3d(calc(var(--dist, 900px) * -1), 0, 0) scaleX(1.2); }
+  100% { opacity: 0; transform: rotate(var(--angle, -38deg)) translate3d(calc(var(--dist, 900px) * -1), 0, 0) scaleX(1.2); }
+}
+
+/* 15-3. 카드 위를 지나가는 골드 광채 스윕 */
+.rx, .co-card, .mini-card, .value-card, .sum-band,
+.form-card, .plan-side .box, .lock-card, .rx-mini, .phone-preview { position: relative; overflow: hidden; }
+.rx::after, .co-card::after, .mini-card::after, .value-card::after, .sum-band::after,
+.form-card::after, .plan-side .box::after, .rx-mini::after, .phone-preview::after {
+  content: ""; position: absolute; top: -90%; bottom: -90%; left: -55%; width: 34%;
+  background: linear-gradient(102deg,
+    rgba(255, 236, 190, 0) 0%, rgba(255, 236, 190, .10) 30%,
+    rgba(255, 246, 220, .30) 50%, rgba(255, 236, 190, .10) 70%, rgba(255, 236, 190, 0) 100%);
+  transform: rotate(12deg) translateX(-300%);
+  pointer-events: none; z-index: 4;
+  animation: cardSheen 9.5s cubic-bezier(.4, .08, .3, .92) infinite;
+  animation-delay: var(--sheen-delay, 0s);
+}
+.value-card:nth-child(2n) { --sheen-delay: 1.6s; }
+.value-card:nth-child(3n) { --sheen-delay: 3.4s; }
+.mini-card:nth-child(2n) { --sheen-delay: 2.2s; }
+@keyframes cardSheen {
+  0%   { transform: rotate(12deg) translateX(-320%); opacity: 0; }
+  6%   { opacity: 1; }
+  28%  { transform: rotate(12deg) translateX(430%); opacity: 1; }
+  34%  { opacity: 0; transform: rotate(12deg) translateX(430%); }
+  100% { opacity: 0; transform: rotate(12deg) translateX(430%); }
+}
+
+/* 15-4. 은하 펄스 — 아스트롤라베 중심광(.astro-glow)이 숨 쉰다 (합성 전용) */
+
+/* 15-5. CTA 버튼 광택 (헤더·밝은 버튼) */
+.head-cta { position: relative; overflow: hidden; }
+.head-cta::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(110deg, transparent 34%, rgba(255, 255, 255, .62) 50%, transparent 66%);
+  background-size: 230% 100%;
+  animation: btnSweep 5.4s linear infinite;
+}
+.btn.gold, .btn.block[type="submit"] { position: relative; overflow: hidden; }
+.btn.block[type="submit"]::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(110deg, transparent 38%, rgba(233, 206, 150, .34) 50%, transparent 62%);
+  background-size: 220% 100%;
+  animation: btnSweep 6.2s linear infinite;
+}
+.btn.gold::after { z-index: 1; }
+.btn > * { position: relative; z-index: 2; }
+
+/* 15-6. 성진(星塵) 캔버스 */
+.starfield canvas.dust { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+
+/* 15-7. 좁은 화면 — 궤도 링은 카드 뒤로, 유성은 두 개만 */
+@media (max-width: 960px) {
+  .astro {
+    width: 126vw; right: -34%; top: auto; bottom: -4%;
+    transform: none; opacity: .55;
+  }
+  .astro-ring .glyph { font-size: 13px; }
+  .meteor:nth-child(4), .meteor:nth-child(5), .meteor:nth-child(6) { display: none; }
+  .meteor { --len: 140px; }
+}
+@media (max-width: 640px) {
+  .astro { width: 138vw; right: -44%; bottom: -6%; opacity: .48; }
+  .astro-glow { animation-duration: 14s; }
+  .meteor:nth-child(3) { display: none; }
+  .meteor { --len: 118px; --th: 1.4px; }
+  .rx::after, .co-card::after, .mini-card::after, .value-card::after,
+  .form-card::after, .plan-side .box::after { animation-duration: 12s; }
+}
+
+/* 15-8. 움직임 줄이기 — 새 모션은 전부 정지 */
+@media (prefers-reduced-motion: reduce) {
+  .astro-glow, .astro-ring,
+  .rx::after, .co-card::after, .mini-card::after, .value-card::after, .sum-band::after,
+  .form-card::after, .plan-side .box::after, .rx-mini::after, .phone-preview::after,
+  .head-cta::after, .btn.block[type="submit"]::after { animation: none !important; }
+  .meteor { display: none; }
+  .astro-ring { transform: none; }
+  .head-cta::after, .btn.block[type="submit"]::after { opacity: 0; }
+}
+
+/* 15-9. 푸터 고객문의 메일 링크 */
+.foot-grid a.foot-mail { display: inline; color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
+.foot-grid a.foot-mail:hover { color: var(--navy); }
+
+/* 오늘의 운세 헤더 — 작은 궤도 링 */
+.sub-head .astro { top: 50%; right: 2%; width: min(360px, 42vw); transform: translateY(-50%); opacity: .4; }
+@media (max-width: 640px) { .sub-head .astro { width: 250px; right: -14%; opacity: .3; } }
+
+/* 링크형 버튼은 밑줄 없이 */
+a.btn { text-decoration: none; }

@@ -1,13 +1,20 @@
 /* ============================================================
-   별담 — 멤버십 상태와 결제 화면
+   별담 — 1회 단건 결제 상태와 결제 화면
    정식 결제 연동 전까지는 체험 모드로 동작합니다.
-   토스페이먼츠 빌링키 연결 지점은 README의 연동 안내를 참고하세요.
+   토스페이먼츠 단건 결제 연결 지점은 README의 연동 안내를 참고하세요.
+   (월구독·자동결제·정기결제 없음 — 6,900원 1회 결제)
    ============================================================ */
 (function () {
   'use strict';
 
-  var KEY = 'byeoldam.membership.v1';
-  var PLAN = { id: 'byeoldam-monthly', name: '별담 멤버십', price: 4900, cycle: 'month' };
+  var KEY = 'byeoldam.membership.v1';   // 기존 방문자의 저장값과 호환
+  var PLAN = {
+    id: 'byeoldam-onetime',
+    name: '별담 전체 리포트',
+    price: 6900,
+    cycle: 'once',
+    autoRenew: false
+  };
 
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
@@ -27,11 +34,6 @@
   }
   function fmtDate(d) {
     return d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일';
-  }
-  function addMonth(d) {
-    var n = new Date(d.getTime());
-    n.setMonth(n.getMonth() + 1);
-    return n;
   }
 
   /* ---------- 결제 모달 ---------- */
@@ -53,8 +55,8 @@
     modal = $('#checkout');
     if (!modal) return;
     if (isActive()) {
-      // 이미 구독 중이면 오늘의 운세로 안내
-      if (window.ByeoldamToast) window.ByeoldamToast('이미 멤버십을 이용 중이에요. 오늘의 운세로 이동합니다.');
+      // 이미 전체 리포트를 결제한 경우 다시 결제하지 않고 안내만
+      if (window.ByeoldamToast) window.ByeoldamToast('이미 전체 리포트를 열어 두셨습니다. 오늘의 운세로 이동합니다.');
       setTimeout(function () { location.href = 'today.html'; }, 700);
       return;
     }
@@ -64,7 +66,10 @@
     var agree = $('#agree-all');
     if (agree) agree.checked = false;
     var btn = $('[data-pay-submit]', modal);
-    if (btn) btn.disabled = true;
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = '동의하고 결제하기';
+    }
   }
 
   function close() {
@@ -75,21 +80,21 @@
 
   function complete() {
     var now = new Date();
-    var next = addMonth(now);
     var m = {
-      plan: PLAN.id, name: PLAN.name, price: PLAN.price,
+      plan: PLAN.id, name: PLAN.name, price: PLAN.price, cycle: 'once',
       status: 'active', test: true, method: currentMethod,
-      startedAt: now.toISOString(), nextBilling: next.toISOString(),
-      trial: true
+      autoRenew: false, paidOnce: true,
+      purchasedAt: now.toISOString()
     };
     write(m);
 
     var box = $('#receipt-box');
     if (box) {
       box.innerHTML =
-        '상품 ' + PLAN.name + ' (월 ' + PLAN.price.toLocaleString('ko-KR') + '원)<br>' +
+        '상품 ' + PLAN.name + ' (1회 결제)<br>' +
+        '결제 금액 ' + PLAN.price.toLocaleString('ko-KR') + '원 · ' + fmtDate(now) + '<br>' +
         '결제 수단 ' + (currentMethod === 'card' ? '신용·체크카드' : '계좌 간편결제') + '<br>' +
-        '이번 달 결제 0원 · 다음 결제 ' + fmtDate(next) + '부터<br>' +
+        '<b>자동결제 없음</b> · 다음 달에 다시 청구되지 않습니다<br>' +
         '<span style="color:var(--warn)">체험 모드로 처리되었습니다. 실제 금액은 청구되지 않았습니다.</span>';
     }
     setStep(3);
@@ -151,9 +156,9 @@
         if (!agree.checked) return;
         submit.disabled = true;
         submit.textContent = '처리 중…';
-        // 결제창 호출 지점 (정식 연동 시 토스페이먼츠 빌링키 발급으로 교체)
+        // 결제창 호출 지점 (정식 연동 시 토스페이먼츠 단건 결제 승인으로 교체)
         setTimeout(function () {
-          submit.textContent = '동의하고 시작하기';
+          submit.textContent = '동의하고 결제하기';
           complete();
         }, 900);
       });
