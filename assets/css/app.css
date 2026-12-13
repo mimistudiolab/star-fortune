@@ -160,6 +160,8 @@ button { font-family: inherit; }
   pointer-events: none; z-index: 2; opacity: .92;
 }
 .gold-frame.thick::before { padding: 3px; }
+.report-main.gold-frame::before, .chart-card.gold-frame::before { padding: 3px; opacity: 1; }
+.report-main.gold-frame::before { background: linear-gradient(150deg, #8E6525 0%, #D9B474 24%, #A97C3C 52%, #E7C98D 78%, #8E6525 100%); }
 .gold-frame.soft::before { opacity: .55; }
 
 /* 모서리 장식 */
@@ -387,7 +389,7 @@ select { background-image: linear-gradient(45deg, transparent 50%, var(--muted) 
   background: linear-gradient(180deg, #FFFDF8 0%, #FBF6EC 100%);
   border-radius: 26px;
   padding: 42px 44px 46px;
-  box-shadow: 0 40px 90px -40px rgba(0, 0, 0, .7);
+  box-shadow: inset 0 0 0 1px rgba(201, 164, 104, .22), 0 40px 90px -40px rgba(0, 0, 0, .7);
   overflow: hidden;
 }
 .report-main > section { margin-bottom: 44px; }
