@@ -238,7 +238,10 @@
       '<div class="mini-card"><h4>돈을 다루는 방식</h4><p>' + sunC.money + '</p></div>' +
       '</div>' +
       '<p style="margin-top:18px;">' + WORK_ASC[asc ? asc.el : sun.el] + '</p>' +
-      '<div class="mini-card" style="margin-top:6px;"><h4>이번 주 일에서</h4><p>' + rx.week.t + '. ' + rx.week.d + '</p></div>' +
+      '<div class="pair" style="margin-top:18px;">' +
+      '<div class="mini-card"><h4>이번 주에 집중할 것</h4><p>' + rx.week.t + '. ' + rx.week.d + '</p></div>' +
+      '<div class="mini-card"><h4>돈에서 조심할 것</h4><p>' + rx.money.t + '. ' + rx.money.d + '</p></div>' +
+      '</div>' +
       '</section>';
 
     /* 05 사랑과 관계 */
