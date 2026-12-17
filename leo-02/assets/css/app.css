@@ -341,3 +341,22 @@ a{color:inherit;}
   .pager{ right:auto; left:calc(50% + min(235px, 46vw) - 44px); }
   .lock{ width:min(470px, 92vw); left:50%; right:auto; transform:translateX(-50%); border-radius:30px; }
 }
+
+/* ===== 표지 가독성 보정 (밝은 배경 대응) ===== */
+.cover-ui{padding-top:6px;}
+.cover-ui::before{
+  content:""; position:absolute; left:50%; top:-24px; transform:translateX(-50%);
+  width:132%; height:calc(100% + 84px); z-index:-1; pointer-events:none;
+  background:radial-gradient(62% 72% at 50% 32%, rgba(6,10,24,.66), rgba(6,10,24,.34) 58%, rgba(6,10,24,0) 80%);
+}
+.cover-title{
+  background:none; -webkit-background-clip:border-box; background-clip:border-box; color:#fff8e6;
+  -webkit-text-stroke:1.5px rgba(58,26,0,.55);
+  text-shadow:0 3px 0 rgba(74,36,0,.32), 0 6px 18px rgba(0,0,0,.78), 0 0 30px rgba(255,190,90,.5);
+  animation:titleGlow 3.6s ease-in-out infinite;
+}
+.cover-sub{
+  font-size:clamp(16px,4.3vw,18px);
+  text-shadow:0 2px 8px rgba(0,0,0,.92), 0 0 18px rgba(0,0,0,.75);
+}
+@media (max-height:700px){ .cover-sub{font-size:15px;} }
