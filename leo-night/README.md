@@ -2,8 +2,10 @@
 
 미미스튜디오랩 웹 동화책 (유아 3~6세, 밤 루틴 동화)
 
-- 라이브: https://mimistudiolab.github.io/leo-night/
-- 저장소: https://github.com/mimistudiolab/leo-night
+- 라이브(현재): https://mimistudiolab.github.io/star-fortune/leo-night/
+  - mimistudiolab 조직에 저장소 생성 권한이 없어 `mimistudiolab/star-fortune` 저장소의 `/leo-night/` 하위 경로에 임시 배포
+- 라이브(목표): https://mimistudiolab.github.io/leo-night/ — `mimistudiolab/leo-night` 저장소가 생기면 그대로 푸시
+- 로컬 소스: `work/web-storybook-sleepy-penguin/`
 
 ## 구성
 
@@ -56,6 +58,15 @@ GitHub Pages: main 브랜치 루트, legacy build.
 | 잠든 레오 | assets/video/sleep.mp4 | AI 영상 루프 5초 |
 | 낭독 | assets/audio/nar-{ko,en}-{0..6}.mp3 | 한국어 storyteller-9 / 영어 Aoede, 14개 |
 | 자장가 | assets/audio/bgm.mp3 | 인스트루멘탈 2분 1초 (루프) |
+
+## 디자인 기준 (아이 눈높이)
+
+- 본문 자막: 주아체(Jua) 800, 모바일 24~30px, 줄간격 1.45, 어두운 반투명 패널 + 굵은 그림자
+- 강조 문장: 금빛 그라데이션 쉬머, 27~34px, 900
+- 표지 제목: 34~46px, 900, 금빛 shimmer + 글로우
+- 반짝임: Canvas 별(최대 240개, 발광 후광) · 별똥별 · 무지갯빛 비눗방울 · 반짝이 가루
+- 터치: 별·하트·음표·비눗방울이 팡 터지는 마법가루 + 효과음
+- 브랜드 문구는 화면에 노출하지 않음(아이들이 그림에 집중)
 
 ## 검수 팁
 
