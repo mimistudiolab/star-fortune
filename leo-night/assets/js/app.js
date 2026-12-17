@@ -50,7 +50,7 @@
       again: "처음부터 다시 보기",
       toastAudioMissing: "낭독 음성을 준비 중이에요. 잠시만 기다려 주세요.",
       toastTrial: "체험용 전체 열람이 열렸어요. 검수용으로만 확인해 주세요.",
-      toastBuy: "열람권 판매 페이지를 준비 중이에요. (미미스튜디오랩)",
+      toastBuy: "열람권 판매 페이지를 준비 중이에요.",
       swipe: "밀어서 넘기기"
     },
     en: {
@@ -75,7 +75,7 @@
       again: "Read it again",
       toastAudioMissing: "The narration is still being prepared.",
       toastTrial: "Full preview unlocked. Please use it for review only.",
-      toastBuy: "The purchase page is being prepared. (Mimi Studio Lab)",
+      toastBuy: "The purchase page is being prepared.",
       swipe: "Swipe to turn"
     }
   };
@@ -141,8 +141,7 @@
         ui.innerHTML =
           '<span class="cover-badge">BEDTIME STORY</span>' +
           '<h1 class="cover-title"></h1>' +
-          '<p class="cover-sub"></p>' +
-          '<div class="cover-mark">MIMI STUDIO LAB</div>';
+          '<p class="cover-sub"></p>';
         sec.appendChild(ui);
       }
 
@@ -182,7 +181,13 @@
       });
 
       if (s.kind === "cover") {
-        $(".cover-title", sec).textContent = STORY.title[state.lang];
+        const tl = (STORY.titleLines && STORY.titleLines[state.lang]) || [STORY.title[state.lang]];
+        const tEl = $(".cover-title", sec);
+        tEl.textContent = "";
+        tl.forEach((part, pi) => {
+          tEl.appendChild(document.createTextNode(part));
+          if (pi < tl.length - 1) tEl.appendChild(document.createElement("br"));
+        });
         $(".cover-sub", sec).textContent = STORY.subtitle[state.lang];
       }
       if (s.ending) {
@@ -197,7 +202,6 @@
       const key = el.dataset.i18n;
       if (I18N[state.lang][key] !== undefined) el.innerHTML = I18N[state.lang][key];
     });
-    $(".brand-text").textContent = t("brand");
     $(".lang-cur").textContent = state.lang === "ko" ? "한국어" : "English";
     langBtn.setAttribute("aria-label", state.lang === "ko" ? "Switch to English" : "한국어로 바꾸기");
     readBtn.setAttribute("aria-label", t("readPlay"));

@@ -80,19 +80,28 @@ a{color:inherit;}
 
 /* ===== 자막 ===== */
 .caption{
-  position:absolute; left:0; right:0; bottom:calc(var(--bar-h) + 52px + var(--safe-b));
-  z-index:3; padding:0 22px; text-align:center; pointer-events:none;
+  position:absolute; left:0; right:0; bottom:calc(var(--bar-h) + 50px + var(--safe-b));
+  z-index:3; padding:0 14px; text-align:center; pointer-events:none;
 }
-.caption-inner{display:inline-block; max-width:640px;}
+.caption-inner{
+  display:inline-block; max-width:660px; padding:11px 18px 13px; border-radius:22px; word-break:keep-all;
+  background:linear-gradient(180deg, rgba(6,10,26,.52), rgba(6,10,26,.74));
+  border:1px solid rgba(255,214,150,.20);
+  box-shadow:0 14px 38px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,240,214,.10);
+  backdrop-filter:blur(7px); -webkit-backdrop-filter:blur(7px);
+}
 .line{
-  display:block; margin:.1em 0;
-  font-family:"Gowun Batang","Noto Serif KR",serif;
-  font-size:clamp(19px,5.3vw,26px); line-height:1.6; letter-spacing:-.01em;
-  color:#fff9ec; text-shadow:0 2px 20px rgba(0,0,0,.85), 0 0 3px rgba(0,0,0,.7), 0 0 26px rgba(255,205,120,.18);
-  opacity:0; transform:translateY(14px);
+  display:block; margin:.16em 0;
+  font-family:"Jua","Baloo 2",Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;
+  font-weight:700;
+  font-size:clamp(22px,6.2vw,29px); line-height:1.42; letter-spacing:-.005em; word-break:keep-all; overflow-wrap:anywhere;
+  color:#fffdf6;
+  text-shadow:0 2px 4px rgba(0,0,0,.55), 0 3px 18px rgba(0,0,0,.75), 0 0 30px rgba(255,200,110,.22);
+  -webkit-text-stroke:.35px rgba(0,0,0,.22);
+  opacity:0; transform:translateY(16px);
 }
 .scene[data-state="active"] .line{animation:lineIn .85s cubic-bezier(.2,.7,.3,1) both; animation-delay:calc(var(--i,0) * .16s + .28s);}
-.line.em{color:#ffe3b0; font-weight:700;}
+.line.em{color:#ffe1a3; font-weight:800; font-size:clamp(26px,7.4vw,34px); text-shadow:0 2px 4px rgba(0,0,0,.6), 0 4px 22px rgba(0,0,0,.8), 0 0 34px rgba(255,190,90,.35);}
 @keyframes lineIn{to{opacity:1; transform:none;}}
 
 /* ===== 표지 ===== */
@@ -102,13 +111,14 @@ a{color:inherit;}
 }
 .cover-badge{
   display:inline-block; font-size:11.5px; letter-spacing:.22em; font-weight:600;
-  color:#ffe6b8; padding:6px 13px; border-radius:999px;
-  border:1px solid rgba(255,214,150,.42); background:rgba(20,28,58,.42);
-  backdrop-filter:blur(6px); margin-bottom:16px;
+  color:#ffe6b8; padding:7px 15px; border-radius:999px; font-weight:700;
+  border:1px solid rgba(255,214,150,.5); background:rgba(14,20,44,.62);
+  backdrop-filter:blur(6px); margin-bottom:14px;
 }
 .cover-title{
-  font-family:"Gowun Batang","Noto Serif KR",serif; font-weight:700;
-  font-size:clamp(26px,7.4vw,40px); text-wrap:balance; line-height:1.24; margin:0; letter-spacing:-.02em;
+  font-family:"Jua","Baloo 2",Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif; font-weight:700;
+  font-size:clamp(29px,8.4vw,44px); text-wrap:balance; word-break:keep-all; line-height:1.22; margin:0; letter-spacing:-.01em;
+  -webkit-text-stroke:1.1px rgba(38,16,0,.35);
   background:linear-gradient(100deg,#fff4d8 10%,#ffd27a 34%,#fff8e6 52%,#f3b45c 70%,#ffeccb 90%);
   background-size:280% 100%;
   -webkit-background-clip:text; background-clip:text; color:transparent;
@@ -117,19 +127,17 @@ a{color:inherit;}
 }
 @keyframes shimmer{to{background-position:280% 0;}}
 .cover-sub{
-  margin:14px auto 0; max-width:340px; font-size:clamp(13px,3.7vw,15px); line-height:1.7;
-  color:rgba(255,246,230,.86); text-shadow:0 2px 12px rgba(0,0,0,.7);
-  font-family:"Gowun Batang",serif;
+  margin:12px auto 0; max-width:380px; font-size:clamp(15px,4.1vw,17px); line-height:1.55; word-break:keep-all;
+  color:#fff6e0; text-shadow:0 2px 10px rgba(0,0,0,.85), 0 0 22px rgba(0,0,0,.5);
+  font-family:"Jua","Baloo 2",Pretendard,sans-serif; font-weight:700;
 }
-.cover-mark{
-  margin-top:18px; font-size:11px; letter-spacing:.3em; color:rgba(255,231,196,.72);
-}
+
 
 /* ===== 상단 바 ===== */
 .topbar{
   position:fixed; left:0; right:0; top:0; z-index:20;
   padding:calc(10px + var(--safe-t)) 16px 10px;
-  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  display:flex; align-items:center; justify-content:flex-end; gap:10px;
   background:linear-gradient(to bottom, rgba(5,9,20,.72), rgba(5,9,20,0));
 }
 .brand{display:flex; align-items:center; gap:7px; text-decoration:none;}
@@ -182,7 +190,7 @@ a{color:inherit;}
 .round-btn.playing .ico-read{transform:none;}
 .mini-toggles{display:flex; gap:6px;}
 .chip{
-  font-size:11px; font-weight:600; letter-spacing:.01em; padding:5px 10px; border-radius:999px;
+  font-size:12.5px; font-weight:700; letter-spacing:.01em; padding:6px 12px; border-radius:999px;
   color:rgba(255,240,214,.8); background:rgba(18,26,52,.6); border:1px solid rgba(255,214,150,.2);
   backdrop-filter:blur(8px); transition:all .2s ease;
 }
@@ -202,7 +210,7 @@ a{color:inherit;}
 .dot.locked::after{content:""; display:block; width:3px; height:3px; border-radius:50%; background:rgba(255,214,150,.75); margin:2px auto 0;}
 .pager{
   position:fixed; right:16px; bottom:calc(var(--bar-h) + 10px + var(--safe-b)); z-index:19;
-  font-size:11px; letter-spacing:.14em; color:rgba(255,232,198,.55);
+  font-size:12px; font-weight:700; letter-spacing:.12em; color:rgba(255,232,198,.72);
 }
 
 /* ===== 잠금 화면 ===== */
@@ -224,16 +232,17 @@ a{color:inherit;}
 .lock-moon{font-size:34px; filter:drop-shadow(0 0 20px rgba(255,214,150,.7));}
 .lock-eyebrow{margin:8px 0 2px; font-size:11px; letter-spacing:.26em; color:rgba(255,220,170,.72);}
 .lock-card h2{
-  margin:4px 0 10px; font-family:"Gowun Batang",serif; font-size:clamp(21px,6vw,26px); line-height:1.35;
-  color:#ffe9c6;
+  margin:4px 0 10px; font-family:"Jua","Baloo 2",Pretendard,sans-serif; font-weight:700;
+  font-size:clamp(25px,7vw,31px); line-height:1.3; color:#ffe9c6;
+  text-shadow:0 2px 12px rgba(0,0,0,.6);
 }
-.lock-desc{margin:0 0 14px; font-size:13.5px; line-height:1.75; color:rgba(255,246,232,.82);}
+.lock-desc{margin:0 0 14px; font-size:15px; font-weight:500; line-height:1.7; color:#fff3dd;}
 .lock-list{list-style:none; margin:0 0 18px; padding:0; display:grid; gap:6px;}
-.lock-list li{font-size:12.5px; color:rgba(255,240,214,.8);}
+.lock-list li{font-size:14px; font-weight:500; color:#ffeecd;}
 .lock-list li::before{content:"✦"; color:var(--gold); margin-right:7px; font-size:10px;}
 .lock-cta{
-  display:block; width:100%; padding:14px 16px; margin-bottom:9px; border-radius:14px;
-  text-decoration:none; font-size:14px; font-weight:700; color:#241503;
+  display:block; width:100%; padding:15px 16px; margin-bottom:9px; border-radius:14px;
+  text-decoration:none; font-size:16px; font-weight:800; color:#241503;
   background:linear-gradient(120deg,#ffe6b4,#ffcb74 55%,#f2ac4d);
   box-shadow:0 10px 26px rgba(255,180,80,.32);
 }
@@ -242,10 +251,10 @@ a{color:inherit;}
   box-shadow:none; font-weight:600;
 }
 .trial-btn{
-  margin-top:6px; padding:10px 12px; font-size:12.5px; color:rgba(255,238,212,.72);
+  margin-top:8px; padding:10px 12px; font-size:14px; color:#ffe6bb;
   text-decoration:underline; text-underline-offset:4px; text-decoration-color:rgba(255,214,150,.4);
 }
-.lock-note{margin:8px 0 0; font-size:10.5px; color:rgba(255,232,198,.42);}
+.lock-note{margin:8px 0 0; font-size:11.5px; color:rgba(255,232,198,.55);}
 
 /* ===== 토스트 ===== */
 .toast{
@@ -266,10 +275,10 @@ a{color:inherit;}
   backdrop-filter:blur(9px); opacity:0; pointer-events:none; transition:opacity .7s ease .9s;
 }
 .scene[data-state="active"] .ending{opacity:1; pointer-events:auto;}
-.ending h3{margin:0 0 4px; font-family:"Gowun Batang",serif; font-size:19px; color:#ffe9c6;}
-.ending p{margin:0 0 14px; font-size:12px; color:rgba(255,240,214,.7);}
+.ending h3{margin:0 0 4px; font-family:"Jua",Pretendard,sans-serif; font-size:26px; color:#ffe9c6;}
+.ending p{margin:0 0 14px; font-size:14.5px; font-weight:600; color:#ffefd2;}
 .ending .again{
-  display:inline-block; padding:11px 20px; border-radius:999px; font-size:13px; font-weight:700;
+  display:inline-block; padding:13px 22px; border-radius:999px; font-size:16px; font-weight:800;
   color:#241503; background:linear-gradient(120deg,#ffe6b4,#ffcb74); text-decoration:none;
 }
 
