@@ -151,12 +151,14 @@ body[data-lang="en"] .ending h3,
 body[data-lang="en"] .lock-card h2{
   font-family:"Baloo 2","Jua",Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;
 }
+body[data-lang="en"] .caption{ padding:0 8px; }
+body[data-lang="en"] .caption-inner{ padding:10px 12px 12px; }
 body[data-lang="en"] .line{
-  font-size:clamp(19px,5.2vw,26px); line-height:1.4; letter-spacing:-.012em;
+  font-size:clamp(17px,4.9vw,23.5px); line-height:1.4; letter-spacing:-.012em;
   word-break:normal; overflow-wrap:break-word;
 }
 body[data-lang="en"] .line.em{
-  font-size:clamp(21px,5.8vw,29px); letter-spacing:-.014em;
+  font-size:clamp(19px,5.5vw,26px); letter-spacing:-.014em;
 }
 
 /* ===== 상단 바 ===== */
