@@ -15,10 +15,14 @@
     set(k, v) { try { sessionStorage.setItem(KEY + ":" + k, String(v)); } catch (e) {} }
   };
 
+  // 2026-12-18 전체 열람 해제: 링크를 열면 누구나 1페이지(표지)부터 7페이지(엔딩)까지
+  // 잠금 카드 없이 바로 볼 수 있도록 잠금 게이트를 기본 비활성화한다.
+  const FULL_OPEN = true;
+
   const state = {
     lang: LS.get("lang", "ko") === "en" ? "en" : "ko",
     index: 0,
-    unlocked: SS.get("unlock") === "1",
+    unlocked: FULL_OPEN || SS.get("unlock") === "1",
     autoRead: LS.get("auto", "1") !== "0",
     bgmOn: LS.get("bgm", "0") === "1",
     sound: LS.get("sound", "1") !== "0",
