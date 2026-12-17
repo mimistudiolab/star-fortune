@@ -7,7 +7,7 @@ window.STORY = {
   titleLines: { ko: ["아기 사자 레오의", "반짝이는 밤"], en: ["Leo's", "Sparkly Night"] },
   subtitle: {
     ko: "목욕하고, 양치하고, 정리하고, 포근하게 잠드는 밤 루틴 동화",
-    en: "A bedtime-routine story: bath, brush, tidy up, and drift off to sleep"
+    en: "A cozy bedtime story: bath time, brushing teeth, tidy-up, and sweet dreams."
   },
   freeScenes: 2,          // 1~2페이지 무료, 3페이지부터 잠금
   bgm: "assets/audio/bgm.mp3",
@@ -22,7 +22,7 @@ window.STORY = {
       ambient: "stars",
       lines: {
         ko: ["밤이 되었어요.", "레오의 반짝이는 밤!"],
-        en: ["Night has come.", "Leo's sparkly night!"]
+        en: ["Nighttime is here.", "Leo's sparkly night!"]
       }
     },
     {
@@ -35,7 +35,7 @@ window.STORY = {
       ambient: "bubbles",
       lines: {
         ko: ["따뜻한 물에 보글보글,", "거품 목욕을 해요.", "별무늬 잠옷을 입으면, 반짝!"],
-        en: ["Warm water, bubbly foam,", "a cozy bubble bath.", "Star pajamas on — sparkle!"]
+        en: ["Warm water, bubble, bubble,", "Leo takes a cozy bubble bath.", "Star pajamas! Sparkle!"]
       }
     },
     {
@@ -48,7 +48,7 @@ window.STORY = {
       ambient: "bubbles",
       lines: {
         ko: ["레오는 이를 닦아요.", "치카치카, 부글부글.", "비눗방울이 둥실둥실."],
-        en: ["Leo brushes his teeth.", "Scrub-scrub, bubbly foam.", "Bubbles float up high."]
+        en: ["Leo brushes his teeth.", "Brush, brush, brush! Bubbly foam.", "Bubbles bobble up, up, up!"]
       }
     },
     {
@@ -61,7 +61,7 @@ window.STORY = {
       ambient: "sparkle",
       lines: {
         ko: ["장난감은 제자리로.", "인형도, 공도, 블록도", "모두 제 집으로!"],
-        en: ["Toys go back home.", "Doll, ball and blocks —", "all back in place!"]
+        en: ["Toys go back home.", "Doll, ball, and blocks,", "all back in place!"]
       }
     },
     {
@@ -74,7 +74,7 @@ window.STORY = {
       ambient: "sparkle",
       lines: {
         ko: ["그림책을 한 장 넘겨요.", "곰인형, 잘 자.", "인형 친구들도 모두 잘 자!"],
-        en: ["One page of a picture book.", "\"Good night, teddy bear.\"", "Good night, all my toy friends!"]
+        en: ["Leo turns one page.", "“Good night, teddy bear.”", "Good night, all my toys!"]
       }
     },
     {
@@ -87,7 +87,7 @@ window.STORY = {
       ambient: "sparkle",
       lines: {
         ko: ["잠옷 입고 이불 속으로,", "폭신!", "레오가 크게 하아암—"],
-        en: ["Cozy pajamas, under the blanket —", "plop!", "A great big yawn —"]
+        en: ["Pajamas on, under the covers,", "so soft!", "A big, big yawn... Yaawn!"]
       }
     },
     {
@@ -99,7 +99,7 @@ window.STORY = {
       ambient: "starfall",
       lines: {
         ko: ["창밖으로 별빛이 쏟아져요.", "반짝, 반짝.", "별들이 인사해요."],
-        en: ["Starlight pours in.", "Twinkle, twinkle.", "The stars wave good night."]
+        en: ["Starlight pours in.", "Twinkle, twinkle...", "The stars say good night."]
       }
     },
     {
@@ -112,7 +112,7 @@ window.STORY = {
       ambient: "sparkle",
       lines: {
         ko: ["엄마 사자가 이마에 뽀뽀!", "\"잘 자, 내 아기 사자.\""],
-        en: ["Mama lion kisses his forehead.", "\"Sleep well, my little lion.\""]
+        en: ["Mama Lion kisses his forehead... mwah!", "“Sleep tight, my little lion.”"]
       }
     },
     {
@@ -125,7 +125,7 @@ window.STORY = {
       ambient: "starfall",
       lines: {
         ko: ["레오는 스르르 잠들었어요.", "달빛이 방 안에 머물러요.", "잘 자요, 레오."],
-        en: ["Leo drifts off to sleep.", "Moonlight stays in the room.", "Good night, Leo."]
+        en: ["Leo drifts off to sleep.", "Moonlight lingers in the room.", "Good night, Leo."]
       }
     },
     {
@@ -139,7 +139,7 @@ window.STORY = {
       ending: true,
       lines: {
         ko: ["레오는 별빛 구름을 타고,", "포근한 꿈나라로", "두둥실, 두둥실."],
-        en: ["Leo rides a cloud of starlight,", "off to dreamland,", "floating, softly, softly."]
+        en: ["Leo rides a cloud of starlight,", "off to cozy Dreamland,", "floating, floating, soft and slow."]
       }
     }
   ]
