@@ -41,7 +41,7 @@ window.STORY = {
         ],
         "en": [
           "Leo does not like vegetables.",
-          "Time for the rainbow yum-yum mission!"
+          "Yum, yum, here comes the rainbow mission!"
         ]
       },
       "video": "assets/video/cover.mp4"
@@ -61,8 +61,8 @@ window.STORY = {
         ],
         "en": [
           "Broccoli and carrots",
-          "landed on his dinner plate.",
-          "Leo turned his head. \"No, thank you!\""
+          "plop onto his plate.",
+          "\"No, thank you!\" says Leo."
         ]
       },
       "video": "assets/video/push.mp4"
@@ -80,8 +80,9 @@ window.STORY = {
           "\"무지개를 먹으면, 몸이 반짝인단다.\""
         ],
         "en": [
-          "Mama Lion smiled and said,",
-          "\"Eat a rainbow, and your body will sparkle.\""
+          "Mama Lion smiles.",
+          "\"Eat a rainbow, Leo,",
+          "and your tummy will sparkle!\""
         ]
       }
     },
@@ -98,8 +99,8 @@ window.STORY = {
           "달콤하고 상큼해요."
         ],
         "en": [
-          "One red strawberry — yum!",
-          "Sweet and juicy."
+          "Bite, bite! A red strawberry.",
+          "Yum, yum, sweet and juicy!"
         ]
       },
       "video": "assets/video/red.mp4"
@@ -117,7 +118,7 @@ window.STORY = {
           "토끼처럼 앞니가 튼튼해져요."
         ],
         "en": [
-          "Orange carrots go crunch, crunch.",
+          "Crunch, crunch! Orange carrots.",
           "Strong teeth, just like a bunny."
         ]
       },
@@ -136,8 +137,8 @@ window.STORY = {
           "레오는 나무 숲을 냠냠 먹었어요."
         ],
         "en": [
-          "Green broccoli is like a tiny tree.",
-          "Leo munched the little forest up."
+          "Green broccoli looks like little trees.",
+          "Munch, munch! Leo eats the forest up."
         ]
       }
     },
@@ -154,8 +155,8 @@ window.STORY = {
           "입 안에서 알록달록 터져요."
         ],
         "en": [
-          "Purple grapes go pop, pop.",
-          "A rainbow bursts in his mouth."
+          "Pop, pop! Purple grapes.",
+          "A rainbow bursts in Leo's mouth."
         ]
       },
       "video": "assets/video/purple.mp4"
@@ -173,8 +174,8 @@ window.STORY = {
           "레오의 배도 반짝반짝!"
         ],
         "en": [
-          "Soon the plate was shining empty.",
-          "And Leo's tummy sparkled too!"
+          "Soon the plate is shining clean.",
+          "And Leo's tummy sparkles too!"
         ]
       },
       "video": "assets/video/empty.mp4"
@@ -192,8 +193,8 @@ window.STORY = {
           "\"나, 힘이 세졌어!\""
         ],
         "en": [
-          "Leo lifted a big block high.",
-          "\"I got super strong!\""
+          "Leo lifts a big block up high.",
+          "\"Wow! I am super strong!\""
         ]
       },
       "video": "assets/video/power.mp4"
@@ -212,8 +213,8 @@ window.STORY = {
           "잘 자요, 레오!"
         ],
         "en": [
-          "Eat a rainbow every day,",
-          "and tomorrow you'll play strong.",
+          "Eat your rainbow every day,",
+          "and you will play strong tomorrow.",
           "Good night, Leo!"
         ]
       },
