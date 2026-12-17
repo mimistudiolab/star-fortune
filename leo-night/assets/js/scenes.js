@@ -1,12 +1,13 @@
-/* 이야기 데이터 — 미미스튜디오랩 『아기 사자 레오의 반짝이는 밤』 */
+/* 이야기 데이터 — 미미스튜디오랩 『아기 사자 레오의 반짝이는 밤』
+   10페이지(표지 + 9장면) · 낭독 파일은 장면 id 기준: assets/audio/nar-{lang}-{id}.mp3 */
 window.STORY = {
   id: "leo-night",
   brand: "미미스튜디오랩",
   title: { ko: "아기 사자 레오의 반짝이는 밤", en: "Leo's Sparkly Night" },
   titleLines: { ko: ["아기 사자 레오의", "반짝이는 밤"], en: ["Leo's", "Sparkly Night"] },
   subtitle: {
-    ko: "양치하고, 정리하고, 포근하게 잠드는 밤 루틴 동화",
-    en: "A bedtime-routine story: brush, tidy up, and drift off to sleep"
+    ko: "목욕하고, 양치하고, 정리하고, 포근하게 잠드는 밤 루틴 동화",
+    en: "A bedtime-routine story: bath, brush, tidy up, and drift off to sleep"
   },
   freeScenes: 2,          // 1~2페이지 무료, 3페이지부터 잠금
   bgm: "assets/audio/bgm.mp3",
@@ -16,6 +17,7 @@ window.STORY = {
       kind: "cover",
       image: "assets/img/scene-0-cover.webp",
       video: "assets/video/cover.mp4",
+      audio: "assets/audio/nar-{lang}-cover.mp3",
       motion: "kenburns",
       ambient: "stars",
       lines: {
@@ -24,10 +26,24 @@ window.STORY = {
       }
     },
     {
+      id: "bath",
+      kind: "scene",
+      image: "assets/img/scene-7-bath.webp",
+      video: "assets/video/bath.mp4",
+      audio: "assets/audio/nar-{lang}-bath.mp3",
+      motion: "drift",
+      ambient: "bubbles",
+      lines: {
+        ko: ["따뜻한 물에 보글보글,", "거품 목욕을 해요.", "별무늬 잠옷을 입으면, 반짝!"],
+        en: ["Warm water, bubbly foam,", "a cozy bubble bath.", "Star pajamas on — sparkle!"]
+      }
+    },
+    {
       id: "brush",
       kind: "scene",
       image: "assets/img/scene-1-brush.webp",
       video: "assets/video/brush.mp4",
+      audio: "assets/audio/nar-{lang}-brush.mp3",
       motion: "drift",
       ambient: "bubbles",
       lines: {
@@ -40,6 +56,7 @@ window.STORY = {
       kind: "scene",
       image: "assets/img/scene-2-toys.webp",
       video: "assets/video/toys.mp4",
+      audio: "assets/audio/nar-{lang}-toys.mp3",
       motion: "kenburns",
       ambient: "sparkle",
       lines: {
@@ -48,10 +65,24 @@ window.STORY = {
       }
     },
     {
+      id: "book",
+      kind: "scene",
+      image: "assets/img/scene-8-book.webp",
+      video: "assets/video/book.mp4",
+      audio: "assets/audio/nar-{lang}-book.mp3",
+      motion: "breathe",
+      ambient: "sparkle",
+      lines: {
+        ko: ["그림책을 한 장 넘겨요.", "곰인형, 잘 자.", "인형 친구들도 모두 잘 자!"],
+        en: ["One page of a picture book.", "\"Good night, teddy bear.\"", "Good night, all my toy friends!"]
+      }
+    },
+    {
       id: "bed",
       kind: "scene",
       image: "assets/img/scene-3-bed.webp",
       video: "assets/video/bed.mp4",
+      audio: "assets/audio/nar-{lang}-bed.mp3",
       motion: "breathe",
       ambient: "sparkle",
       lines: {
@@ -63,6 +94,7 @@ window.STORY = {
       id: "stars",
       kind: "scene",
       image: "assets/img/scene-4-stars.webp",
+      audio: "assets/audio/nar-{lang}-stars.mp3",
       motion: "drift",
       ambient: "starfall",
       lines: {
@@ -75,6 +107,7 @@ window.STORY = {
       kind: "scene",
       image: "assets/img/scene-5-mama.webp",
       video: "assets/video/mama.mp4",
+      audio: "assets/audio/nar-{lang}-mama.mp3",
       motion: "breathe",
       ambient: "sparkle",
       lines: {
@@ -87,12 +120,26 @@ window.STORY = {
       kind: "scene",
       image: "assets/img/scene-6-sleep.webp",
       video: "assets/video/sleep.mp4",
+      audio: "assets/audio/nar-{lang}-sleep.mp3",
       motion: "breathe",
       ambient: "starfall",
-      ending: true,
       lines: {
         ko: ["레오는 스르르 잠들었어요.", "달빛이 방 안에 머물러요.", "잘 자요, 레오."],
         en: ["Leo drifts off to sleep.", "Moonlight stays in the room.", "Good night, Leo."]
+      }
+    },
+    {
+      id: "dream",
+      kind: "scene",
+      image: "assets/img/scene-9-dream.webp",
+      video: "assets/video/dream.mp4",
+      audio: "assets/audio/nar-{lang}-dream.mp3",
+      motion: "drift",
+      ambient: "starfall",
+      ending: true,
+      lines: {
+        ko: ["레오는 별빛 구름을 타고,", "포근한 꿈나라로", "두둥실, 두둥실."],
+        en: ["Leo rides a cloud of starlight,", "off to dreamland,", "floating, softly, softly."]
       }
     }
   ]

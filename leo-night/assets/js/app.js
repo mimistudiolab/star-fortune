@@ -15,12 +15,21 @@
     set(k, v) { try { sessionStorage.setItem(KEY + ":" + k, String(v)); } catch (e) {} }
   };
 
-  // 2026-12-18 전체 열람 해제: 링크를 열면 누구나 1페이지(표지)부터 7페이지(엔딩)까지
+  // 2026-12-18 전체 열람 해제: 링크를 열면 누구나 1페이지(표지)부터 10페이지(엔딩)까지
   // 잠금 카드 없이 바로 볼 수 있도록 잠금 게이트를 기본 비활성화한다.
   const FULL_OPEN = true;
 
+  // 2026-12-18 영문판(검로드) 배포용: ?lang=en / ?lang=ko 로 첫 화면 언어를 지정한다.
+  // 주소의 언어는 이번 방문에만 적용하고, 기기에 저장된 언어 설정은 바꾸지 않는다.
+  const LANG_PARAM = (() => {
+    try {
+      const v = (new URLSearchParams(location.search).get("lang") || "").toLowerCase();
+      return v === "en" || v === "ko" ? v : null;
+    } catch (e) { return null; }
+  })();
+
   const state = {
-    lang: LS.get("lang", "ko") === "en" ? "en" : "ko",
+    lang: LANG_PARAM || (LS.get("lang", "ko") === "en" ? "en" : "ko"),
     index: 0,
     unlocked: FULL_OPEN || SS.get("unlock") === "1",
     autoRead: LS.get("auto", "1") !== "0",
@@ -37,8 +46,8 @@
       langLabel: "한국어",
       lockEyebrow: "여기서부터는",
       lockTitle: "달빛 이야기가 이어져요",
-      lockDesc: "전체 7장면과 한영 낭독, 자장가를 모두 담았어요.<br>아이와 함께 천천히 넘겨 보세요.",
-      lockItem1: "전체 7장면 · 한영 낭독 음성",
+      lockDesc: "전체 10장면과 한영 낭독, 자장가를 모두 담았어요.<br>아이와 함께 천천히 넘겨 보세요.",
+      lockItem1: "전체 10장면 · 한영 낭독 음성",
       lockItem2: "자장가 배경음 · 모션 그림",
       lockItem3: "언제든 다시 볼 수 있는 열람권",
       cta1: "스마트스토어에서 열람권 받기",
@@ -62,8 +71,8 @@
       langLabel: "English",
       lockEyebrow: "From here",
       lockTitle: "The moonlight story continues",
-      lockDesc: "All 7 scenes with Korean · English narration and a lullaby.<br>Turn the pages slowly, together.",
-      lockItem1: "All 7 scenes · Korean & English narration",
+      lockDesc: "All 10 scenes with Korean · English narration and a lullaby.<br>Turn the pages slowly, together.",
+      lockItem1: "All 10 scenes · Korean & English narration",
       lockItem2: "Lullaby background music · motion art",
       lockItem3: "Unlimited access, anytime",
       cta1: "Get access on Smart Store",
@@ -170,6 +179,8 @@
   function applyText() {
     document.documentElement.lang = state.lang;
     document.body.dataset.lang = state.lang;
+    // 공유·검색에 보이는 문서 제목도 고른 언어를 따른다.
+    if (STORY.title && STORY.title[state.lang]) document.title = STORY.title[state.lang];
 
     STORY.scenes.forEach((s, i) => {
       const sec = els[i];
@@ -332,7 +343,11 @@
     }
   });
 
-  function narrationSrc() { return "assets/audio/nar-" + state.lang + "-" + state.index + ".mp3"; }
+  function narrationSrc() {
+    const s = STORY.scenes[state.index];
+    if (s && s.audio) return s.audio.replace("{lang}", state.lang);
+    return "assets/audio/nar-" + state.lang + "-" + state.index + ".mp3";
+  }
 
   function sceneText() {
     const s = STORY.scenes[state.index];
