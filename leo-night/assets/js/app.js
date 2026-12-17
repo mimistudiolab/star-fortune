@@ -493,12 +493,12 @@
     ctx2d.setTransform(fx.dpr, 0, 0, fx.dpr, 0, 0);
 
     fx.stars = [];
-    const n = Math.round((fx.w * fx.h) / 13000);
-    for (let i = 0; i < Math.min(140, Math.max(45, n)); i++) {
+    const n = Math.round((fx.w * fx.h) / 8000);
+    for (let i = 0; i < Math.min(240, Math.max(70, n)); i++) {
       fx.stars.push({
         x: Math.random() * fx.w, y: Math.random() * fx.h * 0.75,
-        r: Math.random() * 1.5 + 0.4, p: Math.random() * Math.PI * 2,
-        sp: 0.6 + Math.random() * 1.4, gold: Math.random() > 0.55
+        r: Math.random() * 1.7 + 0.4, p: Math.random() * Math.PI * 2,
+        sp: 0.6 + Math.random() * 1.6, gold: Math.random() > 0.42
       });
     }
     fx.dust = [];
@@ -520,30 +520,48 @@
     if (kind === "bubble") {
       fx.dust.push({ kind: "bubble", x, y: fx.h + 20, r: 6 + Math.random() * 20, vy: -(18 + Math.random() * 30), vx: (Math.random() - 0.5) * 12, life: 0, max: 11 + Math.random() * 5, hue: 190 + Math.random() * 60 });
     } else if (kind === "sparkle") {
-      fx.dust.push({ kind: "spark", x: Math.random() * fx.w, y: Math.random() * fx.h * 0.9, r: 1.5 + Math.random() * 3, vy: -(6 + Math.random() * 18), vx: (Math.random() - 0.5) * 10, life: 0, max: 4 + Math.random() * 4, hue: 40 });
+      const cols = ["rgba(255,226,150,1)", "rgba(255,250,220,1)", "rgba(255,180,220,1)", "rgba(190,230,255,1)", "rgba(200,255,220,1)"];
+      fx.dust.push({ kind: "spark", x: Math.random() * fx.w, y: Math.random() * fx.h * 0.92, r: 1.6 + Math.random() * 3.6, vy: -(8 + Math.random() * 22), vx: (Math.random() - 0.5) * 12, life: 0, max: 4 + Math.random() * 4, col: cols[(Math.random() * cols.length) | 0], shape: Math.random() > 0.6 ? "star" : "dot" });
     } else {
-      fx.dust.push({ kind: "spark", x, y: -10, r: 1 + Math.random() * 2.4, vy: 20 + Math.random() * 40, vx: (Math.random() - 0.5) * 14, life: 0, max: 7 + Math.random() * 5, hue: 45 });
+      fx.dust.push({ kind: "spark", x, y: -10, r: 1.2 + Math.random() * 2.8, vy: 24 + Math.random() * 46, vx: (Math.random() - 0.5) * 16, life: 0, max: 7 + Math.random() * 5, col: "rgba(255,226,150,1)", shape: "star" });
     }
   }
 
   function burst(x, y, n, mode) {
     const colors = mode === "bubble"
-      ? ["rgba(170,230,255,.9)", "rgba(255,255,255,.85)", "rgba(200,240,255,.75)"]
-      : ["rgba(255,214,130,.95)", "rgba(255,246,220,.95)", "rgba(255,180,80,.9)", "rgba(190,220,255,.7)"];
+      ? ["rgba(180,235,255,.95)", "rgba(255,255,255,.95)", "rgba(205,245,255,.85)", "rgba(255,200,240,.85)"]
+      : ["rgba(255,214,130,1)", "rgba(255,248,225,1)", "rgba(255,170,80,.95)", "rgba(255,150,205,.95)", "rgba(170,215,255,.9)", "rgba(190,255,215,.9)"];
     const parts = [];
-    const count = n || 26;
+    const count = n || 34;
     for (let i = 0; i < count; i++) {
       const a = Math.random() * Math.PI * 2;
-      const sp = 40 + Math.random() * 190;
+      const sp = 50 + Math.random() * 240;
+      const shapes = mode === "bubble" ? ["bubble", "star", "dot"] : ["star", "star", "heart", "note", "dot"];
       parts.push({
-        x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 40,
-        r: (mode === "bubble" ? 2.5 : 2) + Math.random() * (mode === "bubble" ? 6 : 4),
-        rot: Math.random() * Math.PI, vr: (Math.random() - 0.5) * 4,
+        x, y, vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 50,
+        r: (mode === "bubble" ? 2.6 : 2.4) + Math.random() * (mode === "bubble" ? 7 : 5),
+        rot: Math.random() * Math.PI, vr: (Math.random() - 0.5) * 5,
         c: colors[(Math.random() * colors.length) | 0],
-        shape: mode === "bubble" ? "bubble" : (Math.random() > 0.45 ? "star" : "dot")
+        shape: shapes[(Math.random() * shapes.length) | 0]
       });
     }
-    fx.bursts.push({ x, y, parts, life: 0, max: 1.25, ring: mode !== "bubble" });
+    fx.bursts.push({ x, y, parts, life: 0, max: 1.45, ring: mode !== "bubble" });
+  }
+
+  function heartShape(g, x, y, r, rot) {
+    g.save(); g.translate(x, y); g.rotate(rot || 0); g.beginPath();
+    g.moveTo(0, r * 0.75);
+    g.bezierCurveTo(-r * 1.5, -r * 0.35, -r * 0.55, -r * 1.35, 0, -r * 0.45);
+    g.bezierCurveTo(r * 0.55, -r * 1.35, r * 1.5, -r * 0.35, 0, r * 0.75);
+    g.closePath(); g.fill(); g.restore();
+  }
+
+  function noteShape(g, x, y, r, rot) {
+    g.save(); g.translate(x, y); g.rotate(rot || 0);
+    g.beginPath(); g.ellipse(0, r * 0.6, r * 0.62, r * 0.48, -0.4, 0, Math.PI * 2); g.fill();
+    g.fillRect(r * 0.42, -r * 1.05, r * 0.24, r * 1.7);
+    g.beginPath(); g.moveTo(r * 0.6, -r * 1.05); g.quadraticCurveTo(r * 1.35, -r * 0.75, r * 0.7, -r * 0.25); g.closePath(); g.fill();
+    g.restore();
   }
 
   function drawFx() {
@@ -554,17 +572,28 @@
 
     // 별
     ctx2d.save();
+    ctx2d.globalCompositeOperation = "lighter";
     for (const s of fx.stars) {
       const tw = 0.45 + 0.55 * (0.5 + 0.5 * Math.sin(t * s.sp + s.p));
-      ctx2d.globalAlpha = 0.55 * tw;
-      ctx2d.fillStyle = s.gold ? "rgba(255,226,166,1)" : "rgba(226,240,255,1)";
+      ctx2d.globalAlpha = 0.7 * tw;
+      ctx2d.fillStyle = s.gold ? "rgba(255,226,166,1)" : "rgba(222,238,255,1)";
+      const rr = s.r * (0.85 + tw * 0.6);
       ctx2d.beginPath();
-      ctx2d.arc(s.x, s.y, s.r * (0.8 + tw * 0.5), 0, Math.PI * 2);
+      ctx2d.arc(s.x, s.y, rr, 0, Math.PI * 2);
       ctx2d.fill();
-      if (s.r > 1.2) {
-        ctx2d.globalAlpha = 0.3 * tw;
-        ctx2d.fillRect(s.x - s.r * 4, s.y - 0.4, s.r * 8, 0.8);
-        ctx2d.fillRect(s.x - 0.4, s.y - s.r * 4, 0.8, s.r * 8);
+      // 발광 후광
+      const g = ctx2d.createRadialGradient(s.x, s.y, 0, s.x, s.y, rr * 7);
+      g.addColorStop(0, s.gold ? "rgba(255,214,140," + (0.36 * tw) + ")" : "rgba(190,222,255," + (0.3 * tw) + ")");
+      g.addColorStop(1, "rgba(255,214,140,0)");
+      ctx2d.fillStyle = g;
+      ctx2d.beginPath();
+      ctx2d.arc(s.x, s.y, rr * 7, 0, Math.PI * 2);
+      ctx2d.fill();
+      if (s.r > 1.1) {
+        ctx2d.globalAlpha = 0.5 * tw;
+        ctx2d.fillStyle = "rgba(255,240,200,1)";
+        ctx2d.fillRect(s.x - s.r * 5, s.y - 0.5, s.r * 10, 1);
+        ctx2d.fillRect(s.x - 0.5, s.y - s.r * 5, 1, s.r * 10);
       }
     }
     ctx2d.restore();
@@ -573,10 +602,11 @@
     fx.nextDust -= 0.016;
     if (fx.nextDust <= 0) {
       const amb = fx.ambient;
-      if (amb === "bubbles") spawnDust("bubble");
-      else if (amb === "sparkle") spawnDust("sparkle");
-      else if (amb === "starfall") spawnDust(t > 0 && Math.random() > 0.6 ? "sparkle" : "fall");
-      fx.nextDust = amb === "bubbles" ? 0.16 : (amb === "sparkle" ? 0.12 : 0.22);
+      if (amb === "bubbles") { spawnDust("bubble"); if (Math.random() > 0.55) spawnDust("sparkle"); }
+      else if (amb === "sparkle") spawnDust(Math.random() > 0.35 ? "sparkle" : "fall");
+      else if (amb === "starfall") spawnDust(t > 0 && Math.random() > 0.45 ? "sparkle" : "fall");
+      else if (Math.random() > 0.7) spawnDust("sparkle");
+      fx.nextDust = amb === "bubbles" ? 0.075 : (amb === "sparkle" ? 0.055 : 0.1);
     }
 
     for (let i = fx.dust.length - 1; i >= 0; i--) {
@@ -588,6 +618,7 @@
       const a = Math.max(0, Math.min(1, p.life / 0.6)) * Math.max(0, Math.min(1, (p.max - p.life) / 1.4));
       if (p.life > p.max || p.y < -40 || p.y > fx.h + 40) { fx.dust.splice(i, 1); continue; }
       ctx2d.save();
+      ctx2d.globalCompositeOperation = "lighter";
       if (p.kind === "bubble") {
         ctx2d.globalAlpha = a * 0.55;
         const g = ctx2d.createRadialGradient(p.x - p.r * 0.3, p.y - p.r * 0.3, p.r * 0.1, p.x, p.y, p.r);
@@ -598,9 +629,10 @@
         ctx2d.beginPath(); ctx2d.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx2d.fill();
         ctx2d.strokeStyle = "rgba(255,255,255,.5)"; ctx2d.lineWidth = 0.7; ctx2d.stroke();
       } else {
-        ctx2d.globalAlpha = a * 0.9;
-        ctx2d.fillStyle = "rgba(255,222,150,1)";
-        star4(ctx2d, p.x, p.y, p.r, p.life * 1.6);
+        ctx2d.globalAlpha = a;
+        ctx2d.fillStyle = p.col || "rgba(255,222,150,1)";
+        if (p.shape === "star") star4(ctx2d, p.x, p.y, p.r * 1.3, p.life * 1.6);
+        else { ctx2d.beginPath(); ctx2d.arc(p.x, p.y, p.r * 0.8, 0, Math.PI * 2); ctx2d.fill(); }
       }
       ctx2d.restore();
     }
@@ -608,7 +640,7 @@
     // 별똥별
     fx.nextStreak -= 0.016;
     if (fx.nextStreak <= 0) {
-      fx.nextStreak = 3.2 + Math.random() * 4.5;
+      fx.nextStreak = 1.9 + Math.random() * 3.2;
       if (fx.ambient === "starfall" || Math.random() > 0.5) {
         fx.streaks.push({ x: fx.w * (0.35 + Math.random() * 0.7), y: -20, vx: -120 - Math.random() * 120, vy: 220 + Math.random() * 160, life: 0, max: 1.6, len: 90 + Math.random() * 90 });
       }
@@ -622,7 +654,7 @@
       const grd = ctx2d.createLinearGradient(s.x, s.y, nx, ny);
       grd.addColorStop(0, "rgba(255,240,200," + (0.85 * a) + ")");
       grd.addColorStop(1, "rgba(255,220,150,0)");
-      ctx2d.strokeStyle = grd; ctx2d.lineWidth = 1.7; ctx2d.lineCap = "round";
+      ctx2d.strokeStyle = grd; ctx2d.lineWidth = 2.4; ctx2d.lineCap = "round";
       ctx2d.beginPath(); ctx2d.moveTo(s.x, s.y); ctx2d.lineTo(nx, ny); ctx2d.stroke();
     }
 
@@ -634,6 +666,7 @@
       const a = 1 - b.life / b.max;
       ctx2d.save();
       ctx2d.globalAlpha = a;
+      ctx2d.globalCompositeOperation = "lighter";
       if (b.ring) {
         ctx2d.strokeStyle = "rgba(255,224,160," + (0.6 * a) + ")";
         ctx2d.lineWidth = 1.4;
@@ -646,7 +679,9 @@
         const py = p.y + p.vy * b.life + 60 * b.life * b.life;
         ctx2d.globalAlpha = a;
         ctx2d.fillStyle = p.c;
-        if (p.shape === "star") star4(ctx2d, px, py, p.r, p.rot + p.vr * b.life);
+        if (p.shape === "star") star4(ctx2d, px, py, p.r * 1.15, p.rot + p.vr * b.life);
+        else if (p.shape === "heart") heartShape(ctx2d, px, py, p.r * 1.1, p.rot + p.vr * b.life);
+        else if (p.shape === "note") noteShape(ctx2d, px, py, p.r * 1.1, p.rot + p.vr * b.life);
         else if (p.shape === "bubble") {
           ctx2d.beginPath(); ctx2d.arc(px, py, p.r, 0, Math.PI * 2); ctx2d.fill();
           ctx2d.strokeStyle = "rgba(255,255,255,.6)"; ctx2d.lineWidth = 0.6; ctx2d.stroke();
@@ -663,8 +698,8 @@
   /* ---------- 터치 반응 ---------- */
   function tapAt(x, y) {
     const amb = (STORY.scenes[state.index].ambient) || "stars";
-    if (amb === "bubbles") { burst(x, y, 16, "bubble"); sfxBubble(); }
-    else { burst(x, y, 30, "star"); sfxSparkle(); }
+    if (amb === "bubbles") { burst(x, y, 24, "bubble"); sfxBubble(); }
+    else { burst(x, y, 40, "star"); sfxSparkle(); }
     if (navigator.vibrate) { try { navigator.vibrate(12); } catch (e) {} }
   }
 

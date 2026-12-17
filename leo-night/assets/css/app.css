@@ -85,23 +85,31 @@ a{color:inherit;}
 }
 .caption-inner{
   display:inline-block; max-width:660px; padding:11px 18px 13px; border-radius:22px; word-break:keep-all;
-  background:linear-gradient(180deg, rgba(6,10,26,.52), rgba(6,10,26,.74));
+  background:linear-gradient(180deg, rgba(5,8,22,.62), rgba(5,8,22,.82));
   border:1px solid rgba(255,214,150,.20);
-  box-shadow:0 14px 38px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,240,214,.10);
+  box-shadow:0 16px 44px rgba(0,0,0,.62), 0 0 0 1px rgba(255,214,150,.10), inset 0 1px 0 rgba(255,240,214,.12);
   backdrop-filter:blur(7px); -webkit-backdrop-filter:blur(7px);
 }
 .line{
   display:block; margin:.16em 0;
   font-family:"Jua","Baloo 2",Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;
-  font-weight:700;
-  font-size:clamp(22px,6.2vw,29px); line-height:1.42; letter-spacing:-.005em; word-break:keep-all; overflow-wrap:anywhere;
+  font-weight:800;
+  font-size:clamp(24px,6.9vw,30px); line-height:1.45; letter-spacing:-.005em; word-break:keep-all; overflow-wrap:anywhere;
   color:#fffdf6;
   text-shadow:0 2px 4px rgba(0,0,0,.55), 0 3px 18px rgba(0,0,0,.75), 0 0 30px rgba(255,200,110,.22);
   -webkit-text-stroke:.35px rgba(0,0,0,.22);
   opacity:0; transform:translateY(16px);
 }
 .scene[data-state="active"] .line{animation:lineIn .85s cubic-bezier(.2,.7,.3,1) both; animation-delay:calc(var(--i,0) * .16s + .28s);}
-.line.em{color:#ffe1a3; font-weight:800; font-size:clamp(26px,7.4vw,34px); text-shadow:0 2px 4px rgba(0,0,0,.6), 0 4px 22px rgba(0,0,0,.8), 0 0 34px rgba(255,190,90,.35);}
+.line.em{
+  font-weight:900; font-size:clamp(27px,7.9vw,34px);
+  background:linear-gradient(100deg,#fff3cf 8%,#ffd27a 30%,#fffbe9 48%,#ffc25e 66%,#fff1c9 90%);
+  background-size:260% 100%; -webkit-background-clip:text; background-clip:text; color:transparent;
+  -webkit-text-stroke:.6px rgba(60,26,0,.28);
+  filter:drop-shadow(0 2px 3px rgba(0,0,0,.75)) drop-shadow(0 0 16px rgba(255,190,90,.55));
+  animation:lineShimmer 6s linear infinite;
+}
+@keyframes lineShimmer{to{background-position:260% 0;}}
 @keyframes lineIn{to{opacity:1; transform:none;}}
 
 /* ===== 표지 ===== */
@@ -117,15 +125,16 @@ a{color:inherit;}
 }
 .cover-title{
   font-family:"Jua","Baloo 2",Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif; font-weight:700;
-  font-size:clamp(29px,8.4vw,44px); text-wrap:balance; word-break:keep-all; line-height:1.22; margin:0; letter-spacing:-.01em;
+  font-size:clamp(34px,9.6vw,46px); font-weight:900; text-wrap:balance; word-break:keep-all; line-height:1.2; margin:0; letter-spacing:-.01em;
   -webkit-text-stroke:1.1px rgba(38,16,0,.35);
   background:linear-gradient(100deg,#fff4d8 10%,#ffd27a 34%,#fff8e6 52%,#f3b45c 70%,#ffeccb 90%);
   background-size:280% 100%;
   -webkit-background-clip:text; background-clip:text; color:transparent;
-  filter:drop-shadow(0 3px 18px rgba(255,190,90,.38));
-  animation:shimmer 7s linear infinite;
+  filter:drop-shadow(0 3px 10px rgba(255,200,110,.55)) drop-shadow(0 0 26px rgba(255,180,70,.45));
+  animation:shimmer 5s linear infinite, titleGlow 3.6s ease-in-out infinite;
 }
 @keyframes shimmer{to{background-position:280% 0;}}
+@keyframes titleGlow{0%,100%{filter:drop-shadow(0 3px 10px rgba(255,200,110,.5)) drop-shadow(0 0 22px rgba(255,180,70,.35));}50%{filter:drop-shadow(0 3px 14px rgba(255,220,150,.75)) drop-shadow(0 0 34px rgba(255,190,80,.6));}}
 .cover-sub{
   margin:12px auto 0; max-width:380px; font-size:clamp(15px,4.1vw,17px); line-height:1.55; word-break:keep-all;
   color:#fff6e0; text-shadow:0 2px 10px rgba(0,0,0,.85), 0 0 22px rgba(0,0,0,.5);
