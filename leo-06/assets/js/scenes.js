@@ -38,8 +38,8 @@ window.STORY = {
           "아기 사자 레오의 신나는 하루!"
         ],
         "en": [
-          "We're at the playground.",
-          "A happy day with little Leo!"
+          "Here we are at the playground!",
+          "What a happy day with Leo!"
         ]
       }
     },
@@ -58,8 +58,8 @@ window.STORY = {
           "줄을 서 있어요."
         ],
         "en": [
-          "We're at the playground.",
-          "Friends are standing in line",
+          "Leo runs to the playground.",
+          "His friends are all lined up",
           "in front of the slide."
         ]
       }
@@ -78,8 +78,8 @@ window.STORY = {
           "차례차례, 얌전히."
         ],
         "en": [
-          "Leo stands at the back of the line.",
-          "One by one, nice and calm."
+          "Leo lines up too.",
+          "Right at the back, one by one."
         ]
       }
     },
@@ -98,9 +98,9 @@ window.STORY = {
           "기다림도 심심하지 않아요."
         ],
         "en": [
-          "While waiting, Leo counts.",
+          "While he waits, Leo counts.",
           "One, two, three!",
-          "Waiting isn't boring at all."
+          "Waiting is not boring at all."
         ]
       }
     },
@@ -119,9 +119,9 @@ window.STORY = {
           "와, 정말 재미있겠다!"
         ],
         "en": [
-          "The rabbit friend zooms down",
-          "the slide with a happy cheer.",
-          "Wow, that looks fun!"
+          "The rabbit friend whooshes down.",
+          "Wheee! Down the slide!",
+          "Wow, that looks like fun!"
         ]
       }
     },
@@ -139,7 +139,7 @@ window.STORY = {
           "레오의 심장이 두근두근."
         ],
         "en": [
-          "Only one friend is left now.",
+          "Now only one friend is left.",
           "Leo's heart goes thump, thump."
         ]
       }
@@ -159,9 +159,9 @@ window.STORY = {
           "그래도 새치기는 안 돼요."
         ],
         "en": [
-          "The wish to go first",
-          "wiggles and wriggles.",
-          "But cutting the line is not okay."
+          "A little wish wiggles in him:",
+          "\"I want to go first!\"",
+          "But cutting in is not okay."
         ]
       }
     },
@@ -180,7 +180,7 @@ window.STORY = {
         ],
         "en": [
           "Leo takes one small step back.",
-          "What a lovely, patient heart!"
+          "What a patient heart he has!"
         ]
       }
     },
@@ -195,11 +195,11 @@ window.STORY = {
       "lines": {
         "ko": [
           "드디어 레오 차례!",
-          "위이잉— 신나게 미끄럼틀!"
+          "위이잉, 신나게 미끄럼틀!"
         ],
         "en": [
-          "At last, it's Leo's turn!",
-          "Wheee — down the slide!"
+          "At last, it is Leo's turn!",
+          "Zoom! Down the slide he goes!"
         ]
       }
     },
@@ -219,8 +219,8 @@ window.STORY = {
           "기다려 주면, 모두가 웃어요."
         ],
         "en": [
-          "At the bottom, Leo tells his friend,",
-          "\"Now it's your turn!\"",
+          "At the bottom, Leo turns around.",
+          "\"Your turn now!\" he says.",
           "When we wait, everyone smiles."
         ]
       }
