@@ -342,6 +342,16 @@ a{color:inherit;}
   .lock{ width:min(470px, 92vw); left:50%; right:auto; transform:translateX(-50%); border-radius:30px; }
 }
 
+.scene[data-kind="cover"] .cover-title{filter:drop-shadow(0 3px 10px rgba(0,0,0,.55)) drop-shadow(0 0 26px rgba(255,190,70,.45));}
+body[data-lang="en"] .line, body[data-lang="en"] .cover-title, body[data-lang="en"] .cover-sub, body[data-lang="en"] .ending h3{
+  font-family:"Baloo 2","Jua",Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;
+}
+body[data-lang="en"] .line{font-size:clamp(23px,5.9vw,27px); letter-spacing:0;}
+body[data-lang="en"] .line.em{font-size:clamp(23px,5.9vw,27px);}
+body[data-lang="en"] .cover-title{font-size:clamp(31px,8.6vw,42px);}
+body[data-lang="en"] .caption{padding:0 6px;}
+body[data-lang="en"] .caption-inner{max-width:none; width:100%; padding:11px 12px 13px;}
+
 /* ===== 밝은 낮 장면에서도 표지 제목 대비 확보 ===== */
 .scene[data-kind="cover"] .art::after{
   background:

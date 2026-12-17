@@ -4,7 +4,7 @@ window.STORY = {
   "id": "leo-06",
   "title": {
     "ko": "내 차례를 기다려요",
-    "en": "Waiting for My Turn"
+    "en": "Leo Waits for His Turn"
   },
   "titleLines": {
     "ko": [
@@ -18,7 +18,7 @@ window.STORY = {
   },
   "subtitle": {
     "ko": "줄을 서고, 차례를 지키고, 친구를 배려하는 하루",
-    "en": "A day of lining up, taking turns, and being kind to friends"
+    "en": "A gentle story about lining up, waiting your turn, and being kind to friends."
   },
   "badge": "PLAYGROUND STORY",
   "freeScenes": 2,
@@ -38,8 +38,8 @@ window.STORY = {
           "아기 사자 레오의 신나는 하루!"
         ],
         "en": [
-          "Here we are at the playground!",
-          "What a happy day with Leo!"
+          "Off to the playground!",
+          "What a fun day with Leo!"
         ]
       }
     },
@@ -100,7 +100,7 @@ window.STORY = {
         "en": [
           "While he waits, Leo counts.",
           "One, two, three!",
-          "Waiting is not boring at all."
+          "Counting makes waiting fun!"
         ]
       }
     },
@@ -119,7 +119,7 @@ window.STORY = {
           "와, 정말 재미있겠다!"
         ],
         "en": [
-          "The rabbit friend whooshes down.",
+          "Rabbit whooshes down.",
           "Wheee! Down the slide!",
           "Wow, that looks like fun!"
         ]
@@ -140,7 +140,7 @@ window.STORY = {
         ],
         "en": [
           "Now only one friend is left.",
-          "Leo's heart goes thump, thump."
+          "His heart goes thump, thump."
         ]
       }
     },
@@ -159,9 +159,9 @@ window.STORY = {
           "그래도 새치기는 안 돼요."
         ],
         "en": [
-          "A little wish wiggles in him:",
-          "\"I want to go first!\"",
-          "But cutting in is not okay."
+          "A wish wiggles inside him!",
+          "“I want to go first!”",
+          "But cutting in line is not okay."
         ]
       }
     },
@@ -180,7 +180,7 @@ window.STORY = {
         ],
         "en": [
           "Leo takes one small step back.",
-          "What a patient heart he has!"
+          "What a patient little lion!"
         ]
       }
     },
@@ -219,9 +219,9 @@ window.STORY = {
           "기다려 주면, 모두가 웃어요."
         ],
         "en": [
-          "At the bottom, Leo turns around.",
-          "\"Your turn now!\" he says.",
-          "When we wait, everyone smiles."
+          "Leo turns around.",
+          "“Your turn now!” he says.",
+          "Waiting makes us all smile."
         ]
       }
     }

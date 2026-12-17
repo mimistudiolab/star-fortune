@@ -73,19 +73,19 @@
       lockTitle: "All 10 scenes are open",
       lockDesc: "Korean and English narration, plus background music.<br>Turn the pages slowly, together.",
       lockItem1: "All 10 scenes · Korean & English narration",
-      lockItem2: "Background music · motion art",
+      lockItem2: "Background music · animated art",
       lockItem3: "Unlimited access, anytime",
-      cta1: "Get access on Smart Store",
-      cta2: "Buy on Kmong",
+      cta1: "Get the storybook",
+      cta2: "Buy on Gumroad",
       trial: "Open full preview (for review)",
       note: "The review preview opens only on this device.",
-      readPlay: "Read this page aloud",
-      readPause: "Pause narration",
-      autoOn: "Auto read", autoOff: "Auto read",
+      readPlay: "Read to me",
+      readPause: "Pause reading",
+      autoOn: "Auto-read", autoOff: "Auto-read",
       bgmOn: "Music", bgmOff: "Music",
-      endedTitle: "The end",
+      endedTitle: "The End",
       endedDesc: "You did beautifully today!",
-      again: "Read it again",
+      again: "Read it again!",
       toastAudioMissing: "The narration is still being prepared.",
       toastTrial: "Full preview unlocked. Please use it for review only.",
       toastBuy: "The purchase page is being prepared.",
@@ -93,6 +93,7 @@
     }
   };
   const t = (k) => (I18N[state.lang] && I18N[state.lang][k]) || I18N.ko[k] || "";
+  const pageLabel = (n) => (state.lang === "en" ? "Page " + n : n + "번째 장면");
 
   /* ---------- DOM ---------- */
   const stage = $("#stage");
@@ -203,6 +204,7 @@
           tEl.appendChild(document.createTextNode(part));
           if (pi < tl.length - 1) tEl.appendChild(document.createElement("br"));
         });
+        tEl.setAttribute("aria-label", tl.join(" "));
         $(".cover-sub", sec).textContent = STORY.subtitle[state.lang];
       }
       if (s.ending) {
@@ -219,6 +221,14 @@
     });
     $(".lang-cur").textContent = state.lang === "ko" ? "한국어" : "English";
     langBtn.setAttribute("aria-label", state.lang === "ko" ? "Switch to English" : "한국어로 바꾸기");
+    const A = state.lang === "en"
+      ? { stage: "Storybook", sound: "Sound on and off", prev: "Previous page", next: "Next page", dots: "Choose a page" }
+      : { stage: "동화책", sound: "소리 켜기/끄기", prev: "이전 장면", next: "다음 장면", dots: "장면 선택" };
+    stage.setAttribute("aria-label", A.stage);
+    soundBtn.setAttribute("aria-label", A.sound);
+    prevBtn.setAttribute("aria-label", A.prev);
+    nextBtn.setAttribute("aria-label", A.next);
+    dotsEl.setAttribute("aria-label", A.dots);
     readBtn.setAttribute("aria-label", t("readPlay"));
     updateReadUI();
   }
@@ -281,7 +291,7 @@
       const b = document.createElement("button");
       b.type = "button";
       b.className = "dot" + (i === state.index ? " active" : "") + (i >= STORY.freeScenes && !state.unlocked ? " locked" : "");
-      b.setAttribute("aria-label", (i + 1) + "번째 장면");
+      b.setAttribute("aria-label", pageLabel(i + 1));
       b.addEventListener("click", () => go(i));
       dotsEl.appendChild(b);
     });
