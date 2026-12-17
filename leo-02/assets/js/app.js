@@ -70,22 +70,22 @@
       langLabel: "English",
       lockEyebrow: "From here",
       lockTitle: "The story continues",
-      lockDesc: "All 10 scenes with Korean · English narration.",
+      lockDesc: "All 10 scenes, with read-aloud narration.",
       lockItem1: "All 10 scenes · Korean & English narration",
-      lockItem2: "Background music · motion art",
+      lockItem2: "Background music · animated art",
       lockItem3: "Unlimited access, anytime",
       cta1: "See how to get it",
       cta2: "See how to get it",
       trial: "Open all pages",
       note: "Opens on this device only.",
-      readPlay: "Read this page aloud",
-      readPause: "Pause narration",
-      autoOn: "Auto read", autoOff: "Auto read",
+      readPlay: "Read to me",
+      readPause: "Pause reading",
+      autoOn: "Auto-read", autoOff: "Auto-read",
       bgmOn: "Happy music", bgmOff: "Happy music",
-      endedTitle: "The end",
+      endedTitle: "The End",
       endedEndPlaceholder: "",
-      endedDesc: "Eat your rainbow and tomorrow you'll be strong.",
-      again: "Read it again",
+      endedDesc: "Rainbow yum-yum mission: complete!",
+      again: "Read it again!",
       toastAudioMissing: "The narration is still being prepared.",
       toastTrial: "All pages are open.",
       toastBuy: "The purchase page is being prepared.",
@@ -219,6 +219,23 @@
       if (I18N[state.lang][key] !== undefined) el.innerHTML = I18N[state.lang][key];
     });
     $(".lang-cur").textContent = state.lang === "ko" ? "한국어" : "English";
+
+    // 접근성 라벨·공유 메타데이터도 고른 언어를 따른다 (영문 검수 반영)
+    const EN = state.lang === "en";
+    stage.setAttribute("aria-label", EN ? "Storybook" : "동화책");
+    soundBtn.setAttribute("aria-label", EN ? "Sound on or off" : "소리 켜기/끄기");
+    prevBtn.setAttribute("aria-label", EN ? "Previous page" : "이전 장면");
+    nextBtn.setAttribute("aria-label", EN ? "Next page" : "다음 장면");
+    dotsEl.setAttribute("aria-label", EN ? "Choose a page" : "장면 선택");
+    document.querySelectorAll(".scene[data-kind='cover'] .cover-title").forEach((h) => {
+      h.setAttribute("aria-label", STORY.title[state.lang] || "");
+    });
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute("content", EN ? STORY.subtitle.en : STORY.subtitle.ko);
+    const ogT = document.querySelector('meta[property="og:title"]');
+    if (ogT) ogT.setAttribute("content", STORY.title[state.lang] || STORY.title.ko);
+    const ogD = document.querySelector('meta[property="og:description"]');
+    if (ogD) ogD.setAttribute("content", EN ? STORY.subtitle.en : STORY.subtitle.ko);
     langBtn.setAttribute("aria-label", state.lang === "ko" ? "Switch to English" : "한국어로 바꾸기");
     readBtn.setAttribute("aria-label", t("readPlay"));
     updateReadUI();
@@ -282,7 +299,7 @@
       const b = document.createElement("button");
       b.type = "button";
       b.className = "dot" + (i === state.index ? " active" : "") + (i >= STORY.freeScenes && !state.unlocked ? " locked" : "");
-      b.setAttribute("aria-label", (i + 1) + "번째 장면");
+      b.setAttribute("aria-label", state.lang === "en" ? ("Page " + (i + 1)) : ((i + 1) + "번째 장면"));
       b.addEventListener("click", () => go(i));
       dotsEl.appendChild(b);
     });

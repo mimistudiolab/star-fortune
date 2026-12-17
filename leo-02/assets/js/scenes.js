@@ -18,7 +18,7 @@ window.STORY = {
   },
   "subtitle": {
     "ko": "채소와 과일을 골고루 먹는 용기 이야기",
-    "en": "A brave story about eating vegetables and fruit, one color at a time"
+    "en": "A brave little story about eating fruits and veggies, one color at a time."
   },
   "badge": {
     "ko": "GOOD HABITS",
@@ -41,7 +41,7 @@ window.STORY = {
         ],
         "en": [
           "Leo does not like vegetables.",
-          "Yum, yum, here comes the rainbow mission!"
+          "Yum, yum! The rainbow mission begins!"
         ]
       },
       "video": "assets/video/cover.mp4"
@@ -60,9 +60,9 @@ window.STORY = {
           "레오는 고개를 돌렸어요. \"싫어!\""
         ],
         "en": [
-          "Broccoli and carrots",
+          "Green broccoli and orange carrots",
           "plop onto his plate.",
-          "\"No, thank you!\" says Leo."
+          "“No, thank you!” says Leo."
         ]
       },
       "video": "assets/video/push.mp4"
@@ -81,8 +81,8 @@ window.STORY = {
         ],
         "en": [
           "Mama Lion smiles.",
-          "\"Eat a rainbow, Leo,",
-          "and your tummy will sparkle!\""
+          "“Eat a rainbow, Leo,",
+          "and your tummy will sparkle!”"
         ]
       }
     },
@@ -119,7 +119,7 @@ window.STORY = {
         ],
         "en": [
           "Crunch, crunch! Orange carrots.",
-          "Strong teeth, just like a bunny."
+          "Strong teeth, just like a bunny’s!"
         ]
       },
       "video": "assets/video/orange.mp4"
@@ -156,7 +156,7 @@ window.STORY = {
         ],
         "en": [
           "Pop, pop! Purple grapes.",
-          "A rainbow bursts in Leo's mouth."
+          "A rainbow bursts in Leo’s mouth."
         ]
       },
       "video": "assets/video/purple.mp4"
@@ -175,7 +175,7 @@ window.STORY = {
         ],
         "en": [
           "Soon the plate is shining clean.",
-          "And Leo's tummy sparkles too!"
+          "And Leo’s tummy sparkles too!"
         ]
       },
       "video": "assets/video/empty.mp4"
@@ -194,7 +194,7 @@ window.STORY = {
         ],
         "en": [
           "Leo lifts a big block up high.",
-          "\"Wow! I am super strong!\""
+          "“Wow! I am super strong!”"
         ]
       },
       "video": "assets/video/power.mp4"
@@ -214,7 +214,7 @@ window.STORY = {
         ],
         "en": [
           "Eat your rainbow every day,",
-          "and you will play strong tomorrow.",
+          "and you can play and play tomorrow.",
           "Good night, Leo!"
         ]
       },
