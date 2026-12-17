@@ -317,3 +317,26 @@ a{color:inherit;}
   .aurora{animation:none;}
   .scene{transition:opacity .4s ease !important;}
 }
+
+/* ===== 넓은 화면: 동화책 프레임 ===== */
+@media (min-width: 600px){
+  body{
+    background:
+      radial-gradient(70% 60% at 50% 12%, rgba(38,54,110,.55), transparent 70%),
+      radial-gradient(60% 50% at 80% 90%, rgba(120,80,40,.18), transparent 70%),
+      #05070f;
+  }
+  #fx{ opacity:.75; }
+  #stage{
+    left:50%; right:auto; top:50%; bottom:auto; transform:translate(-50%,-50%);
+    width:min(470px, 92vw); height:min(880px, 94dvh);
+    border-radius:30px; overflow:hidden;
+    box-shadow:0 40px 120px rgba(0,0,0,.8), 0 0 0 1px rgba(255,214,150,.22), 0 0 90px rgba(255,180,80,.10);
+  }
+  .topbar, .controls, .dots{
+    width:min(470px, 92vw); left:50%; right:auto; transform:translateX(-50%);
+  }
+  .topbar{ border-radius:0 0 18px 18px; }
+  .pager{ right:auto; left:calc(50% + min(235px, 46vw) - 44px); }
+  .lock{ width:min(470px, 92vw); left:50%; right:auto; transform:translateX(-50%); border-radius:30px; }
+}
