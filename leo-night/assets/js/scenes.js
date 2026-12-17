@@ -13,7 +13,7 @@ window.STORY = {
     {
       id: "cover",
       kind: "cover",
-      image: "assets/img/webp/scene-0-cover.webp",
+      image: "assets/img/scene-0-cover.webp",
       video: "assets/video/cover.mp4",
       motion: "kenburns",
       ambient: "stars",
@@ -25,7 +25,7 @@ window.STORY = {
     {
       id: "brush",
       kind: "scene",
-      image: "assets/img/webp/scene-1-brush.webp",
+      image: "assets/img/scene-1-brush.webp",
       video: "assets/video/brush.mp4",
       motion: "drift",
       ambient: "bubbles",
@@ -37,7 +37,7 @@ window.STORY = {
     {
       id: "toys",
       kind: "scene",
-      image: "assets/img/webp/scene-2-toys.webp",
+      image: "assets/img/scene-2-toys.webp",
       video: "assets/video/toys.mp4",
       motion: "kenburns",
       ambient: "sparkle",
@@ -49,7 +49,7 @@ window.STORY = {
     {
       id: "bed",
       kind: "scene",
-      image: "assets/img/webp/scene-3-bed.webp",
+      image: "assets/img/scene-3-bed.webp",
       video: "assets/video/bed.mp4",
       motion: "breathe",
       ambient: "sparkle",
@@ -61,8 +61,7 @@ window.STORY = {
     {
       id: "stars",
       kind: "scene",
-      image: "assets/img/webp/scene-4-stars.webp",
-      video: "assets/video/stars.mp4",
+      image: "assets/img/scene-4-stars.webp",
       motion: "drift",
       ambient: "starfall",
       lines: {
@@ -73,7 +72,7 @@ window.STORY = {
     {
       id: "mama",
       kind: "scene",
-      image: "assets/img/webp/scene-5-mama.webp",
+      image: "assets/img/scene-5-mama.webp",
       video: "assets/video/mama.mp4",
       motion: "breathe",
       ambient: "sparkle",
@@ -85,7 +84,7 @@ window.STORY = {
     {
       id: "sleep",
       kind: "scene",
-      image: "assets/img/webp/scene-6-sleep.webp",
+      image: "assets/img/scene-6-sleep.webp",
       video: "assets/video/sleep.mp4",
       motion: "breathe",
       ambient: "starfall",

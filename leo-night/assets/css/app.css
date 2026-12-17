@@ -80,8 +80,8 @@ a{color:inherit;}
 
 /* ===== 자막 ===== */
 .caption{
-  position:absolute; left:0; right:0; bottom:calc(var(--bar-h) + 46px + var(--safe-b));
-  z-index:3; padding:0 24px; text-align:center; pointer-events:none;
+  position:absolute; left:0; right:0; bottom:calc(var(--bar-h) + 52px + var(--safe-b));
+  z-index:3; padding:0 22px; text-align:center; pointer-events:none;
 }
 .caption-inner{display:inline-block; max-width:640px;}
 .line{
@@ -108,7 +108,7 @@ a{color:inherit;}
 }
 .cover-title{
   font-family:"Gowun Batang","Noto Serif KR",serif; font-weight:700;
-  font-size:clamp(30px,9vw,46px); line-height:1.24; margin:0; letter-spacing:-.02em;
+  font-size:clamp(26px,7.4vw,40px); text-wrap:balance; line-height:1.24; margin:0; letter-spacing:-.02em;
   background:linear-gradient(100deg,#fff4d8 10%,#ffd27a 34%,#fff8e6 52%,#f3b45c 70%,#ffeccb 90%);
   background-size:280% 100%;
   -webkit-background-clip:text; background-clip:text; color:transparent;
@@ -145,6 +145,10 @@ a{color:inherit;}
 .pill:active{transform:scale(.94);}
 .pill-lang{letter-spacing:.02em;}
 .pill-icon{width:34px; padding:0; font-size:14px;}
+.pill-icon .ico{display:none; align-items:center;}
+.pill-icon .ico-on{display:inline-flex;}
+.pill-icon[aria-pressed="false"] .ico-on{display:none;}
+.pill-icon[aria-pressed="false"] .ico-off{display:inline-flex;}
 .pill[aria-pressed="false"]{opacity:.62;}
 
 /* ===== 하단 컨트롤 ===== */
@@ -203,14 +207,14 @@ a{color:inherit;}
 
 /* ===== 잠금 화면 ===== */
 .lock{
-  position:fixed; inset:0; z-index:40; display:grid; place-items:center; padding:24px 18px;
+  position:fixed; inset:0; z-index:15; display:grid; place-items:center; padding:calc(64px + var(--safe-t)) 18px calc(var(--bar-h) + 54px + var(--safe-b));
   background:radial-gradient(120% 90% at 50% 0%, rgba(18,28,62,.72), rgba(3,6,14,.93));
   backdrop-filter:blur(13px); animation:fadeIn .45s ease both;
 }
 .lock[hidden]{display:none;}
 @keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
 .lock-card{
-  width:min(430px,100%); text-align:center; padding:26px 22px 20px; border-radius:26px;
+  width:min(430px,100%); max-height:100%; overflow:auto; text-align:center; padding:22px 20px 18px; border-radius:24px;
   background:linear-gradient(170deg, rgba(24,34,68,.95), rgba(11,17,38,.97));
   border:1px solid rgba(255,214,150,.3);
   box-shadow:0 30px 80px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,235,200,.16);
@@ -256,7 +260,7 @@ a{color:inherit;}
 
 /* ===== 엔딩 카드 ===== */
 .ending{
-  position:absolute; left:50%; top:50%; z-index:4; transform:translate(-50%,-50%);
+  position:absolute; left:50%; top:calc(76px + var(--safe-t)); z-index:4; transform:translateX(-50%);
   text-align:center; width:min(360px,86vw); padding:22px 20px; border-radius:22px;
   background:rgba(10,17,38,.55); border:1px solid rgba(255,214,150,.24);
   backdrop-filter:blur(9px); opacity:0; pointer-events:none; transition:opacity .7s ease .9s;

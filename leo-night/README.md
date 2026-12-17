@@ -43,22 +43,19 @@ git push origin main
 
 GitHub Pages: main 브랜치 루트, legacy build.
 
-## 남은 작업 (사용량 크레딧 소진으로 보류)
+## 미디어 현황
 
 | 대상 | 파일 | 상태 |
 |---|---|---|
-| 표지 영상 | assets/video/cover.mp4 | 미생성 |
-| 양치 영상 | assets/video/brush.mp4 | 완료 |
-| 정리 영상 | assets/video/toys.mp4 | 완료 |
-| 이불 영상 | assets/video/bed.mp4 | 미생성 |
-| 별빛 영상 | assets/video/stars.mp4 | 미생성 |
-| 엄마 영상 | assets/video/mama.mp4 | 미생성 |
-| 잠든 영상 | assets/video/sleep.mp4 | 미생성 |
-| 낭독 14개 | assets/audio/nar-{ko,en}-{0..6}.mp3 | 미생성 |
-| 자장가 | assets/audio/bgm.mp3 | 미생성 |
-
-파일만 채워 넣으면 scenes.js를 고치지 않아도 자동으로 재생됩니다.
-(영상: 720x1280 세로, 5~6초, 무음, faststart / 낭독: mp3)
+| 표지 | assets/video/cover.mp4 | AI 영상 루프 6초 |
+| 양치 | assets/video/brush.mp4 | AI 영상 루프 6초 |
+| 장난감 정리 | assets/video/toys.mp4 | AI 영상 루프 6초 |
+| 이불·하품 | assets/video/bed.mp4 | AI 영상 루프 6초 |
+| 별빛 | — | 이미지 + Canvas 별똥별 모션 (영상 생성이 콘텐츠 심사에 막혀 대체) |
+| 엄마 사자 | assets/video/mama.mp4 | AI 영상 루프 5초 |
+| 잠든 레오 | assets/video/sleep.mp4 | AI 영상 루프 5초 |
+| 낭독 | assets/audio/nar-{ko,en}-{0..6}.mp3 | 한국어 storyteller-9 / 영어 Aoede, 14개 |
+| 자장가 | assets/audio/bgm.mp3 | 인스트루멘탈 2분 1초 (루프) |
 
 ## 검수 팁
 

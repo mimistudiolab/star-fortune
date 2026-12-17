@@ -201,7 +201,6 @@
     $(".lang-cur").textContent = state.lang === "ko" ? "한국어" : "English";
     langBtn.setAttribute("aria-label", state.lang === "ko" ? "Switch to English" : "한국어로 바꾸기");
     readBtn.setAttribute("aria-label", t("readPlay"));
-    $(".swipe-hint span").textContent = t("swipe");
     updateReadUI();
   }
 
@@ -720,7 +719,6 @@
     state.sound = !state.sound;
     LS.set("sound", state.sound ? "1" : "0");
     soundBtn.setAttribute("aria-pressed", state.sound ? "true" : "false");
-    $(".ico", soundBtn).textContent = state.sound ? "🔊" : "🔇";
     if (!state.sound) { stopNarration(); if (state.bgmOn) setBgm(false); }
     else if (state.bgmOn) setBgm(true);
   });
@@ -739,10 +737,7 @@
 
   bgmBtn.addEventListener("click", () => { markStarted(); setBgm(!state.bgmOn); });
 
-  function hideSwipeHint() {
-    const h = $(".swipe-hint");
-    if (h && state.index > 0) h.classList.add("hide");
-  }
+  function hideSwipeHint() { /* 스와이프 힌트 없음 */ }
 
   /* ---------- 시작 ---------- */
   function init() {
@@ -757,7 +752,6 @@
     autoBtn.setAttribute("aria-pressed", state.autoRead ? "true" : "false");
     bgmBtn.setAttribute("aria-pressed", state.bgmOn ? "true" : "false");
     soundBtn.setAttribute("aria-pressed", state.sound ? "true" : "false");
-    if (!state.sound) $(".ico", soundBtn).textContent = "🔇";
 
     // 첫 장면 영상 재생
     const v0 = $("video", els[0]);
