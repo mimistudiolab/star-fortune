@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>화가 났을 땐 후~ 심호흡</title>
+<meta name="description" content="떼쓰기 대신 숨 고르고 말로 표현하는 이야기. 한영 낭독과 모션 그림이 흐르는 웹 동화책.">
+<meta name="theme-color" content="#170f08">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:type" content="website">
+<meta property="og:title" content="화가 났을 땐 후~ 심호흡">
+<meta property="og:description" content="떼쓰기 대신 숨 고르고 말로 표현하는 이야기. 한영 낭독·모션 그림이 흐르는 웹 동화책.">
+<meta property="og:url" content="https://mimistudiolab.github.io/star-fortune/leo-05/">
+<meta property="og:image" content="https://mimistudiolab.github.io/star-fortune/leo-05/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23170f08'/%3E%3Ccircle cx='32' cy='34' r='16' fill='%23f2b45a'/%3E%3Ccircle cx='26' cy='31' r='2.6' fill='%23131223'/%3E%3Ccircle cx='38' cy='31' r='2.6' fill='%23131223'/%3E%3Cpath d='M28 40h8l-4 5z' fill='%23fff3dc'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Baloo+2:wght@700;800&display=swap">
+<link rel="stylesheet" href="assets/css/app.css?v=202612180806">
+</head>
+<body data-lang="ko">
+
+<div class="aurora" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="top-actions">
+    <button id="langBtn" class="pill pill-lang" type="button" aria-label="언어 바꾸기 / Switch language">
+      <span class="lang-cur">한국어</span>
+    </button>
+    <button id="soundBtn" class="pill pill-icon" type="button" aria-pressed="true" aria-label="소리 켜기/끄기">
+      <span class="ico ico-on" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3L11.5 5v14L7 14.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></span>
+      <span class="ico ico-off" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3L11.5 5v14L7 14.5H4z"/><path d="M16 10l4 4M20 10l-4 4"/></svg></span>
+    </button>
+  </div>
+</header>
+
+<main id="stage" aria-label="동화책"></main>
+
+<div id="pager" class="pager" aria-live="polite"></div>
+
+<footer class="controls">
+  <button id="prevBtn" class="nav-btn" type="button" aria-label="이전 장면">
+    <span aria-hidden="true">‹</span>
+  </button>
+
+  <div class="center-controls">
+    <button id="readBtn" class="round-btn" type="button" aria-label="이 장면 읽어 주기" aria-pressed="false">
+      <span class="ico-read" aria-hidden="true">▶</span>
+    </button>
+    <div class="mini-toggles">
+      <button id="autoBtn" class="chip" type="button" aria-pressed="true" data-i18n="autoOn">자동 읽기</button>
+      <button id="bgmBtn" class="chip" type="button" aria-pressed="false" data-i18n="bgmOn">음악</button>
+    </div>
+  </div>
+
+  <button id="nextBtn" class="nav-btn nav-next" type="button" aria-label="다음 장면">
+    <span aria-hidden="true">›</span>
+  </button>
+</footer>
+
+<div id="dots" class="dots" role="tablist" aria-label="장면 선택"></div>
+
+<section id="lock" class="lock" hidden aria-labelledby="lockTitle">
+  <div class="lock-card">
+    <p class="lock-eyebrow" data-i18n="lockEyebrow">여기서부터는</p>
+    <h2 id="lockTitle" data-i18n="lockTitle">이야기가 이어져요</h2>
+    <p class="lock-desc" data-i18n="lockDesc">전체 10장면과 한영 낭독을 모두 담았어요.</p>
+    <button id="trialBtn" class="trial-btn" type="button" data-i18n="trial">전체 열람 열기</button>
+  </div>
+</section>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/scenes.js?v=202612180806"></script>
+<script src="assets/js/app.js?v=202612180806"></script>
+</body>
+</html>

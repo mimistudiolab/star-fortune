@@ -201,7 +201,7 @@
         tEl.textContent = "";
         tl.forEach((part, pi) => {
           tEl.appendChild(document.createTextNode(part));
-          if (pi < tl.length - 1) tEl.appendChild(document.createElement("br"));
+          if (pi < tl.length - 1) { tEl.appendChild(document.createTextNode(" ")); tEl.appendChild(document.createElement("br")); }
         });
         tEl.setAttribute("aria-label", tl.join(" "));
         $(".cover-sub", sec).textContent = STORY.subtitle[state.lang];
