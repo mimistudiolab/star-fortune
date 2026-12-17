@@ -84,7 +84,7 @@
       autoOn: "Auto-read", autoOff: "Auto-read",
       bgmOn: "Music", bgmOff: "Music",
       endedTitle: "The End",
-      endedDesc: "You did beautifully today!",
+      endedDesc: "You did a great job today!",
       again: "Read it again!",
       toastAudioMissing: "The narration is still being prepared.",
       toastTrial: "Full preview unlocked. Please use it for review only.",
@@ -205,6 +205,7 @@
           if (pi < tl.length - 1) tEl.appendChild(document.createElement("br"));
         });
         tEl.setAttribute("aria-label", tl.join(" "));
+        tEl.setAttribute("aria-label", tl.join(" "));
         $(".cover-sub", sec).textContent = STORY.subtitle[state.lang];
       }
       if (s.ending) {
@@ -221,6 +222,12 @@
     });
     $(".lang-cur").textContent = state.lang === "ko" ? "한국어" : "English";
     langBtn.setAttribute("aria-label", state.lang === "ko" ? "Switch to English" : "한국어로 바꾸기");
+    const en = state.lang === "en";
+    stage.setAttribute("aria-label", en ? "Storybook" : "동화책");
+    soundBtn.setAttribute("aria-label", en ? "Sound on/off" : "소리 켜기/끄기");
+    prevBtn.setAttribute("aria-label", en ? "Previous page" : "이전 장면");
+    nextBtn.setAttribute("aria-label", en ? "Next page" : "다음 장면");
+    dotsEl.setAttribute("aria-label", en ? "Choose a page" : "장면 선택");
     const A = state.lang === "en"
       ? { stage: "Storybook", sound: "Sound on and off", prev: "Previous page", next: "Next page", dots: "Choose a page" }
       : { stage: "동화책", sound: "소리 켜기/끄기", prev: "이전 장면", next: "다음 장면", dots: "장면 선택" };
@@ -291,7 +298,7 @@
       const b = document.createElement("button");
       b.type = "button";
       b.className = "dot" + (i === state.index ? " active" : "") + (i >= STORY.freeScenes && !state.unlocked ? " locked" : "");
-      b.setAttribute("aria-label", pageLabel(i + 1));
+      b.setAttribute("aria-label", state.lang === "en" ? "Page " + (i + 1) : (i + 1) + "번째 장면");
       b.addEventListener("click", () => go(i));
       dotsEl.appendChild(b);
     });
