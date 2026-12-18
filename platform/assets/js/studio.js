@@ -25,31 +25,31 @@
   var MOODS = {
     burnout: {
       ko: '번아웃', en: 'Burnout',
-      kicker: { ko: '오늘의 기분 · 번아웃', en: 'TODAY\u2019S MOOD \u00B7 BURNOUT' },
+      kicker: { ko: '오늘의 기분 · 번아웃', en: 'TODAY’S MOOD · BURNOUT' },
       lines: {
         ko: ['오늘 하루도 정말 애썼어요.', '다 비우지 않아도 괜찮아요.', '따뜻한 차 한 잔, 불을 낮춰요.', '내일의 나는 조금 더 가벼울 거예요.'],
-        en: ['You did so much today.', 'It\u2019s okay to leave some things undone.', 'Warm tea. Lamp turned low.', 'Tomorrow\u2019s you will feel a little lighter.']
+        en: ['You did so much today.', 'It’s okay to leave some things undone.', 'Warm tea. Lamp turned low.', 'Tomorrow’s you will feel a little lighter.']
       },
-      main: { ko: '지금은 멈춰도 괜찮은 밤이에요. {name}님, 오늘도 수고했어요.', en: 'It\u2019s okay to stop tonight, {name}. You did well today.' },
-      mainPlain: { ko: '지금은 멈춰도 괜찮은 밤이에요. 오늘도 수고했어요.', en: 'It\u2019s okay to stop tonight. You did well today.' },
+      main: { ko: '지금은 멈춰도 괜찮은 밤이에요. {name}님, 오늘도 수고했어요.', en: 'It’s okay to stop tonight, {name}. You did well today.' },
+      mainPlain: { ko: '지금은 멈춰도 괜찮은 밤이에요. 오늘도 수고했어요.', en: 'It’s okay to stop tonight. You did well today.' },
       images: ['leo-05', 'leo-01', 'leo-07', 'leo-11'],
       giftImage: 'leo-01'
     },
     sleep: {
       ko: '불면', en: 'Sleepless',
-      kicker: { ko: '오늘의 기분 · 불면', en: 'TODAY\u2019S MOOD \u00B7 SLEEPLESS' },
+      kicker: { ko: '오늘의 기분 · 불면', en: 'TODAY’S MOOD · SLEEPLESS' },
       lines: {
         ko: ['생각이 많아지는 밤이에요.', '창밖의 빗소리에 귀를 기울여요.', '숨을 길게, 천천히 내쉬어요.', '잘 자요, 오늘의 나.'],
-        en: ['Thoughts get loud at night.', 'Listen to the rain on the window.', 'Breathe out, long and slow.', 'Good night, dear today\u2019s me.']
+        en: ['Thoughts get loud at night.', 'Listen to the rain on the window.', 'Breathe out, long and slow.', 'Good night, dear today’s me.']
       },
-      main: { ko: '{name}님, 오늘 밤은 아무것도 해결하지 않아도 괜찮아요.', en: '{name}, tonight you don\u2019t have to solve anything.' },
-      mainPlain: { ko: '오늘 밤은 아무것도 해결하지 않아도 괜찮아요.', en: 'Tonight you don\u2019t have to solve anything.' },
+      main: { ko: '{name}님, 오늘 밤은 아무것도 해결하지 않아도 괜찮아요.', en: '{name}, tonight you don’t have to solve anything.' },
+      mainPlain: { ko: '오늘 밤은 아무것도 해결하지 않아도 괜찮아요.', en: 'Tonight you don’t have to solve anything.' },
       images: ['leo-01', 'leo-11', 'leo-06', 'leo-07'],
       giftImage: 'leo-01'
     },
     newstart: {
       ko: '새 출발', en: 'New start',
-      kicker: { ko: '오늘의 기분 · 새 출발', en: 'TODAY\u2019S MOOD \u00B7 NEW START' },
+      kicker: { ko: '오늘의 기분 · 새 출발', en: 'TODAY’S MOOD · NEW START' },
       lines: {
         ko: ['작은 첫걸음이면 충분해요.', '문을 열면 새 아침이 있어요.', '천천히, 그러나 꾸준히.', '당신의 계절이 시작됩니다.'],
         en: ['A small first step is enough.', 'Open the door — a new morning is there.', 'Slowly, and steadily.', 'Your season is beginning.']
@@ -61,10 +61,10 @@
     },
     thanks: {
       ko: '감사', en: 'Gratitude',
-      kicker: { ko: '오늘의 기분 · 감사', en: 'TODAY\u2019S MOOD \u00B7 GRATITUDE' },
+      kicker: { ko: '오늘의 기분 · 감사', en: 'TODAY’S MOOD · GRATITUDE' },
       lines: {
         ko: ['함께한 순간들을 떠올려요.', '작은 친절이 오늘을 만들었어요.', '고맙다는 말은 마음을 비춥니다.', '오늘의 감사를 오래 간직해요.'],
-        en: ['Remember the moments we shared.', 'Small kindnesses made today.', 'A thank-you lights up the heart.', 'Keep today\u2019s gratitude close.']
+        en: ['Remember the moments we shared.', 'Small kindnesses made today.', 'A thank-you lights up the heart.', 'Keep today’s gratitude close.']
       },
       main: { ko: '{name}님, 오늘 하루도 고마웠어요.', en: 'Thank you for today, {name}.' },
       mainPlain: { ko: '오늘 하루도 고마웠어요.', en: 'Thank you for today.' },
@@ -84,9 +84,9 @@
       msg: '전하고 싶은 한마디', msgPh: '오늘 고마웠어요. 따뜻한 밤 보내요.',
       from: '보내는 사람 (선택)', fromPh: '나',
       make: '카드 만들기', download: '이미지 저장', share: '공유하기', save: '내 카드북에 저장',
-      saved: '내 카드북에 저장했어요. 상단 \u2018내 서재\u2019에서 다시 볼 수 있어요.',
+      saved: '내 카드북에 저장했어요. 상단 ‘내 서재’에서 다시 볼 수 있어요.',
       savedFail: '저장 공간이 부족해 카드북에 담지 못했어요. 이미지 저장을 이용해 주세요.',
-      shared: '공유 창을 열었어요.', shareFallback: '이 브라우저에서는 공유 대신 \u2018이미지 저장\u2019을 이용해 주세요.',
+      shared: '공유 창을 열었어요.', shareFallback: '이 브라우저에서는 공유 대신 ‘이미지 저장’을 이용해 주세요.',
       defaultMain: '오늘도 수고한 나에게',
       hint: '✨ 외부 서버 없이 이 브라우저 안에서만 만들어집니다.'
     },
@@ -94,13 +94,13 @@
       title: 'My Leo Studio',
       sub: 'Pick a name, a mood and a colour theme — get a 4-cut healing Leo card right away. Save it as an image, or make a gift cardbook for someone you love.',
       modeSelf: '4-cut card for me', modeGift: 'Gift cardbook',
-      name: 'Name / nickname', namePh: 'Today\u2019s me',
-      mood: 'Today\u2019s mood', palette: 'Colour theme',
+      name: 'Name / nickname', namePh: 'Today’s me',
+      mood: 'Today’s mood', palette: 'Colour theme',
       to: 'To', toPh: 'Someone dear',
       msg: 'A short message', msgPh: 'Thank you for today. Have a soft evening.',
       from: 'From (optional)', fromPh: 'Me',
       make: 'Make my card', download: 'Save image', share: 'Share', save: 'Save to my cards',
-      saved: 'Saved to My cards. Find it again under \u2018My Library\u2019.',
+      saved: 'Saved to My cards. Find it again under ‘My Library’.',
       savedFail: 'Not enough storage to save. Please use “Save image”.',
       shared: 'Share sheet opened.', shareFallback: 'This browser has no share sheet — use “Save image” instead.',
       defaultMain: 'After a Long Day',
@@ -198,14 +198,14 @@
     // header
     ctx.fillStyle = pal.accent; ctx.font = font(17, 800, SANS);
     ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
-    ctx.fillText('MIMI STUDIO LAB \u00B7 LEO HEALING STUDIO', 56, 62);
+    ctx.fillText('MIMI STUDIO LAB · LEO HEALING STUDIO', 56, 62);
     ctx.textAlign = 'right'; ctx.fillStyle = pal.sub; ctx.font = font(16, 600, SANS);
     ctx.fillText(dateLabel(), W - 56, 62);
 
     // headline
     ctx.textAlign = 'left'; ctx.fillStyle = pal.ink; ctx.font = font(50, 900);
-    var head = name ? (lang === 'ko' ? (name + '\ub2d8\uc758 \uc624\ub298') : ('Today, ' + name))
-                    : (lang === 'ko' ? '\uc624\ub298\ub3c4 \uc218\uace0\ud55c \ub098\uc5d0\uac8c' : 'After a Long Day');
+    var head = name ? (lang === 'ko' ? (name + '님의 오늘') : ('Today, ' + name))
+                    : (lang === 'ko' ? '오늘도 수고한 나에게' : 'After a Long Day');
     ctx.fillText(head, 56, 138);
 
     ctx.fillStyle = pal.accent; ctx.font = font(20, 700, SANS);
@@ -243,7 +243,7 @@
 
     // footer
     ctx.fillStyle = pal.sub; ctx.font = font(15, 600, SANS); ctx.textAlign = 'left';
-    ctx.fillText('\ubbf8\ubbf8\uc2a4\ud1a0\ub514\uc624\ub7a9 \u00B7 Mimi Studio Lab', 56, 1160);
+    ctx.fillText('미미스튜디오랩 · Mimi Studio Lab', 56, 1160);
     ctx.textAlign = 'right';
     ctx.fillText('mimistudiolab.github.io/star-fortune/platform', W - 56, 1160);
   }
@@ -254,7 +254,7 @@
     var to = (opt.to || '').trim() || t.toPh;
     var from = (opt.from || '').trim();
     var msg = (opt.msg || '').trim() || (lang === 'ko'
-      ? to + '\ub2d8, \uc624\ub298\ub3c4 \uace0\ub9c8\uc6cc\uc694. \ub2f9\uc2e0\uc758 \ud558\ub8e8\uac00 \ud3ec\uADfc\ud558\uae30\ub97c \ubc14\ub77c\uc694.'
+      ? to + '님, 오늘도 고마워요. 당신의 하루가 포근하기를 바라요.'
       : 'Thank you for today, ' + to + '. I hope your evening is soft and warm.');
 
     var g = ctx.createLinearGradient(0, 0, W, H);
@@ -270,7 +270,7 @@
     ctx.fillText(dateLabel(), W - 56, 62);
 
     ctx.textAlign = 'left'; ctx.fillStyle = pal.accent; ctx.font = font(22, 700, SANS);
-    ctx.fillText(lang === 'ko' ? '\uC120\uBB3C\uD558\uB294 \uB9C8\uC74C' : 'A LITTLE GIFT', 58, 112);
+    ctx.fillText(lang === 'ko' ? '선물하는 마음' : 'A LITTLE GIFT', 58, 112);
     ctx.fillStyle = pal.ink; ctx.font = font(lang === 'ko' ? 56 : 54, 900);
     ctx.fillText((lang === 'ko' ? 'To. ' : 'To, ') + to, 56, 186);
 
@@ -279,17 +279,17 @@
 
     // message
     ctx.fillStyle = pal.ink; ctx.textAlign = 'center'; ctx.font = font(lang === 'ko' ? 34 : 31, 700);
-    var lines = wrapText(ctx, '\u201C' + msg + '\u201D', 740);
+    var lines = wrapText(ctx, '“' + msg + '”', 740);
     var startY = 770;
     for (var i = 0; i < lines.length && i < 5; i++) ctx.fillText(lines[i], W / 2, startY + i * 50);
 
     // from
     if (from) {
       ctx.textAlign = 'center'; ctx.fillStyle = pal.accent; ctx.font = font(24, 700);
-      ctx.fillText('\u2014 ' + (lang === 'ko' ? 'From. ' : 'From, ') + from, W / 2, 1040);
+      ctx.fillText('— ' + (lang === 'ko' ? 'From. ' : 'From, ') + from, W / 2, 1040);
     }
     ctx.fillStyle = pal.sub; ctx.font = font(15, 600, SANS); ctx.textAlign = 'left';
-    ctx.fillText('\ubbf8\ubbf8\uc2a4\ud1a0\ub514\uc624\ub7a9 \u00B7 Mimi Studio Lab', 56, 1160);
+    ctx.fillText('미미스튜디오랩 · Mimi Studio Lab', 56, 1160);
     ctx.textAlign = 'right';
     ctx.fillText('mimistudiolab.github.io/star-fortune/platform', W - 56, 1160);
   }
@@ -339,15 +339,15 @@
         '<div class="opt-row" id="stMoods">' + moodOpts + '</div>' +
         '<label>' + t.palette + '</label>' +
         '<div class="opt-row" id="stPals">' + palOpts + '</div>' +
-        '<div class="mt14"><button type="button" class="btn accent block" id="stMake">\u2728 ' + t.make + '</button></div>' +
+        '<div class="mt14"><button type="button" class="btn accent block" id="stMake">✨ ' + t.make + '</button></div>' +
         '<p class="studio-msg mt6">' + t.hint + '</p>' +
         '</div>' +
         '<div class="studio-preview">' +
         '<div class="studio-canvas-wrap"><canvas id="stCanvas" width="900" height="1200" aria-label="Leo healing card preview"></canvas></div>' +
         '<div class="studio-actions">' +
-        '<button type="button" class="btn primary" id="stDownload">\u2B07 ' + t.download + '</button>' +
-        '<button type="button" class="btn" id="stShare">\u21AA ' + t.share + '</button>' +
-        '<button type="button" class="btn" id="stSaveCard">\u2661 ' + t.save + '</button>' +
+        '<button type="button" class="btn primary" id="stDownload">⬇ ' + t.download + '</button>' +
+        '<button type="button" class="btn" id="stShare">↪ ' + t.share + '</button>' +
+        '<button type="button" class="btn" id="stSaveCard">♡ ' + t.save + '</button>' +
         '</div>' +
         '<div class="studio-msg" id="stMsg"></div>' +
         '</div></div>';
@@ -449,7 +449,7 @@
         if (!blob) return;
         var file = new File([blob], 'mimi-leo-card.png', { type: 'image/png' });
         if (navigator.canShare && navigator.canShare({ files: [file] })) {
-          navigator.share({ files: [file], title: 'Mimi Studio Lab \u00B7 Leo Card', text: lang === 'ko' ? '오늘의 레오 힐링 카드' : 'A healing Leo card for today' })
+          navigator.share({ files: [file], title: 'Mimi Studio Lab · Leo Card', text: lang === 'ko' ? '오늘의 레오 힐링 카드' : 'A healing Leo card for today' })
             .then(function () { $('#stMsg').textContent = t.shared; })
             .catch(function () {});
         } else {
@@ -462,8 +462,8 @@
         var arr = JSON.parse(localStorage.getItem('msl.cards.v1') || '[]');
         var id = 'c' + Date.now();
         var title = st.mode === 'gift'
-          ? (lang === 'ko' ? '선물 카드 \u00B7 ' + (st.to || t.toPh) : 'Gift card \u00B7 ' + (st.to || t.toPh))
-          : (lang === 'ko' ? (st.name || t.namePh) + '\ub2d8\uc758 4\ucef7' : '4-cut \u00B7 ' + (st.name || t.namePh));
+          ? (lang === 'ko' ? '선물 카드 · ' + (st.to || t.toPh) : 'Gift card · ' + (st.to || t.toPh))
+          : (lang === 'ko' ? (st.name || t.namePh) + '님의 4컷' : '4-cut · ' + (st.name || t.namePh));
         var dataUrl = canvas.toDataURL('image/jpeg', 0.86);
         arr.unshift({ id: id, title: title, dataUrl: dataUrl, ts: new Date().toISOString(), file: 'mimi-leo-card-' + id + '.jpg' });
         if (arr.length > 8) arr = arr.slice(0, 8);
