@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>결제 완료 | 미미스튜디오랩 국내 결제</title>
+<link rel="stylesheet" href="../assets/css/platform.css">
+<style>
+  .paydone{max-width:560px;margin:0 auto;padding:56px 20px 40px}
+  .paydone-card{background:var(--card);border:1px solid var(--line-soft);border-radius:22px;padding:30px 26px;box-shadow:var(--shadow)}
+  .paydone h1{font-family:var(--serif);font-size:30px;letter-spacing:-.02em;margin:8px 0 6px}
+  .paydone p{color:var(--ink-2);font-size:14px}
+  .kv{margin-top:16px;border-top:1px solid var(--line-soft)}
+  .kv div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line-soft);font-size:13px}
+  .kv span:first-child{color:var(--muted);font-weight:600}
+  .kv span:last-child{font-weight:700;word-break:break-all;text-align:right}
+  .paydone-cta{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+</style>
+</head>
+<body>
+<main class="paydone">
+  <div class="paydone-card">
+    <span class="kicker">TOSS PAYMENTS · 결제 완료</span>
+    <h1 id="doneTitle">결제가 접수되었습니다</h1>
+    <p id="doneMsg">토스페이먼츠 결제창에서 정상적으로 돌아왔습니다. 아래 주문 정보를 확인해 주세요.</p>
+    <div class="kv" id="kv"></div>
+    <div class="paydone-cta">
+      <a class="btn accent" href="index.html?library=1">내 서재로 이동 →</a>
+      <a class="btn" href="index.html">국내 전용 페이지로</a>
+    </div>
+    <p class="fineprint" style="margin-top:16px;font-size:12px;color:var(--muted)">결제 최종 승인은 서버에서 토스페이먼츠 승인 API로 확인합니다. 승인이 확인되면 이 콘텐츠가 내 서재에 정상 표시됩니다.</p>
+  </div>
+</main>
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var paymentKey = q.get('paymentKey');
+  var orderId = q.get('orderId');
+  var amount = q.get('amount');
+  var code = q.get('code');
+  var pending = null;
+  try { pending = JSON.parse(sessionStorage.getItem('msl.pendingOrder') || 'null'); } catch (e) {}
+
+  var kv = document.getElementById('kv');
+  function row(k, v) { return '<div><span>' + k + '</span><span>' + String(v == null ? '-' : v) + '</span></div>'; }
+
+  if (!paymentKey || !orderId) {
+    document.getElementById('doneTitle').textContent = '주문 정보를 찾을 수 없습니다';
+    document.getElementById('doneMsg').textContent = code ? ('결제가 완료되지 않았습니다: ' + code) : '결제 정보가 없습니다. 결제를 다시 시도해 주세요.';
+    kv.innerHTML = row('결제 상태', '미완료');
+  } else {
+    var price = amount ? ('\u20A9' + Number(amount).toLocaleString('ko-KR')) : (pending ? '\u20A9' + Number(pending.priceKrw).toLocaleString('ko-KR') : '-');
+    kv.innerHTML = row('주문번호', orderId) + row('상품', pending ? pending.title : '-') + row('결제 금액', price) + row('결제 키', paymentKey.slice(0, 16) + '…') + row('상태', '승인 확인 중');
+    // 내 서재에 결제 기록 저장 (로컬)
+    try {
+      var lib = JSON.parse(localStorage.getItem('msl.library.v1') || '[]');
+      if (pending && !lib.some(function (x) { return x.orderId === orderId; })) {
+        lib.unshift({
+          id: pending.id, orderId: orderId, title: pending.title, kind: 'purchase', price: price,
+          date: new Date().toISOString().slice(0, 10).replace(/-/g, '.'),
+          link: null, download: null, status: '승인 확인 중'
+        });
+        localStorage.setItem('msl.library.v1', JSON.stringify(lib));
+      }
+    } catch (e) {}
+  }
+})();
+</script>
+</body>
+</html>

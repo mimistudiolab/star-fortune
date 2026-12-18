@@ -1,0 +1,600 @@
+{
+  "updated": "2026-12-18",
+  "brand": {
+    "ko": "미미스튜디오랩",
+    "en": "Mimi Studio Lab"
+  },
+  "readerBase": "https://mimistudiolab.github.io/star-fortune/",
+  "leo": [
+    {
+      "id": "leo-01",
+      "num": 1,
+      "dir": "leo-night",
+      "badge": "BEDTIME STORY",
+      "ko": {
+        "title": "아기 사자 레오의 반짝이는 밤",
+        "sub": "목욕하고, 양치하고, 정리하고, 포근하게 잠드는 밤 루틴 동화",
+        "lines": [
+          "밤이 되었어요.",
+          "레오의 반짝이는 밤!"
+        ]
+      },
+      "en": {
+        "title": "Leo's Sparkly Night",
+        "sub": "A cozy bedtime story: bath time, brushing teeth, tidy-up, and sweet dreams.",
+        "lines": [
+          "Nighttime is here.",
+          "Leo's sparkly night!"
+        ]
+      },
+      "cover": "assets/leo/leo-01/cover.webp",
+      "video": "assets/leo/leo-01/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-01/cover.ko.mp3",
+        "en": "assets/leo/leo-01/cover.en.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/leo-sparkly-night",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-02",
+      "num": 2,
+      "dir": "leo-02",
+      "badge": "GOOD HABITS",
+      "ko": {
+        "title": "골고루 냠냠 대작전",
+        "sub": "채소와 과일을 골고루 먹는 용기 이야기",
+        "lines": [
+          "레오는 채소가 싫어요.",
+          "골고루 냠냠, 대작전 시작!"
+        ]
+      },
+      "en": {
+        "title": "Leo's Rainbow Yum-Yum Mission",
+        "sub": "A brave little story about eating fruits and veggies, one color at a time.",
+        "lines": [
+          "Leo does not like vegetables.",
+          "Yum, yum! The rainbow mission begins!"
+        ]
+      },
+      "cover": "assets/leo/leo-02/cover.webp",
+      "video": "assets/leo/leo-02/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-02/cover.ko.mp3",
+        "en": "assets/leo/leo-02/cover.en.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/leo-rainbow-yum-yum",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-03",
+      "num": 3,
+      "dir": "leo-03",
+      "badge": "WINTER HEALTH",
+      "ko": {
+        "title": "보글보글 손 씻기 & 겨울 감기 대작전",
+        "sub": "손 씻기·기침 예절·따뜻한 물로 겨울 감기와 독감을 이기는 이야기",
+        "lines": [
+          "겨울이 왔어요.",
+          "보글보글 손 씻기 & 겨울 감기 대작전!"
+        ]
+      },
+      "en": {
+        "title": "Bubbly Hands & the Winter Cold Mission",
+        "sub": "A winter story about handwashing, cough manners and warm water",
+        "lines": [
+          "Winter is here!",
+          "Bubbly hands, and the winter cold mission!"
+        ]
+      },
+      "cover": "assets/leo/leo-03/cover.webp",
+      "video": "assets/leo/leo-03/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-03/cover.ko.mp3",
+        "en": "assets/leo/leo-03/cover.en.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/leo-bubbly-hands-winter",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-04",
+      "num": 4,
+      "dir": "leo-04",
+      "badge": "FIRST DAY",
+      "ko": {
+        "title": "안녕! 어린이집 가는 날",
+        "sub": "처음 등원하는 날, 용기 내어 인사하는 이야기",
+        "lines": [
+          "오늘은 어린이집 가는 날.",
+          "레오의 작은 모험!"
+        ]
+      },
+      "en": {
+        "title": "Hello, Daycare Day",
+        "sub": "A brave little story about the very first day at daycare",
+        "lines": [
+          "Today is daycare day.",
+          "Off goes Leo on a little adventure!"
+        ]
+      },
+      "cover": "assets/leo/leo-04/cover.webp",
+      "video": "assets/leo/leo-04/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-04/cover.ko.mp3",
+        "en": "assets/leo/leo-04/cover.en.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/leo-hello-daycare-day",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-05",
+      "num": 5,
+      "dir": "leo-05",
+      "badge": "FEELINGS",
+      "ko": {
+        "title": "화가 났을 땐 후~ 심호흡",
+        "sub": "떼쓰기 대신 숨 고르고 말로 표현하는 이야기",
+        "lines": [
+          "레오는 오늘, 아주 화가 났어요.",
+          "후~ 불면 마음이 가벼워져요!"
+        ]
+      },
+      "en": {
+        "title": "When You're Mad, Hoo... Breathe",
+        "sub": "A story about breathing slowly and using words instead of a tantrum",
+        "lines": [
+          "Leo is very, very mad today.",
+          "Hoo... one big breath makes it lighter."
+        ]
+      },
+      "cover": "assets/leo/leo-05/cover.webp",
+      "video": "assets/leo/leo-05/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-05/cover.ko.mp3",
+        "en": "assets/leo/leo-05/cover.en.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/leo-when-youre-mad",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-06",
+      "num": 6,
+      "dir": "leo-06",
+      "badge": "PLAYGROUND STORY",
+      "ko": {
+        "title": "내 차례를 기다려요",
+        "sub": "줄을 서고, 차례를 지키고, 친구를 배려하는 하루",
+        "lines": [
+          "놀이터에 도착했어요.",
+          "아기 사자 레오의 신나는 하루!"
+        ]
+      },
+      "en": {
+        "title": "Leo Waits for His Turn",
+        "sub": "A gentle story about lining up, waiting your turn, and being kind to friends.",
+        "lines": [
+          "Off to the playground!",
+          "What a fun day with Leo!"
+        ]
+      },
+      "cover": "assets/leo/leo-06/cover.webp",
+      "video": "assets/leo/leo-06/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-06/cover.ko.mp3",
+        "en": "assets/leo/leo-06/cover.en.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/leo-waits-for-his-turn",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-07",
+      "num": 7,
+      "dir": "leo-07",
+      "badge": "MANNERS STORY",
+      "ko": {
+        "title": "고맙습니다, 미안해요",
+        "sub": "예쁜 말로 마음을 전하는 하루",
+        "lines": [
+          "아침이 밝았어요.",
+          "예쁜 말로 시작하는 하루!"
+        ]
+      },
+      "en": {
+        "title": "Thank You, I'm Sorry",
+        "sub": "A gentle story about thank you, sorry, and kind hearts.",
+        "lines": [
+          "Good morning, sunshine!",
+          "A happy day of kind words!"
+        ]
+      },
+      "cover": "assets/leo/leo-07/cover.webp",
+      "video": "assets/leo/leo-07/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-07/cover.ko.mp3",
+        "en": "assets/leo/leo-07/cover.en.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/thank-you-im-sorry",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-08",
+      "num": 8,
+      "dir": "leo-08",
+      "badge": "SAFETY STORY",
+      "ko": {
+        "title": "횡단보도 멈춤! 초록불 친구",
+        "sub": "손을 들고 좌우를 살피는 교통안전 하루",
+        "lines": [
+          "오늘은 엄마와 산책!",
+          "안전하게 길을 건너요."
+        ]
+      },
+      "en": {
+        "title": "Stop! Green Light, Our Friend",
+        "sub": "A traffic-safety day of holding hands and looking both ways",
+        "lines": [
+          "A walk with Mama today!",
+          "Let's cross the road safely."
+        ]
+      },
+      "cover": "assets/leo/leo-08/cover.webp",
+      "video": "assets/leo/leo-08/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-08/cover.ko.mp3",
+        "en": "assets/leo/leo-08/cover.en.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/stop-green-light",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-09",
+      "num": 9,
+      "dir": "leo-09",
+      "badge": "GROWING UP STORY",
+      "ko": {
+        "title": "뚝딱뚝딱 스스로 옷 입기",
+        "sub": "단추도 신발도 내 손으로, 자립심의 하루",
+        "lines": [
+          "아침 햇살이 반짝!",
+          "오늘은 내가 옷을 입어요."
+        ]
+      },
+      "en": {
+        "title": "Button by Button, I Dress Myself",
+        "sub": "Buttons, socks and shoes, all by himself",
+        "lines": [
+          "Morning sunshine, sparkle!",
+          "Today Leo dresses himself."
+        ]
+      },
+      "cover": "assets/leo/leo-09/cover.webp",
+      "video": "assets/leo/leo-09/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-09/cover.ko.mp3",
+        "en": "assets/leo/leo-09/cover.en.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/i-dress-myself",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-10",
+      "num": 10,
+      "dir": "leo-10",
+      "badge": "POTTY STORY",
+      "ko": {
+        "title": "쉬야 마려울 땐 화장실로!",
+        "sub": "참지 않고 말하고, 스스로 다녀오는 배변 습관",
+        "lines": [
+          "블록 놀이 한창!",
+          "그런데… 쉬야가?"
+        ]
+      },
+      "en": {
+        "title": "When You Gotta Go, Go to the Potty!",
+        "sub": "Saying it out loud and going all by himself",
+        "lines": [
+          "Block tower, high and tall!",
+          "Uh oh... potty time?"
+        ]
+      },
+      "cover": "assets/leo/leo-10/cover.webp",
+      "video": "assets/leo/leo-10/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-10/cover.ko.mp3",
+        "en": "assets/leo/leo-10/cover.en.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/go-to-the-potty",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-11",
+      "num": 11,
+      "dir": "leo-11",
+      "badge": "CLEAN-UP STORY",
+      "ko": {
+        "title": "반짝반짝 정리는 내 친구",
+        "sub": "장난감은 제자리에, 스스로 정리하는 하루",
+        "lines": [
+          "놀이 끝! 이제 뭐 하지?",
+          "반짝반짝 정리 시작!"
+        ]
+      },
+      "en": {
+        "title": "Tidy Up, Sparkle Up!",
+        "sub": "Putting every toy back in its special place",
+        "lines": [
+          "Playtime's over! Now what?",
+          "Time to tidy up!"
+        ]
+      },
+      "cover": "assets/leo/leo-11/cover.webp",
+      "video": "assets/leo/leo-11/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-11/cover.ko.mp3",
+        "en": "assets/leo/leo-11/cover.en.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/tidy-up-sparkle-up",
+      "priceUsd": 7.99,
+      "freeKo": true
+    }
+  ],
+  "membership": {
+    "id": "little-leo-all-access",
+    "name": "Little Leo All-Access Monthly",
+    "priceUsd": 4.99,
+    "period": "month",
+    "gumroad": "https://mimistudiolab.gumroad.com/l/little-leo-all-access",
+    "launchAt": "2026-12-19T07:30:00+09:00",
+    "cover": "assets/img/membership-cover.jpg",
+    "summary": "Monthly pass to all 11 Little Leo interactive motion storybooks, 55 printable coloring pages, and 3 Cozy coloring books. New stories added as they are released.",
+    "includes": [
+      "All 11 Little Leo storybooks + every new story added",
+      "55 printable coloring pages (5 per story)",
+      "3 Cozy coloring books as PDF downloads",
+      "Little Leo All-Access Member Guide"
+    ]
+  },
+  "coloring": [
+    {
+      "id": "cozy-little-christmas",
+      "title": "Cozy Little Christmas",
+      "subtitle": "45 Bold & Easy Coloring Pages",
+      "designs": 45,
+      "pages": 48,
+      "format": "US Letter PDF",
+      "priceUsd": 5.99,
+      "priceKrw": 7900,
+      "gumroad": "https://mimistudiolab.gumroad.com/l/cozy-little-christmas",
+      "cover": "assets/img/cozy-christmas.jpg",
+      "sample": "assets/img/cozy-christmas-sample.jpg",
+      "ko": {
+        "title": "Cozy Little Christmas",
+        "sub": "45 도안 · 48쪽 · US Letter PDF",
+        "desc": "따뜻한 겨울 풍경과 크리스마스 소품을 담은 굵고 쉬운 45장의 도안. 집에서 바로 인쇄해 색칠하는 컬러링북."
+      },
+      "en": {
+        "title": "Cozy Little Christmas",
+        "sub": "45 bold & easy coloring pages · US Letter PDF",
+        "desc": "45 bold and easy Christmas coloring pages: cozy winter scenes, ornaments, gifts and treats. Print at home, one picture per page."
+      }
+    },
+    {
+      "id": "cozy-little-corners",
+      "title": "Cozy Little Corners",
+      "subtitle": "48 Bold & Easy Coloring Pages",
+      "designs": 48,
+      "pages": 51,
+      "format": "US Letter PDF",
+      "priceUsd": 5.99,
+      "priceKrw": 7900,
+      "gumroad": "https://mimistudiolab.gumroad.com/l/cozy-little-corners",
+      "cover": "assets/img/cozy-corners.jpg",
+      "sample": "assets/img/cozy-corners-sample.jpg",
+      "ko": {
+        "title": "Cozy Little Corners",
+        "sub": "48 도안 · 51쪽 · US Letter PDF",
+        "desc": "집 안의 작고 포근한 구석들 — 창가, 책상, 부엌을 담은 48장의 굵고 쉬운 도안."
+      },
+      "en": {
+        "title": "Cozy Little Corners",
+        "sub": "48 bold & easy coloring pages · US Letter PDF",
+        "desc": "48 bold and easy pages of cozy little corners: windowsills, reading nooks, kitchen shelves and potted plants. One picture per page."
+      }
+    },
+    {
+      "id": "cozy-animal-village",
+      "title": "Cozy Animal Village",
+      "subtitle": "Hygge Daily Moments",
+      "designs": 45,
+      "pages": 48,
+      "format": "8.5×8.5 in PDF",
+      "priceUsd": 6.99,
+      "priceKrw": 9400,
+      "gumroad": "https://mimistudiolab.gumroad.com/l/cozy-animal-village",
+      "cover": "assets/img/cozy-village.jpg",
+      "sample": "assets/img/cozy-village-sample.jpg",
+      "ko": {
+        "title": "Cozy Animal Village",
+        "sub": "45 도안 · 48쪽 · 8.5×8.5 in PDF",
+        "desc": "동물 친구들의 포근한 마을과 일상을 담은 45장의 도안. 8.5×8.5인치 정사각 판형."
+      },
+      "en": {
+        "title": "Cozy Animal Village",
+        "sub": "Hygge Daily Moments · 45 pages · 8.5×8.5 in PDF",
+        "desc": "45 pages of hygge daily moments with animal friends: a hedgehog's bookshop, a bear at the dough table, a rabbit in the window seat."
+      }
+    }
+  ],
+  "ebooks": [
+    {
+      "id": "ebook-prompts",
+      "title": "직장인 보고서·엑셀·메일 AI 프롬프트 50선",
+      "subtitle": "프롬프트 50 · 실제 엑셀 화면 15종 · 현장 질문 25개",
+      "pages": 200,
+      "priceKrw": 13000,
+      "cover": "assets/img/ebook-prompts.jpg",
+      "store": {
+        "name": "유페이퍼",
+        "url": null,
+        "note": "승인 대기"
+      },
+      "desc": "보고서·기획안, 엑셀 수식, 메일·공지·회의록, 부서별 실전까지. AI에게 그대로 건네는 50가지 프롬프트를 200쪽에 정리한 실무서."
+    },
+    {
+      "id": "ebook-grokbot",
+      "title": "일잘러의 그록봇",
+      "subtitle": "반복 업무를 줄이고, 나만의 AI 에이전트를 설계하는 법",
+      "pages": 114,
+      "priceKrw": 10000,
+      "cover": "assets/img/ebook-grokbot.jpg",
+      "store": {
+        "name": "유페이퍼",
+        "url": "https://aromasarang.upaper.kr/content/1235313",
+        "note": ""
+      },
+      "desc": "질문에서 실행으로, 업무의 방식을 바꾸는 AI 에이전트 운영 실무. 업무 설계·프롬프트·자동화·실전 활용을 담았습니다."
+    },
+    {
+      "id": "ebook-author",
+      "title": "AI로 전자책 작가되기",
+      "subtitle": "아이디어 한 줄에서 판매용 PDF까지",
+      "pages": 150,
+      "priceKrw": 10000,
+      "cover": "assets/img/ebook-author.jpg",
+      "store": {
+        "name": "유페이퍼",
+        "url": null,
+        "note": "등록 준비 중"
+      },
+      "desc": "아이디어 한 줄에서 판매용 PDF까지. 기획·집필·편집·출간을 27개 장에 순서대로 담은 150쪽 실무 안내서."
+    },
+    {
+      "id": "ebook-safety",
+      "title": "2026년 안전 및 보건 관리자 연간 계획·점검 실무",
+      "subtitle": "연간 계획 수립부터 점검·공시·근로감독 대응까지",
+      "pages": 200,
+      "priceKrw": 12000,
+      "listPriceKrw": 13000,
+      "cover": "assets/img/ebook-safety.jpg",
+      "store": {
+        "name": "출간 준비 중",
+        "url": null,
+        "note": "정가 13,000원 · 할인가 12,000원"
+      },
+      "desc": "안전 및 보건 관리자와 안전담당자를 위한 200쪽 실무서. 2026년 개정 산업안전보건법과 중대재해처벌법령을 기준으로 한 해의 업무를 순서대로 정리했습니다."
+    },
+    {
+      "id": "ebook-maeum",
+      "title": "마음의 퇴근 시간",
+      "subtitle": "일과 쉼 사이, 마음을 내려놓는 시간",
+      "pages": 235,
+      "priceKrw": 10000,
+      "cover": "assets/img/ebook-maeum.jpg",
+      "store": {
+        "name": "네이버 스마트스토어",
+        "url": "https://smartstore.naver.com/mimistudiolab/products/13943323268",
+        "note": ""
+      },
+      "desc": "하루 종일 일에 치여 살아가는 사람에게 건네는 235쪽의 문장들. 퇴근 후 천천히 마음을 내려놓는 시간을 위한 에세이."
+    },
+    {
+      "id": "ebook-second-salary",
+      "title": "AI로 두 번째 월급",
+      "subtitle": "하루 30분, 나의 경험을 수익으로 바꾸는 10가지 부업 전략",
+      "pages": 150,
+      "priceKrw": 10000,
+      "cover": "assets/img/ebook-second-salary.jpg",
+      "store": {
+        "name": "네이버 스마트스토어",
+        "url": "https://smartstore.naver.com/mimistudiolab/products/13943333639",
+        "note": ""
+      },
+      "desc": "내 경험을 디지털 콘텐츠로 바꿔 두 번째 수익을 만드는 10가지 방법을 150쪽에 담았습니다."
+    }
+  ],
+  "healing": {
+    "items": [
+      {
+        "id": "healing-essay-01",
+        "kind": "essay",
+        "priceKrw": 9900,
+        "priceUsd": 7.99,
+        "gumroad": null,
+        "cover": {
+          "ko": "assets/healing/essay-cover-ko.jpg",
+          "en": "assets/healing/essay-cover-en.jpg"
+        },
+        "poster": "assets/healing/essay-scene.jpg",
+        "video": {
+          "ko": "assets/healing/essay-scene-ko.mp4",
+          "en": "assets/healing/essay-scene-en.mp4"
+        },
+        "audio": {
+          "ko": "assets/healing/essay-scene-ko.mp3",
+          "en": "assets/healing/essay-scene-en.mp3"
+        },
+        "lines": {
+          "ko": [
+            "밤 열한 시, 창밖에 비가 내려요.",
+            "어깨에 힘을 빼고, 오늘의 나에게 말을 걸어요.",
+            "잘하고 있어요. 오늘도 수고했어요."
+          ],
+          "en": [
+            "Eleven at night. Rain taps softly on the window.",
+            "Let your shoulders drop and speak to today's you.",
+            "You are doing just fine. You worked hard today."
+          ]
+        },
+        "journal": {
+          "ko": "assets/healing/burnout-journal-ko.pdf",
+          "en": "assets/healing/burnout-journal-en.pdf"
+        },
+        "ko": {
+          "title": "오늘도 수고한 나에게",
+          "sub": "어른들을 위한 힐링 레오 모션 에세이 1호",
+          "desc": "밤 열한 시, 빗소리와 함께 듣는 어른의 그림 에세이. 수면·릴랙스 톤의 모션 10장면과 한/영 낭독, 밤 11시 수면·빗소리 ASMR, 퇴근 후 3분 번아웃 위로 에세이와 저널링 PDF가 함께 담겨 있습니다.",
+          "meta": "모션 에세이 10장면 · 밤 11시 수면·빗소리 ASMR · 번아웃 위로 에세이 + 저널링 PDF"
+        },
+        "en": {
+          "title": "After a Long Day",
+          "sub": "A Healing Leo Motion Essay for Grown-ups · No. 1",
+          "desc": "An evening picture essay for grown-ups: ten slow motion scenes with narration, an 11pm rain ASMR track, a three-minute burnout comfort essay and a printable journaling PDF.",
+          "meta": "10 motion scenes · 11pm rain ASMR · 3-minute comfort essay + journaling PDF"
+        }
+      },
+      {
+        "id": "healing-coloring-asmr",
+        "kind": "coloring",
+        "priceKrw": 11900,
+        "priceUsd": 8.99,
+        "gumroad": null,
+        "cover": "assets/healing/coloring-cover.jpg",
+        "asmr": {
+          "audio": "assets/healing/asmr-rain-sample.mp3"
+        },
+        "ko": {
+          "title": "성인 힐링 컬러링 + ASMR 오디오북 패키지",
+          "sub": "보태니컬·만다라 도안 + 빗소리/벽난로 ASMR 낭독",
+          "desc": "세밀한 보태니컬·만다라 도안을 색칠하며 듣는 어른용 힐링 패키지. 빗소리와 벽난로 ASMR 위에 잔잔한 낭독이 흐릅니다.",
+          "meta": "보태니컬·만다라 도안 30장 · 빗소리/벽난로 ASMR 낭독 · 인쇄용 PDF"
+        },
+        "en": {
+          "title": "Grown-up Healing Coloring + ASMR Audiobook",
+          "sub": "Botanical & mandala pages with rain and fireplace ASMR",
+          "desc": "A calming bundle for grown-ups: fine botanical and mandala coloring pages paired with rain-and-fireplace ASMR narration.",
+          "meta": "30 botanical & mandala pages · rain/fireplace ASMR narration · printable PDF"
+        }
+      }
+    ]
+  }
+}
