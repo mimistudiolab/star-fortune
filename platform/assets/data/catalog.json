@@ -563,14 +563,15 @@
           "title": "오늘도 수고한 나에게",
           "sub": "어른들을 위한 힐링 레오 모션 에세이 1호",
           "desc": "밤 열한 시, 빗소리와 함께 듣는 어른의 그림 에세이. 수면·릴랙스 톤의 모션 10장면과 한/영 낭독, 밤 11시 수면·빗소리 ASMR, 퇴근 후 3분 번아웃 위로 에세이와 저널링 PDF가 함께 담겨 있습니다.",
-          "meta": "모션 에세이 10장면 · 밤 11시 수면·빗소리 ASMR · 번아웃 위로 에세이 + 저널링 PDF"
+          "meta": "모션 에세이 8페이지 · 한/영 낭독 · 밤 11시 수면·빗소리 ASMR · 번아웃 위로 에세이 + 저널링 PDF"
         },
         "en": {
           "title": "After a Long Day",
           "sub": "A Healing Leo Motion Essay for Grown-ups · No. 1",
           "desc": "An evening picture essay for grown-ups: ten slow motion scenes with narration, an 11pm rain ASMR track, a three-minute burnout comfort essay and a printable journaling PDF.",
-          "meta": "10 motion scenes · 11pm rain ASMR · 3-minute comfort essay + journaling PDF"
-        }
+          "meta": "8 motion pages · EN/KR narration · 11pm rain ASMR · 3-minute comfort essay + journaling PDF"
+        },
+        "reader": "https://mimistudiolab.github.io/star-fortune/leo-adult-1/"
       },
       {
         "id": "healing-coloring-asmr",

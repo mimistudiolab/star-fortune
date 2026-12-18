@@ -202,8 +202,10 @@
       buyBtn = '<a class="btn gold" href="' + viewUrl('kr') + '#item-' + it.id + '">' + L('국내 · ₩', 'KR · ₩') + '</a>' +
         '<a class="btn" href="' + viewUrl('en') + '#item-' + it.id + '">Global · ' + fmtUsd(it.priceUsd) + '</a>';
     }
+    var readerHref = it.reader ? it.reader + (LANG === 'en' ? '?lang=en' : '') : '';
     var extra = isEssay
-      ? '<a class="btn small" href="' + asset(it.journal[LANG] || it.journal.ko) + '" download data-journal-dl>' + L('무료 저널링 PDF 받기', 'Free journal PDF') + '</a>'
+      ? (readerHref ? '<a class="btn small" href="' + esc(readerHref) + '" target="_blank" rel="noopener">' + L('전체 열람하기 →', 'Read the essay →') + '</a>' : '') +
+        '<a class="btn small" href="' + asset(it.journal[LANG] || it.journal.ko) + '" download data-journal-dl>' + L('무료 저널링 PDF 받기', 'Free journal PDF') + '</a>'
       : '<button class="btn small" data-asmr-play="' + esc(it.asmr.audio) + '">▶ ' + L('ASMR 샘플 듣기', 'Play ASMR sample') + '</button>';
     return '<div class="heal-grid" id="item-' + it.id + '">' +
       '<div class="heal-cover" data-heal="' + it.id + '" role="button" tabindex="0" aria-label="' + esc(t.title) + '">' +
@@ -461,6 +463,7 @@
         : '<span class="price-big">' + fmtKrw(it.priceKrw) + '</span><span class="price-usd">' + fmtUsd(it.priceUsd) + '</span>');
 
     var actions = '';
+    var readBtn = (isEssay && it.reader) ? '<a class="btn" href="' + esc(it.reader + (LANG === 'en' ? '?lang=en' : '')) + '" target="_blank" rel="noopener">' + L('전체 열람하기', 'Read the full essay') + ' →</a>' : '';
     if (VIEW === 'kr') {
       actions += '<button class="btn accent" data-heal-buy="' + it.id + '">' + L('결제하기', 'Buy now') + '</button>';
       actions += isEssay
@@ -480,6 +483,7 @@
         ? '<a class="btn" href="' + asset(it.journal[LANG]) + '" download data-journal-dl>' + L('저널링 PDF 무료 받기', 'Free journal PDF') + '</a>'
         : '<button class="btn" data-asmr-play="' + esc(it.asmr.audio) + '">▶ ' + L('ASMR 샘플 듣기', 'Play ASMR sample') + '</button>';
     }
+    if (isEssay) actions += readBtn;
 
     var media;
     if (isEssay) {
