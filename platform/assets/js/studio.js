@@ -1,6 +1,6 @@
 /* ============================================================
-   ✍️ 나만의 레오 스튜디오 / My Leo Studio
-   - 성인 힐링관(어른들을 위한) 인터랙티브 체험
+   나만의 레오 스튜디오 / My Leo Studio
+   - 어른들의 힐링관 인터랙티브 체험
    - 이름·기분·테마 색감 → 4컷 힐링 카드 (캔버스, 클라이언트 전용)
    - 선물용 맞춤 감사·위로 카드북 모드
    - 외부 API 키 없이 브라우저 안에서만 동작
@@ -88,7 +88,7 @@
       savedFail: '저장 공간이 부족해 카드북에 담지 못했어요. 이미지 저장을 이용해 주세요.',
       shared: '공유 창을 열었어요.', shareFallback: '이 브라우저에서는 공유 대신 ‘이미지 저장’을 이용해 주세요.',
       defaultMain: '오늘도 수고한 나에게',
-      hint: '✨ 외부 서버 없이 이 브라우저 안에서만 만들어집니다.'
+      hint: '외부 서버 없이 이 브라우저 안에서만 만들어집니다.'
     },
     en: {
       title: 'My Leo Studio',
@@ -104,7 +104,7 @@
       savedFail: 'Not enough storage to save. Please use “Save image”.',
       shared: 'Share sheet opened.', shareFallback: 'This browser has no share sheet — use “Save image” instead.',
       defaultMain: 'After a Long Day',
-      hint: '✨ Everything is made inside this browser — no server, no upload.'
+      hint: 'Everything is made inside this browser — no server, no upload.'
     }
   };
 
@@ -339,15 +339,15 @@
         '<div class="opt-row" id="stMoods">' + moodOpts + '</div>' +
         '<label>' + t.palette + '</label>' +
         '<div class="opt-row" id="stPals">' + palOpts + '</div>' +
-        '<div class="mt14"><button type="button" class="btn accent block" id="stMake">✨ ' + t.make + '</button></div>' +
+        '<div class="mt14"><button type="button" class="btn accent block" id="stMake">' + t.make + '</button></div>' +
         '<p class="studio-msg mt6">' + t.hint + '</p>' +
         '</div>' +
         '<div class="studio-preview">' +
         '<div class="studio-canvas-wrap"><canvas id="stCanvas" width="900" height="1200" aria-label="Leo healing card preview"></canvas></div>' +
         '<div class="studio-actions">' +
-        '<button type="button" class="btn primary" id="stDownload">⬇ ' + t.download + '</button>' +
-        '<button type="button" class="btn" id="stShare">↪ ' + t.share + '</button>' +
-        '<button type="button" class="btn" id="stSaveCard">♡ ' + t.save + '</button>' +
+        '<button type="button" class="btn primary" id="stDownload">' + t.download + '</button>' +
+        '<button type="button" class="btn" id="stShare">' + t.share + '</button>' +
+        '<button type="button" class="btn" id="stSaveCard">' + t.save + '</button>' +
         '</div>' +
         '<div class="studio-msg" id="stMsg"></div>' +
         '</div></div>';

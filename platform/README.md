@@ -30,7 +30,7 @@ platform/
 │   ├── data/catalog.json      ★ 전체 상품 카탈로그 (단일 소스)
 │   ├── leo/leo-01..11/        표지·1장면 미리보기 영상·한/영 낭독
 │   ├── img/                   Cozy 컬러링북·전자책 표지, 멤버십 커버
-│   └── healing/               성인 힐링관 (에세이 표지·장면 영상·ASMR·저널링 PDF·컬러링 표지)
+│   └── healing/               어른들의 힐링관 (에세이 표지·장면 영상·ASMR·저널링 PDF·컬러링 표지)
 └── README.md
 ```
 
@@ -64,9 +64,9 @@ platform/
   (gumroad.js 는 `data-gumroad-overlay-checkout` 속성이 **없을 때** 페이지 안 팝업(iframe)을 엽니다.)
 - 레오 1~11편 $7.99, Cozy 컬러링북 3종 $5.99~$6.99 가 바로 연결되어 있습니다.
 - 월간 멤버십 `little-leo-all-access` ($4.99/mo)은 2026-12-19 07:30 KST 공개 예정입니다. 그 전에는 "Opens Dec 19 · 7:30 AM KST" 로 표시되고, 공개 시각이 지나면 자동으로 Gumroad 버튼이 활성화됩니다(`membership.launchAt`).
-- 성인 힐링관 상품(에세이 1호, 컬러링+ASMR 패키지)은 아직 Gumroad 상품이 없어 **Coming soon · Notify me** 상태입니다. 상품이 만들어지면 `healing.items[].gumroad` 에 URL을 넣어 주세요.
+- 어른들의 힐링관 상품(에세이 1호, 컬러링+ASMR 패키지)은 아직 Gumroad 상품이 없어 **Coming soon · Notify me** 상태입니다. 상품이 만들어지면 `healing.items[].gumroad` 에 URL을 넣어 주세요.
 
-## 🌙 성인 힐링관 (Adult Healing Lounge)
+## 🌙 어른들의 힐링관 (Adult Healing Lounge)
 
 모든 화면(허브 · 국내 · 글로벌)에 같은 컴포넌트로 들어 있습니다.
 
@@ -78,7 +78,7 @@ platform/
 3. **✍️ 나만의 레오 스튜디오** — THEME 03 (클라이언트 전용, 외부 API 없음)
    - 이름/호칭 · 오늘의 기분(번아웃·불면·새 출발·감사) · 테마 색감(5종) → **4컷 힐링 카드** 캔버스 생성 → 이미지 저장 / 공유 / 내 카드북 저장
    - **선물용 감사·위로 카드북 모드**: 받는 사람 이름 + 한마디 입력 → 미리보기 카드 → 이미지 저장
-4. **성인 힐링 컬러링 + ASMR 오디오북 패키지** — 보태니컬·만다라 도안 + 빗소리/벽난로 ASMR · ₩11,900 / $8.99
+4. **어른들의 힐링 컬러링 + ASMR 오디오북 패키지** — 보태니컬·만다라 도안 + 빗소리/벽난로 ASMR · ₩11,900 / $8.99
    - ASMR 빗소리 샘플 재생 (`assets/healing/asmr-rain-sample.mp3`)
 
 ## 내 서재 (localStorage)

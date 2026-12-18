@@ -76,7 +76,7 @@
       '<div class="thumb ar-916"><img loading="lazy" src="' + asset(it.cover) + '" alt="' + esc(t.title) + '">' +
       '<span class="num">' + pad2(it.num) + '</span>' +
       '<span class="tag">' + esc(it.badge) + '</span>' +
-      '<span class="play-hint">▶ ' + L('맛보기', 'Preview') + '</span></div>' +
+      '<span class="play-hint"><span class="ico"></span>' + L('맛보기', 'Preview') + '</span></div>' +
       '<div class="card-body">' +
       '<h3>' + esc(t.title) + '</h3>' +
       '<p class="sub">' + esc(t.sub) + '</p>' +
@@ -206,11 +206,11 @@
     var extra = isEssay
       ? (readerHref ? '<a class="btn small" href="' + esc(readerHref) + '" target="_blank" rel="noopener">' + L('전체 열람하기 →', 'Read the essay →') + '</a>' : '') +
         '<a class="btn small" href="' + asset(it.journal[LANG] || it.journal.ko) + '" download data-journal-dl>' + L('무료 저널링 PDF 받기', 'Free journal PDF') + '</a>'
-      : '<button class="btn small" data-asmr-play="' + esc(it.asmr.audio) + '">▶ ' + L('ASMR 샘플 듣기', 'Play ASMR sample') + '</button>';
+      : '<button class="btn small" data-asmr-play="' + esc(it.asmr.audio) + '"><span class="ico"></span>' + L('ASMR 샘플 듣기', 'Play ASMR sample') + '</button>';
     return '<div class="heal-grid" id="item-' + it.id + '">' +
       '<div class="heal-cover" data-heal="' + it.id + '" role="button" tabindex="0" aria-label="' + esc(t.title) + '">' +
       '<img loading="lazy" src="' + asset(cover) + '" alt="' + esc(t.title) + '">' +
-      '<span class="play-badge">▶ ' + (isEssay ? L('1장면 맛보기 재생', 'Play scene preview') : L('ASMR 듣기', 'Play ASMR sample')) + '</span></div>' +
+      '<span class="play-badge"><span class="ico"></span>' + (isEssay ? L('1장면 맛보기 재생', 'Play scene preview') : L('ASMR 듣기', 'Play ASMR sample')) + '</span></div>' +
       '<div class="heal-info">' +
       '<div class="title">' + esc(t.title) + '</div>' +
       '<div class="sub">' + esc(t.sub) + '</div>' +
@@ -218,7 +218,7 @@
       '<div class="heal-meta">' + meta + '</div>' +
       '<div class="heal-price">' + priceHtml + '</div>' +
       '<div class="heal-actions">' +
-      '<button class="btn accent" data-heal-preview="' + it.id + '">▶ ' + (isEssay ? L('1장면 맛보기 재생', 'Play scene preview') : L('ASMR 샘플 듣기', 'Play ASMR sample')) + '</button>' +
+      '<button class="btn accent" data-heal-preview="' + it.id + '"><span class="ico"></span>' + (isEssay ? L('1장면 맛보기 재생', 'Play scene preview') : L('ASMR 샘플 듣기', 'Play ASMR sample')) + '</button>' +
       buyBtn + extra + '</div></div></div>';
   }
 
@@ -230,17 +230,17 @@
     var journal = essay.journal[LANG] || essay.journal.ko;
     var title1 = L('밤 11시 수면 · 빗소리 ASMR 오디오북', '11pm Sleep · Rain ASMR Audiobook');
     var title2 = L('퇴근 후 3분 번아웃 위로 에세이 + 저널링 PDF', 'Three quiet minutes after work: a burnout comfort essay + journaling PDF');
-    var title3 = L('✍️ 나만의 레오 스튜디오 · 선물 카드북', '✍️ My Leo Studio · Gift Cardbook');
+    var title3 = L('나만의 레오 스튜디오 · 선물 카드북', 'My Leo Studio · Gift Cardbook');
 
     return '<section class="lounge" id="healing">' +
       '<div class="lounge-in">' +
-      '<span class="kicker">🌙 ADULT HEALING LOUNGE</span>' +
-      '<h2>' + L('성인 힐링관', 'Adult Healing Lounge') + '</h2>' +
+      '<span class="kicker">ADULT HEALING LOUNGE</span>' +
+      '<h2>' + L('어른들의 힐링관', 'Adult Healing Lounge') + '</h2>' +
       '<p class="lounge-lede">' + L('어른들을 위한 조용한 이야기. 밤 11시 빗소리에 기대어 듣는 수면·릴랙스 에세이, 퇴근 후 3분 번아웃 위로 에세이와 저널링 PDF, 그리고 내 이름과 기분으로 만드는 나만의 레오 카드북.', 'A quiet corner for grown-ups: an 11pm rain-and-sleep motion essay, a three-minute burnout comfort essay with a journaling PDF, and a studio that turns your name and mood into your own Leo card.') + '</p>' +
       '<div class="theme-row">' +
       '<span class="theme-pill"><b>01</b> ' + L('밤 11시 수면 · 빗소리 ASMR 오디오북', '11pm Sleep · Rain ASMR') + '</span>' +
       '<span class="theme-pill"><b>02</b> ' + L('퇴근 후 3분 번아웃 위로 에세이 + 저널링 PDF', '3-min Burnout Comfort Essay + Journaling PDF') + '</span>' +
-      '<span class="theme-pill"><b>03</b> ' + L('✍️ 나만의 레오 스튜디오 · 선물 카드북', '✍️ My Leo Studio · Gift Cardbook') + '</span>' +
+      '<span class="theme-pill"><b>03</b> ' + L('나만의 레오 스튜디오 · 선물 카드북', 'My Leo Studio · Gift Cardbook') + '</span>' +
       '</div>' +
 
       /* THEME 01 */
@@ -272,7 +272,7 @@
 
       /* PACKAGE */
       '<div class="theme-block" id="theme-coloring">' +
-      '<div class="theme-title"><span class="no">PACKAGE</span><h3>' + L('성인 힐링 컬러링 + ASMR 오디오북 패키지', 'Grown-up Healing Coloring + ASMR Audiobook') + '</h3><span>' + L('보태니컬·만다라 도안 + 빗소리/벽난로 ASMR 낭독', 'Botanical & mandala pages + rain/fireplace ASMR narration') + '</span></div>' +
+      '<div class="theme-title"><span class="no">PACKAGE</span><h3>' + L('어른들의 힐링 컬러링 + ASMR 오디오북 패키지', 'Grown-up Healing Coloring + ASMR Audiobook') + '</h3><span>' + L('보태니컬·만다라 도안 + 빗소리/벽난로 ASMR 낭독', 'Botanical & mandala pages + rain/fireplace ASMR narration') + '</span></div>' +
       healingCardHTML(coloring) +
       '</div>' +
       '</div></section>';
@@ -373,7 +373,7 @@
     var actions = '';
     if (VIEW === 'kr') {
       actions = '<a class="btn accent" href="' + readerUrl(it, 'ko') + '" target="_blank" rel="noopener">' + L('전체 열람하기 (무료)', 'Read the full story') + ' →</a>' +
-        '<button class="btn" data-open-heal-studio>' + L('✍️ 레오 스튜디오에서 카드 만들기', '✍️ Make a Leo card') + '</button>';
+        '<button class="btn" data-open-heal-studio>' + L('레오 스튜디오에서 카드 만들기', 'Make a Leo card') + '</button>';
     } else if (VIEW === 'en') {
       actions = '<a class="btn gumroad-button" href="' + esc(it.gumroad) + '">Buy now — ' + fmtUsd(it.priceUsd) + '</a>' +
         '<a class="btn" href="' + readerUrl(it, 'en') + '" target="_blank" rel="noopener">' + L('Read the storybook', 'Read the storybook') + ' →</a>';
@@ -386,9 +386,9 @@
       '<div class="detail-media"><div class="player portrait" id="pvPlayer">' +
       '<video id="pvVideo" playsinline muted loop preload="metadata" poster="' + asset(it.cover) + '" src="' + asset(it.video) + '"></video>' +
       '<div class="pv-cap" id="pvCap"></div>' +
-      '<button class="pv-play" id="pvPlayBig" aria-label="재생"><i>▶</i></button>' +
+      '<button class="pv-play" id="pvPlayBig" aria-label="재생"><i></i></button>' +
       '</div><div class="pv-bar">' +
-      '<button class="btn small primary" id="pvToggle">▶ ' + L('1장면 맛보기 재생', 'Play scene preview') + '</button>' +
+      '<button class="btn small primary" id="pvToggle"><span class="ico"></span>' + L('1장면 맛보기 재생', 'Play scene preview') + '</button>' +
       '<div class="seg" id="pvLang"><button data-l="ko">한국어</button><button data-l="en">English</button></div>' +
       '</div></div>' +
       '<div class="detail-info">' +
@@ -428,13 +428,13 @@
       video.play().catch(function () {});
       audio.play().catch(function () {});
       player.classList.add('playing');
-      btn.textContent = '❚❚ ' + L('일시정지', 'Pause');
+      btn.innerHTML = '<span class="ico ico-pause"></span>' + L('일시정지', 'Pause');
     }
     function pause() {
       playing = false;
       video.pause(); audio.pause();
       player.classList.remove('playing');
-      btn.textContent = '▶ ' + L('1장면 맛보기 재생', 'Play scene preview');
+      btn.innerHTML = '<span class="ico"></span>' + L('1장면 맛보기 재생', 'Play scene preview');
     }
     function toggle() { if (playing) pause(); else play(); }
 
@@ -468,20 +468,20 @@
       actions += '<button class="btn accent" data-heal-buy="' + it.id + '">' + L('결제하기', 'Buy now') + '</button>';
       actions += isEssay
         ? '<a class="btn" href="' + asset(it.journal[LANG]) + '" download data-journal-dl>' + L('저널링 PDF 무료 받기', 'Free journal PDF') + '</a>'
-        : '<button class="btn" data-asmr-play="' + esc(it.asmr.audio) + '">▶ ' + L('ASMR 샘플 듣기', 'Play ASMR sample') + '</button>';
+        : '<button class="btn" data-asmr-play="' + esc(it.asmr.audio) + '"><span class="ico"></span>' + L('ASMR 샘플 듣기', 'Play ASMR sample') + '</button>';
     } else if (VIEW === 'en') {
       actions += it.gumroad
         ? '<a class="btn gumroad-button" href="' + esc(it.gumroad) + '">Buy now — ' + fmtUsd(it.priceUsd) + '</a>'
         : '<button class="btn gold" data-heal-notify="' + it.id + '">' + L('Coming soon · Notify me', 'Coming soon · Notify me') + '</button>';
       actions += isEssay
         ? '<a class="btn" href="' + asset(it.journal.en) + '" download data-journal-dl>' + L('Free journal PDF', 'Free journal PDF') + '</a>'
-        : '<button class="btn" data-asmr-play="' + esc(it.asmr.audio) + '">▶ ' + L('Play ASMR sample', 'Play ASMR sample') + '</button>';
+        : '<button class="btn" data-asmr-play="' + esc(it.asmr.audio) + '"><span class="ico"></span>' + L('Play ASMR sample', 'Play ASMR sample') + '</button>';
     } else {
       actions += '<a class="btn accent" href="' + viewUrl('kr') + '#item-' + it.id + '">' + L('국내 · ' + fmtKrw(it.priceKrw), 'KR · ' + fmtKrw(it.priceKrw)) + '</a>' +
         '<a class="btn" href="' + viewUrl('en') + '#item-' + it.id + '">Global · ' + fmtUsd(it.priceUsd) + '</a>';
       actions += isEssay
         ? '<a class="btn" href="' + asset(it.journal[LANG]) + '" download data-journal-dl>' + L('저널링 PDF 무료 받기', 'Free journal PDF') + '</a>'
-        : '<button class="btn" data-asmr-play="' + esc(it.asmr.audio) + '">▶ ' + L('ASMR 샘플 듣기', 'Play ASMR sample') + '</button>';
+        : '<button class="btn" data-asmr-play="' + esc(it.asmr.audio) + '"><span class="ico"></span>' + L('ASMR 샘플 듣기', 'Play ASMR sample') + '</button>';
     }
     if (isEssay) actions += readBtn;
 
@@ -490,26 +490,26 @@
       media = '<div class="player wide" id="pvPlayer">' +
         '<video id="pvVideo" playsinline muted loop preload="metadata" poster="' + asset(it.poster) + '" src="' + asset(it.video[pLang]) + '"></video>' +
         '<div class="pv-cap" id="pvCap">' + it.lines[pLang].map(function (s) { return '<span class="line">' + esc(s) + '</span>'; }).join('') + '</div>' +
-        '<button class="pv-play" id="pvPlayBig" aria-label="재생"><i>▶</i></button></div>' +
-        '<div class="pv-bar"><button class="btn small primary" id="pvToggle">▶ ' + L('1장면 맛보기 재생', 'Play scene preview') + '</button>' +
+        '<button class="pv-play" id="pvPlayBig" aria-label="재생"><i></i></button></div>' +
+        '<div class="pv-bar"><button class="btn small primary" id="pvToggle"><span class="ico"></span>' + L('1장면 맛보기 재생', 'Play scene preview') + '</button>' +
         '<div class="seg" id="pvLang"><button data-l="ko">한국어</button><button data-l="en">English</button></div></div>';
     } else {
       media = '<div class="detail-media"><img src="' + asset(cover) + '" alt="' + esc(t.title) + '" style="width:100%;max-width:340px;margin:0 auto;border-radius:18px;box-shadow:0 14px 34px rgba(10,14,30,.18)">' +
-        '<div class="audio-row"><span class="an">🌧️ ' + L('빗소리 ASMR 샘플', 'Rain ASMR sample') + '</span>' +
-        '<button data-asmr-play="' + esc(it.asmr.audio) + '">▶ ' + L('듣기', 'Play') + '</button></div></div>';
+        '<div class="audio-row"><span class="an">' + L('빗소리 ASMR 샘플', 'Rain ASMR sample') + '</span>' +
+        '<button data-asmr-play="' + esc(it.asmr.audio) + '"><span class="ico"></span>' + L('듣기', 'Play') + '</button></div></div>';
     }
 
     var html = '<div class="detail' + (isEssay ? ' wide-media' : '') + '">' +
       (isEssay ? media : media) +
       '<div class="detail-info">' +
-      '<span class="kicker">🌙 ADULT HEALING LOUNGE · ' + (isEssay ? 'MOTION ESSAY NO.1' : 'HEALING PACKAGE') + '</span>' +
+      '<span class="kicker">ADULT HEALING LOUNGE · ' + (isEssay ? 'MOTION ESSAY NO.1' : 'HEALING PACKAGE') + '</span>' +
       '<h2>' + esc(t.title) + '</h2>' +
       '<div class="en-title">' + esc(t.sub) + '</div>' +
       '<p class="lede">' + esc(t.desc) + '</p>' +
       '<p class="meta">' + esc(t.meta || '') + '</p>' +
       '<div class="price-row">' + priceRow + '</div>' +
       '<div class="action-row">' + actions + '</div>' +
-      '<p class="fineprint">' + L('성인 힐링 콘텐츠 · 평생 소장', 'Grown-up content · yours to keep') + '</p>' +
+      '<p class="fineprint">' + L('어른들의 힐링 콘텐츠 · 평생 소장', 'Grown-up content · yours to keep') + '</p>' +
       '</div></div>';
     openModal(html);
 
@@ -525,11 +525,11 @@
       }
       function play() {
         playing = true; video.play().catch(function () {}); audio.play().catch(function () {});
-        player.classList.add('playing'); btn.textContent = '❚❚ ' + L('일시정지', 'Pause');
+        player.classList.add('playing'); btn.innerHTML = '<span class="ico ico-pause"></span>' + L('일시정지', 'Pause');
       }
       function pause() {
         playing = false; video.pause(); audio.pause(); player.classList.remove('playing');
-        btn.textContent = '▶ ' + L('1장면 맛보기 재생', 'Play scene preview');
+        btn.innerHTML = '<span class="ico"></span>' + L('1장면 맛보기 재생', 'Play scene preview');
       }
       function toggle() { if (playing) pause(); else play(); }
       $$('#pvLang button').forEach(function (b) { b.classList.toggle('on', b.dataset.l === curLang); });
@@ -804,7 +804,7 @@
       var cards = getLS('msl.cards.v1', []);
       if (!cards.length) {
         html = '<div class="empty"><b>' + L('아직 만든 카드가 없어요', 'No cards yet') + '</b>' +
-          L('성인 힐링관의 ‘나만의 레오 스튜디오’에서 카드를 만들고 저장해 보세요.', 'Make a card in “My Leo Studio” and save it here.') + '</div>';
+          L('어른들의 힐링관의 ‘나만의 레오 스튜디오’에서 카드를 만들고 저장해 보세요.', 'Make a card in “My Leo Studio” and save it here.') + '</div>';
       } else {
         html = '<div class="card-grid-drawer">' + cards.map(function (c) {
           return '<figure><img src="' + c.dataUrl + '" alt="' + esc(c.title || 'card') + '"><figcaption><span>' + esc(c.title || '') + '</span><span><a download="' + esc(c.file || 'mimi-leo-card.png') + '" href="' + c.dataUrl + '">' + L('저장', 'Save') + '</a> <button data-del-card="' + esc(c.id) + '">' + L('삭제', 'Del') + '</button></span></figcaption></figure>';
@@ -879,8 +879,8 @@
       if (asmr) {
         var a = $('#asmrAudio');
         if (!a) { a = document.createElement('audio'); a.id = 'asmrAudio'; document.body.appendChild(a); }
-        if (a.paused) { a.src = asset(asmr.dataset.asmrPlay); a.currentTime = 0; a.play().catch(function () {}); asmr.textContent = '❚❚ ' + L('정지', 'Stop'); }
-        else { a.pause(); asmr.textContent = '▶ ' + L('ASMR 샘플 듣기', 'Play ASMR sample'); }
+        if (a.paused) { a.src = asset(asmr.dataset.asmrPlay); a.currentTime = 0; a.play().catch(function () {}); asmr.innerHTML = '<span class="ico ico-pause"></span>' + L('정지', 'Stop'); }
+        else { a.pause(); asmr.innerHTML = '<span class="ico"></span>' + L('ASMR 샘플 듣기', 'Play ASMR sample'); }
         return;
       }
 
