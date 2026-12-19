@@ -2,12 +2,12 @@
    낭독 파일: assets/audio/nar-ko-{id}.mp3 */
 window.STORY = {
   "id": "bear-adult-1",
-  "title": "오늘도 수고한 나에게 · 아기 곰 힐링 1호",
+  "title": "오늘, 많이 버텼죠? · 아기 곰 힐링 1호",
   "titleLines": [
-    "오늘도 수고한",
-    "나에게"
+    "오늘, 많이",
+    "버텼죠?"
   ],
-  "subtitle": "아기 곰과 듣는 저녁 힐링",
+  "subtitle": "지친 밤, 아기 곰이 안아 드려요",
   "badge": "아기 곰 힐링 1호",
   "freeScenes": 2,
   "bgm": "assets/audio/bgm.mp3",
@@ -20,10 +20,9 @@ window.STORY = {
       "motion": "kenburns",
       "ambient": "warm",
       "lines": [
-        "오늘도 수고 많았어요.",
-        "이제, 잠시 쉬어 가요."
-      ],
-      "video": "assets/video/cover.mp4"
+        "정말 애썼어요.",
+        "이제 다 내려놓아요."
+      ]
     },
     {
       "id": "homeward",
