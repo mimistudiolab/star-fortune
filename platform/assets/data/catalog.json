@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "brand": {
     "ko": "미미스튜디오랩",
     "en": "Mimi Studio Lab"
@@ -344,6 +344,37 @@
         "en": "assets/leo/leo-11/cover.en.mp3"
       },
       "gumroad": "https://mimistudiolab.gumroad.com/l/tidy-up-sparkle-up",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-12",
+      "num": 12,
+      "dir": "leo-12",
+      "badge": "DOCTOR PLAY STORY",
+      "ko": {
+        "title": "무섭지 않아, 병원 놀이",
+        "sub": "병원 놀이로 용기 내는 하루",
+        "lines": [
+          "오늘은 병원 놀이 하는 날!",
+          "무섭지 않아, 하나 둘!"
+        ]
+      },
+      "en": {
+        "title": "Not Scary, Hospital Play!",
+        "sub": "Playing doctor turns a little worry into a big brave smile",
+        "lines": [
+          "Today is hospital play day!",
+          "Not scary at all, one two!"
+        ]
+      },
+      "cover": "assets/leo/leo-12/cover.webp",
+      "video": "assets/leo/leo-12/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-12/cover.ko.mp3",
+        "en": "assets/leo/leo-12/cover.en.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/not-scary-hospital-play",
       "priceUsd": 7.99,
       "freeKo": true
     }
