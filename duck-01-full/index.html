@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Splash, Splash, Rainy Day! · Pip &amp; Puddle</title>
+<meta name="description" content="A splashy 10-page animated picture book about sharing a rainy day, with English narration and 5 coloring pages.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c2233">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Splash, Splash, Rainy Day! · Pip &amp; Puddle">
+<meta property="og:description" content="A splashy 10-page animated picture book about sharing a rainy day, with English narration and 5 coloring pages.">
+<meta property="og:url" content="https://mimistudiolab.github.io/star-fortune/duck-01-full/">
+<meta property="og:image" content="https://mimistudiolab.github.io/star-fortune/duck-01-full/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c2233'/%3E%3Ccircle cx='30' cy='34' r='17' fill='%23f7d04a'/%3E%3Ccircle cx='24' cy='31' r='2.6' fill='%231a1408'/%3E%3Ccircle cx='36' cy='31' r='2.6' fill='%231a1408'/%3E%3Cpath d='M26 39h12l-6 5z' fill='%23f08a24'/%3E%3Ccircle cx='49' cy='49' r='4' fill='%2387d5d0'/%3E%3Ccircle cx='14' cy='13' r='2' fill='%23bfe6f5'/%3E%3Ccircle cx='46' cy='10' r='1.6' fill='%23bfe6f5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/app.css?v=20261219duck01">
+</head>
+<body data-lang="en">
+
+<div class="aurora" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="top-actions">
+    <button id="soundBtn" class="pill pill-icon" type="button" aria-pressed="true" aria-label="Sound on and off">
+      <span class="ico ico-on" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3L11.5 5v14L7 14.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></span>
+      <span class="ico ico-off" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3L11.5 5v14L7 14.5H4z"/><path d="M16 10l4 4M20 10l-4 4"/></svg></span>
+    </button>
+  </div>
+</header>
+
+<main id="stage" aria-label="Storybook"></main>
+
+<div id="pager" class="pager" aria-live="polite"></div>
+
+<footer class="controls">
+  <button id="prevBtn" class="nav-btn" type="button" aria-label="Previous page">
+    <span aria-hidden="true">‹</span>
+  </button>
+
+  <div class="center-controls">
+    <button id="readBtn" class="round-btn" type="button" aria-label="Read to me" aria-pressed="false">
+      <span class="ico-read" aria-hidden="true">▶</span>
+    </button>
+    <div class="mini-toggles">
+      <button id="autoBtn" class="chip" type="button" aria-pressed="true" data-i18n="autoOn">Auto-read</button>
+      <button id="bgmBtn" class="chip" type="button" aria-pressed="false" data-i18n="bgmOn">Music</button>
+    </div>
+  </div>
+
+  <button id="nextBtn" class="nav-btn nav-next" type="button" aria-label="Next page">
+    <span aria-hidden="true">›</span>
+  </button>
+</footer>
+
+<div id="dots" class="dots" role="tablist" aria-label="Choose a page"></div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/scenes.js?v=20261219duck01"></script>
+<script src="assets/js/app.js?v=20261219duck01"></script>
+</body>
+</html>
