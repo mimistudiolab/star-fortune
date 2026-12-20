@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "brand": {
     "ko": "미미스튜디오랩",
     "en": "Mimi Studio Lab"
@@ -375,6 +375,37 @@
         "en": "assets/leo/leo-12/cover.en.mp3"
       },
       "gumroad": "https://mimistudiolab.gumroad.com/l/not-scary-hospital-play",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-13",
+      "num": 13,
+      "dir": "leo-13",
+      "badge": "LIBRARY STORY",
+      "ko": {
+        "title": "조용조용 도서관 탐험",
+        "sub": "작은 목소리로 떠나는 신나는 책 속 여행",
+        "lines": [
+          "오늘은 도서관에 가는 날!",
+          "조용조용, 무슨 책이 기다릴까?"
+        ]
+      },
+      "en": {
+        "title": "Quiet, Quiet Library Adventure",
+        "sub": "A whisper-small voice opens a big world of stories",
+        "lines": [
+          "Today we visit the library!",
+          "Quiet, quiet! What's inside?"
+        ]
+      },
+      "cover": "assets/leo/leo-13/cover.webp",
+      "video": "assets/leo/leo-13/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-13/cover.ko.mp3",
+        "en": "assets/leo/leo-13/cover.en.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/quiet-quiet-library-adventure",
       "priceUsd": 7.99,
       "freeKo": true
     }
