@@ -24,12 +24,12 @@
   const LANG_PARAM = (() => {
     try {
       const v = (new URLSearchParams(location.search).get("lang") || "").toLowerCase();
-      return v === "en" || v === "ko" ? v : null;
+      return v === "en" || v === "ko" || v === "es" || v === "zh" ? v : null;
     } catch (e) { return null; }
   })();
 
   const state = {
-    lang: LANG_PARAM || (LS.get("lang", "ko") === "en" ? "en" : "ko"),
+    lang: LANG_PARAM || (["ko", "en", "es", "zh"].indexOf(LS.get("lang", "ko")) >= 0 ? LS.get("lang", "ko") : "ko"),
     index: 0,
     unlocked: FULL_OPEN || SS.get("unlock") === "1",
     autoRead: LS.get("auto", "1") !== "0",
@@ -90,6 +90,62 @@
       toastTrial: "All pages are open.",
       toastBuy: "The purchase page is being prepared.",
       swipe: "Swipe to turn"
+    },
+    es: {
+      brand: "MM Studio Lab",
+      langLabel: "Español",
+      lockEyebrow: "Desde aquí",
+      lockTitle: "La historia continúa",
+      lockDesc: "Los 10 escenarios con narración en español, inglés, coreano y chino.",
+      lockItem1: "Los 10 escenarios · narración en 4 idiomas",
+      lockItem2: "Música de fondo · arte animado",
+      lockItem3: "Acceso ilimitado, cuando quieras",
+      cta1: "Ver cómo conseguirlo",
+      cta2: "Ver cómo conseguirlo",
+      trial: "Abrir todas las páginas",
+      note: "Se abre solo en este dispositivo.",
+      readPlay: "Léeme",
+      readPause: "Pausar lectura",
+      autoOn: "Autolectura",
+      autoOff: "Autolectura",
+      bgmOn: "Música",
+      bgmOff: "Música",
+      endedTitle: "Fin",
+      endedEndPlaceholder: "",
+      endedDesc: "Manos limpias, cuerpo calentito y buen sueño: ¡adiós, resfriado!",
+      again: "¡Leer otra vez!",
+      toastAudioMissing: "La narración todavía se está preparando.",
+      toastTrial: "Todas las páginas están abiertas.",
+      toastBuy: "La página de compra se está preparando.",
+      swipe: "Desliza para girar"
+    },
+    zh: {
+      brand: "MM Studio Lab",
+      langLabel: "中文",
+      lockEyebrow: "从这里开始",
+      lockTitle: "故事还在继续",
+      lockDesc: "全部10个场景，附中文、英文、韩文和西班牙文朗读。",
+      lockItem1: "全部10个场景 · 四种语言朗读",
+      lockItem2: "背景音乐 · 动态图画",
+      lockItem3: "随时可以再看的阅读权限",
+      cta1: "查看获取方式",
+      cta2: "查看获取方式",
+      trial: "打开全部页面",
+      note: "仅在此设备上打开。",
+      readPlay: "读给我听",
+      readPause: "暂停朗读",
+      autoOn: "自动朗读",
+      autoOff: "自动朗读",
+      bgmOn: "冬天的音乐",
+      bgmOff: "冬天的音乐",
+      endedTitle: "故事结束",
+      endedEndPlaceholder: "",
+      endedDesc: "勤洗手、穿暖和、睡好觉，冬季感冒也说再见！",
+      again: "再读一遍！",
+      toastAudioMissing: "朗读还在准备中。",
+      toastTrial: "全部页面已打开。",
+      toastBuy: "购买页面正在准备中。",
+      swipe: "滑动翻页"
     }
   };
   const t = (k) => (I18N[state.lang] && I18N[state.lang][k]) || I18N.ko[k] || "";
@@ -219,31 +275,29 @@
       const key = el.dataset.i18n;
       if (I18N[state.lang][key] !== undefined) el.innerHTML = I18N[state.lang][key];
     });
-    $(".lang-cur").textContent = state.lang === "ko" ? "한국어" : "English";
 
     // 접근성 라벨·공유 메타데이터도 고른 언어를 따른다 (영문 검수 반영)
-    const EN = state.lang === "en";
-    stage.setAttribute("aria-label", EN ? "Storybook" : "동화책");
-    soundBtn.setAttribute("aria-label", EN ? "Sound on or off" : "소리 켜기/끄기");
-    prevBtn.setAttribute("aria-label", EN ? "Previous page" : "이전 장면");
-    nextBtn.setAttribute("aria-label", EN ? "Next page" : "다음 장면");
-    dotsEl.setAttribute("aria-label", EN ? "Choose a page" : "장면 선택");
+    document.querySelectorAll(".lang-btn").forEach((b) => { b.setAttribute("aria-pressed", b.dataset.lang === state.lang ? "true" : "false"); });
+    const A = state.lang === "en" ? { stage: "Storybook", sound: "Sound on or off", prev: "Previous page", next: "Next page", dots: "Choose a page" } : state.lang === "es" ? { stage: "Cuento", sound: "Sonido encendido y apagado", prev: "Página anterior", next: "Página siguiente", dots: "Elegir página" } : state.lang === "zh" ? { stage: "绘本", sound: "声音开/关", prev: "上一页", next: "下一页", dots: "选择页面" } : { stage: "동화책", sound: "소리 켜기/끄기", prev: "이전 장면", next: "다음 장면", dots: "장면 선택" };
+    stage.setAttribute("aria-label", A.stage);
+    soundBtn.setAttribute("aria-label", A.sound);
+    prevBtn.setAttribute("aria-label", A.prev);
+    nextBtn.setAttribute("aria-label", A.next);
+    dotsEl.setAttribute("aria-label", A.dots);
     document.querySelectorAll(".scene[data-kind='cover'] .cover-title").forEach((h) => {
       h.setAttribute("aria-label", STORY.title[state.lang] || "");
     });
     const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", EN ? STORY.subtitle.en : STORY.subtitle.ko);
+    if (metaDesc) metaDesc.setAttribute("content", STORY.subtitle[state.lang] || STORY.subtitle.ko);
     const ogT = document.querySelector('meta[property="og:title"]');
     if (ogT) ogT.setAttribute("content", STORY.title[state.lang] || STORY.title.ko);
     const ogD = document.querySelector('meta[property="og:description"]');
-    if (ogD) ogD.setAttribute("content", EN ? STORY.subtitle.en : STORY.subtitle.ko);
-    langBtn.setAttribute("aria-label", state.lang === "ko" ? "Switch to English" : "한국어로 바꾸기");
-    const en = state.lang === "en";
-    stage.setAttribute("aria-label", en ? "Storybook" : "동화책");
-    soundBtn.setAttribute("aria-label", en ? "Sound on/off" : "소리 켜기/끄기");
-    prevBtn.setAttribute("aria-label", en ? "Previous page" : "이전 장면");
-    nextBtn.setAttribute("aria-label", en ? "Next page" : "다음 장면");
-    dotsEl.setAttribute("aria-label", en ? "Choose a page" : "장면 선택");
+    if (ogD) ogD.setAttribute("content", STORY.subtitle[state.lang] || STORY.subtitle.ko);
+    stage.setAttribute("aria-label", A.stage);
+    soundBtn.setAttribute("aria-label", A.sound);
+    prevBtn.setAttribute("aria-label", A.prev);
+    nextBtn.setAttribute("aria-label", A.next);
+    dotsEl.setAttribute("aria-label", A.dots);
     readBtn.setAttribute("aria-label", t("readPlay"));
     updateReadUI();
   }
@@ -306,7 +360,7 @@
       const b = document.createElement("button");
       b.type = "button";
       b.className = "dot" + (i === state.index ? " active" : "") + (i >= STORY.freeScenes && !state.unlocked ? " locked" : "");
-      b.setAttribute("aria-label", state.lang === "en" ? "Page " + (i + 1) : (i + 1) + "번째 장면");
+      b.setAttribute("aria-label", state.lang === "ko" ? (i + 1) + "번째 장면" : state.lang === "es" ? "Página " + (i + 1) : state.lang === "zh" ? "第 " + (i + 1) + " 页" : "Page " + (i + 1));
       b.addEventListener("click", () => go(i));
       dotsEl.appendChild(b);
     });
@@ -386,11 +440,11 @@
     if (!text) return false;
     try { speechSynthesis.cancel(); } catch (e) {}
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = state.lang === "ko" ? "ko-KR" : "en-US";
+    u.lang = state.lang === "ko" ? "ko-KR" : state.lang === "es" ? "es-419" : state.lang === "zh" ? "zh-CN" : "en-US";
     u.rate = 0.86; u.pitch = 1.03; u.volume = 0.95;
     const pick = () => {
       const vs = speechSynthesis.getVoices() || [];
-      const want = state.lang === "ko" ? "ko" : "en";
+      const want = state.lang === "ko" ? "ko" : state.lang === "es" ? "es" : state.lang === "zh" ? "zh" : "en";
       return vs.find((v) => v.lang && v.lang.toLowerCase().indexOf(want) === 0);
     };
     const v0 = pick();
@@ -788,15 +842,22 @@
   document.addEventListener("pointerdown", markStarted, { once: true });
   document.addEventListener("keydown", markStarted, { once: true });
 
-  langBtn.addEventListener("click", () => {
-    state.lang = state.lang === "ko" ? "en" : "ko";
-    LS.set("lang", state.lang);
-    stopNarration();
-    applyText();
-    updateChrome();
-    if (state.autoRead) setTimeout(playNarration, 260);
-    burst(window.innerWidth * 0.5, window.innerHeight * 0.42, 18, "star");
-  });
+  const langBar = $("#langBar");
+  if (langBar) {
+    langBar.addEventListener("click", (e) => {
+      const b = e.target.closest(".lang-btn");
+      if (!b) return;
+      const next = b.dataset.lang;
+      if (!next || next === state.lang) return;
+      state.lang = next;
+      LS.set("lang", state.lang);
+      stopNarration();
+      applyText();
+      updateChrome();
+      if (state.autoRead) setTimeout(playNarration, 260);
+      burst(window.innerWidth * 0.5, window.innerHeight * 0.42, 18, "star");
+    });
+  }
 
   soundBtn.addEventListener("click", () => {
     state.sound = !state.sound;

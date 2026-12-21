@@ -1,10 +1,11 @@
-/* 이야기 데이터 — 아기 사자 레오 시리즈 『골고루 냠냠 대작전』
-   10페이지(표지 + 9장면) · 낭독 파일은 장면 id 기준: assets/audio/nar-{lang}-{id}.mp3 */
+/* 이야기 데이터 — 골고루 냠냠 대작전 (10페이지 · 표지 + 9장면 · 한국어/English/Español/中文) */
 window.STORY = {
   "id": "leo-02",
   "title": {
     "ko": "골고루 냠냠 대작전",
-    "en": "Leo's Rainbow Yum-Yum Mission"
+    "en": "Leo's Rainbow Yum-Yum Mission",
+    "es": "La misión Ñam-Ñam Arcoíris de Leo",
+    "zh": "雷奥的彩虹好好吃饭大作战"
   },
   "titleLines": {
     "ko": [
@@ -14,15 +15,27 @@ window.STORY = {
     "en": [
       "Leo's Rainbow",
       "Yum-Yum Mission"
+    ],
+    "es": [
+      "La misión Ñam-Ñam",
+      "Arcoíris de Leo"
+    ],
+    "zh": [
+      "雷奥的彩虹",
+      "好好吃饭大作战"
     ]
   },
   "subtitle": {
     "ko": "채소와 과일을 골고루 먹는 용기 이야기",
-    "en": "A brave little story about eating fruits and veggies, one color at a time."
+    "en": "A brave little story about eating fruits and veggies, one color at a time.",
+    "es": "Una valiente historia sobre comer frutas y verduras de todos los colores.",
+    "zh": "一口一口，把蔬菜和水果吃出彩虹的故事"
   },
   "badge": {
     "ko": "GOOD HABITS",
-    "en": "GOOD HABITS"
+    "en": "GOOD HABITS",
+    "es": "BUENOS HÁBITOS",
+    "zh": "好习惯"
   },
   "freeScenes": 0,
   "bgm": "assets/audio/bgm.mp3",
@@ -42,6 +55,14 @@ window.STORY = {
         "en": [
           "Leo does not like vegetables.",
           "Yum, yum! The rainbow mission begins!"
+        ],
+        "es": [
+          "A Leo no le gustan las verduras.",
+          "¡Ñam, ñam! ¡Empieza la misión arcoíris!"
+        ],
+        "zh": [
+          "雷奥不喜欢吃蔬菜。",
+          "啊呜啊呜，彩虹大作战开始啦！"
         ]
       },
       "video": "assets/video/cover.mp4"
@@ -63,6 +84,16 @@ window.STORY = {
           "Green broccoli and orange carrots",
           "plop onto his plate.",
           "“No, thank you!” says Leo."
+        ],
+        "es": [
+          "Brócoli verde y zanahorias naranjas",
+          "aparecen en su plato.",
+          "“¡No, gracias!”, dice Leo."
+        ],
+        "zh": [
+          "绿色的西兰花，橙色的胡萝卜，",
+          "落到了雷奥的盘子里。",
+          "雷奥扭过头：“不要！”"
         ]
       },
       "video": "assets/video/push.mp4"
@@ -83,6 +114,16 @@ window.STORY = {
           "Mama Lion smiles.",
           "“Eat a rainbow, Leo,",
           "and your tummy will sparkle!”"
+        ],
+        "es": [
+          "Mamá Leona sonríe.",
+          "“Come un arcoíris, Leo,",
+          "¡y tu pancita brillará!”"
+        ],
+        "zh": [
+          "狮子妈妈笑着说：",
+          "“雷奥，把彩虹吃下去，",
+          "小肚子就会亮闪闪哦！”"
         ]
       }
     },
@@ -101,6 +142,14 @@ window.STORY = {
         "en": [
           "Bite, bite! A red strawberry.",
           "Yum, yum, sweet and juicy!"
+        ],
+        "es": [
+          "¡Ñam! Una fresa roja.",
+          "¡Qué dulce y jugosa!"
+        ],
+        "zh": [
+          "咬一口，红红的草莓。",
+          "甜甜的，酸酸的，真好吃！"
         ]
       },
       "video": "assets/video/red.mp4"
@@ -120,6 +169,14 @@ window.STORY = {
         "en": [
           "Crunch, crunch! Orange carrots.",
           "Strong teeth, just like a bunny’s!"
+        ],
+        "es": [
+          "¡Crac, crac! Zanahorias naranjas.",
+          "¡Dientes fuertes como los de un conejito!"
+        ],
+        "zh": [
+          "咔哧咔哧！橙色的胡萝卜。",
+          "牙齿变得像小兔子一样结实！"
         ]
       },
       "video": "assets/video/orange.mp4"
@@ -139,6 +196,14 @@ window.STORY = {
         "en": [
           "Green broccoli looks like little trees.",
           "Munch, munch! Leo eats the forest up."
+        ],
+        "es": [
+          "El brócoli verde parece arbolitos.",
+          "¡Ñam, ñam! Leo se come el bosque."
+        ],
+        "zh": [
+          "绿色的西兰花像一棵棵小树。",
+          "啊呜啊呜，雷奥把森林吃掉啦。"
         ]
       }
     },
@@ -157,6 +222,14 @@ window.STORY = {
         "en": [
           "Pop, pop! Purple grapes.",
           "A rainbow bursts in Leo’s mouth."
+        ],
+        "es": [
+          "¡Pop, pop! Uvas moradas.",
+          "Un arcoíris estalla en la boca de Leo."
+        ],
+        "zh": [
+          "噗噗！紫色的葡萄。",
+          "彩虹在雷奥嘴里炸开啦！"
         ]
       },
       "video": "assets/video/purple.mp4"
@@ -176,6 +249,14 @@ window.STORY = {
         "en": [
           "Soon the plate is shining clean.",
           "And Leo’s tummy sparkles too!"
+        ],
+        "es": [
+          "Pronto el plato brilla limpio.",
+          "¡Y la pancita de Leo también brilla!"
+        ],
+        "zh": [
+          "不一会儿，盘子亮晶晶地空啦。",
+          "雷奥的小肚子也亮闪闪！"
         ]
       },
       "video": "assets/video/empty.mp4"
@@ -195,6 +276,14 @@ window.STORY = {
         "en": [
           "Leo lifts a big block up high.",
           "“Wow! I am super strong!”"
+        ],
+        "es": [
+          "Leo levanta un bloque muy alto.",
+          "“¡Guau! ¡Soy súper fuerte!”"
+        ],
+        "zh": [
+          "雷奥高高举起一块大积木。",
+          "“哇！我力气好大！”"
         ]
       },
       "video": "assets/video/power.mp4"
@@ -216,6 +305,16 @@ window.STORY = {
           "Eat your rainbow every day,",
           "and you can play and play tomorrow.",
           "Good night, Leo!"
+        ],
+        "es": [
+          "Come tu arcoíris cada día,",
+          "y mañana podrás jugar y jugar.",
+          "¡Buenas noches, Leo!"
+        ],
+        "zh": [
+          "每天吃出彩虹，",
+          "明天也能开心地玩个够。",
+          "晚安，雷奥！"
         ]
       },
       "video": "assets/video/ending.mp4",

@@ -359,3 +359,44 @@ body[data-lang="en"] .line.em{
   .pager{ right:auto; left:calc(50% + min(235px, 46vw) - 44px); }
   .lock{ width:min(470px, 92vw); left:50%; right:auto; transform:translateX(-50%); border-radius:30px; }
 }
+
+/* ===== 4개 국어 언어 선택 (KO · EN · ES · 中文) ===== */
+.lang-bar{display:inline-flex; align-items:center; gap:2px; height:34px; padding:2px; border-radius:999px; background:rgba(16,24,50,.62); border:1px solid rgba(255,214,150,.28); backdrop-filter:blur(10px);}
+.lang-btn{height:28px; min-width:32px; padding:0 8px; border:0; border-radius:999px; background:transparent; color:rgba(255,236,205,.72); font-size:12px; font-weight:700; letter-spacing:.02em; font-family:inherit; line-height:1; white-space:nowrap; display:inline-flex; align-items:center; justify-content:center; transition:background .2s ease,color .2s ease,transform .15s ease;}
+.lang-btn[aria-pressed="true"]{background:rgba(255,201,110,.95); color:#22180a;}
+.lang-btn:active{transform:scale(.94);}
+@media (max-width:340px){ .lang-btn{min-width:28px; padding:0 6px; font-size:11px;} }
+
+body[data-lang="en"] .line, body[data-lang="en"] .cover-title, body[data-lang="en"] .cover-sub, body[data-lang="en"] .ending h3,
+body[data-lang="es"] .line, body[data-lang="es"] .cover-title, body[data-lang="es"] .cover-sub, body[data-lang="es"] .ending h3{
+  font-family:"Baloo 2","Jua",Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;
+}
+body[data-lang="en"] .line{font-size:clamp(17px,4.8vw,24px); line-height:1.36; letter-spacing:0; word-break:normal; overflow-wrap:break-word;}
+body[data-lang="en"] .line.em{font-size:clamp(17px,4.8vw,24px); letter-spacing:0;}
+body[data-lang="en"] .cover-title{font-size:clamp(30px,8.2vw,40px);}
+body[data-lang="en"] .caption{padding:0 6px;}
+body[data-lang="en"] .caption-inner{max-width:none; width:100%; padding:10px 12px 12px;}
+
+body[data-lang="es"] .line{font-size:clamp(17px,4.7vw,22px); line-height:1.36; letter-spacing:-.01em; word-break:normal; overflow-wrap:break-word;}
+body[data-lang="es"] .line.em{font-size:clamp(17px,4.7vw,22px); letter-spacing:-.01em;}
+body[data-lang="es"] .cover-title{font-size:clamp(26px,7.2vw,36px); letter-spacing:-.01em;}
+body[data-lang="es"] .cover-sub{font-size:clamp(13px,3.5vw,15px);}
+body[data-lang="es"] .caption{padding:0 6px;}
+body[data-lang="es"] .caption-inner{max-width:none; width:100%; padding:10px 12px 12px;}
+
+body[data-lang="zh"] .line, body[data-lang="zh"] .cover-title, body[data-lang="zh"] .cover-sub, body[data-lang="zh"] .ending h3{
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei","Jua",Pretendard,sans-serif;
+}
+body[data-lang="zh"] .line{font-size:clamp(21px,5.6vw,26px); line-height:1.40; letter-spacing:.01em; word-break:normal; overflow-wrap:break-word;}
+body[data-lang="zh"] .line.em{font-size:clamp(21px,5.6vw,26px);}
+body[data-lang="zh"] .cover-title{font-size:clamp(28px,7.8vw,38px); letter-spacing:.02em;}
+body[data-lang="zh"] .cover-sub{font-size:clamp(13px,3.5vw,15px);}
+body[data-lang="zh"] .caption{padding:0 6px;}
+body[data-lang="zh"] .caption-inner{max-width:none; width:100%; padding:10px 12px 12px;}
+
+body[data-lang="ko"] .caption{padding:0 6px;}
+body[data-lang="ko"] .caption-inner{max-width:none; width:100%; padding:10px 12px 12px; word-break:keep-all;}
+body[data-lang="ko"] .line{font-size:clamp(20px,5.3vw,26px); line-height:1.40; word-break:keep-all;}
+body[data-lang="ko"] .line.em{font-size:clamp(21px,5.6vw,27px);}
+body[data-lang="ko"] .cover-title{font-size:clamp(28px,7.8vw,38px);}
+body[data-lang="ko"] .cover-sub{font-size:clamp(13px,3.5vw,15px);}

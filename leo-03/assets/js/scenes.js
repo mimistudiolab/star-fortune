@@ -1,10 +1,11 @@
-/* 이야기 데이터 — 아기 사자 레오 시리즈 『보글보글 손 씻기 & 겨울 감기 대작전』
-   10페이지(표지 + 9장면) · 낭독 파일은 장면 id 기준: assets/audio/nar-{lang}-{id}.mp3 */
+/* 이야기 데이터 — 보글보글 손 씻기 & 겨울 감기 대작전 (10페이지 · 표지 + 9장면 · 한국어/English/Español/中文) */
 window.STORY = {
   "id": "leo-03",
   "title": {
     "ko": "보글보글 손 씻기 & 겨울 감기 대작전",
-    "en": "Bubbly Hands & the Winter Cold Mission"
+    "en": "Bubbly Hands & the Winter Cold Mission",
+    "es": "Manos con burbujas y la misión del resfriado",
+    "zh": "泡泡小手与冬季感冒大作战"
   },
   "titleLines": {
     "ko": [
@@ -14,15 +15,27 @@ window.STORY = {
     "en": [
       "Bubbly Hands",
       "& the Winter Cold Mission"
+    ],
+    "es": [
+      "Manos con burbujas",
+      "y la misión del resfriado"
+    ],
+    "zh": [
+      "泡泡小手，",
+      "冬季感冒大作战"
     ]
   },
   "subtitle": {
     "ko": "손 씻기·기침 예절·따뜻한 물로 겨울 감기와 독감을 이기는 이야기",
-    "en": "A winter story about handwashing, cough manners and warm water"
+    "en": "A winter story about handwashing, cough manners and warm water",
+    "es": "Una historia de invierno sobre lavarse las manos, toser con educación y beber agua calentita.",
+    "zh": "勤洗手、讲咳嗽礼仪、多喝温水，打败冬季感冒流感的故事"
   },
   "badge": {
     "ko": "WINTER HEALTH",
-    "en": "WINTER HEALTH"
+    "en": "WINTER HEALTH",
+    "es": "SALUD DE INVIERNO",
+    "zh": "冬季健康"
   },
   "freeScenes": 0,
   "bgm": "assets/audio/bgm.mp3",
@@ -42,6 +55,14 @@ window.STORY = {
         "en": [
           "Winter is here!",
           "Bubbly hands, and the winter cold mission!"
+        ],
+        "es": [
+          "¡Llegó el invierno!",
+          "¡Manos con burbujas contra el resfriado!"
+        ],
+        "zh": [
+          "冬天来啦！",
+          "泡泡小手，冬季感冒大作战！"
         ]
       },
       "video": "assets/video/cover.mp4"
@@ -61,6 +82,14 @@ window.STORY = {
         "en": [
           "Snowman, snowballs, snow everywhere.",
           "Brrr! Leo's little hands are cold."
+        ],
+        "es": [
+          "Muñeco, bolas y nieve por todas partes.",
+          "¡Brrr! Las manitas de Leo tienen frío."
+        ],
+        "zh": [
+          "堆雪人、滚雪球，到处都是雪。",
+          "呼——雷奥的小手冻得通红。"
         ]
       },
       "video": "assets/video/snow.mp4"
@@ -80,6 +109,14 @@ window.STORY = {
         "en": [
           "Back home, his hands carry",
           "tiny invisible friends."
+        ],
+        "es": [
+          "Al volver a casa, en sus manos viajan",
+          "amiguitos invisibles."
+        ],
+        "zh": [
+          "回到家，小手上还沾着",
+          "看不见的小伙伴。"
         ]
       },
       "video": "assets/video/home.mp4"
@@ -99,6 +136,14 @@ window.STORY = {
         "en": [
           "A soap-bubble fairy pops up!",
           "“Let's bubble up together!”"
+        ],
+        "es": [
+          "¡Aparece el hada de las burbujas!",
+          "“¡Vamos a hacer burbujas juntos!”"
+        ],
+        "zh": [
+          "肥皂泡泡精灵出现了！",
+          "“和我一起咕嘟咕嘟玩吧！”"
         ]
       },
       "video": "assets/video/fairy.mp4"
@@ -118,6 +163,14 @@ window.STORY = {
         "en": [
           "Palms, backs, and between the fingers.",
           "Scrub, scrub until one whole song is done!"
+        ],
+        "es": [
+          "Palmas, dorsos y entre los dedos.",
+          "¡Frota, frota hasta terminar la canción!"
+        ],
+        "zh": [
+          "手心、手背、手指缝。",
+          "搓呀搓，唱完一首歌就洗干净！"
         ]
       },
       "video": "assets/video/wash.mp4"
@@ -137,6 +190,14 @@ window.STORY = {
         "en": [
           "Rub, rub with a fluffy towel.",
           "Now his paws feel like a happy seal!"
+        ],
+        "es": [
+          "Frota, frota con una toalla suavecita.",
+          "¡Ahora sus patitas son una foca feliz!"
+        ],
+        "zh": [
+          "用软软的毛巾擦一擦。",
+          "小手变得像快乐的小海豹！"
         ]
       },
       "video": "assets/video/dry.mp4"
@@ -156,6 +217,14 @@ window.STORY = {
         "en": [
           "Cough into your elbow, just like this.",
           "One, two, three... Achoo!"
+        ],
+        "es": [
+          "Tose en el hueco del codo, así.",
+          "Uno, dos, tres... ¡Achís!"
+        ],
+        "zh": [
+          "咳嗽时用手肘挡一挡，就像这样。",
+          "一、二、三——阿嚏！"
         ]
       },
       "video": "assets/video/cough.mp4"
@@ -175,6 +244,14 @@ window.STORY = {
         "en": [
           "Sip, sip, a warm cup of water.",
           "A cozy throat keeps the cold bugs away."
+        ],
+        "es": [
+          "Sorbito, sorbito, agua calentita.",
+          "Garganta calentita, resfriados fuera."
+        ],
+        "zh": [
+          "咕嘟咕嘟，喝一杯温水。",
+          "喉咙暖暖的，感冒小虫跑光光。"
         ]
       },
       "video": "assets/video/warmwater.mp4"
@@ -194,6 +271,14 @@ window.STORY = {
         "en": [
           "Wear a mask where people are busy.",
           "And open the window wide, twice a day."
+        ],
+        "es": [
+          "Ponte mascarilla si hay mucha gente.",
+          "Y abre bien la ventana, dos veces al día."
+        ],
+        "zh": [
+          "人多的地方要戴口罩！",
+          "窗户每天也要开两次哦。"
         ]
       },
       "video": "assets/video/mask.mp4"
@@ -215,6 +300,16 @@ window.STORY = {
           "Wash your hands, stay warm, and sleep well.",
           "The winter cold waves bye-bye.",
           "Have a healthy winter!"
+        ],
+        "es": [
+          "Lávate las manos, abrígate y duerme.",
+          "El resfriado de invierno dice adiós.",
+          "¡Que tengas un invierno sano!"
+        ],
+        "zh": [
+          "勤洗手，穿暖和，睡个好觉，",
+          "冬季感冒也会说再见！",
+          "祝你度过健康的冬天。"
         ]
       },
       "video": "assets/video/ending.mp4",
