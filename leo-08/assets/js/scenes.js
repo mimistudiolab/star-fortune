@@ -1,10 +1,11 @@
-/* 이야기 데이터 — 『횡단보도 멈춤! 초록불 친구』 (10페이지 · 표지 + 9장면)
-   낭독 파일: assets/audio/nar-{lang}-{id}.mp3 */
+/* 이야기 데이터 — 횡단보도 멈춤! 초록불 친구 (10페이지 · 표지 + 9장면 · 한국어/English/Español/中文) */
 window.STORY = {
   "id": "leo-08",
   "title": {
     "ko": "횡단보도 멈춤! 초록불 친구",
-    "en": "Stop! Green Light, Our Friend"
+    "en": "Stop! Green Light, Our Friend",
+    "es": "¡Alto! El semáforo verde es mi amigo",
+    "zh": "斑马线停一停！绿灯好朋友"
   },
   "titleLines": {
     "ko": [
@@ -14,13 +15,28 @@ window.STORY = {
     "en": [
       "Stop! Green Light,",
       "Our Friend"
+    ],
+    "es": [
+      "¡Alto! El verde,",
+      "nuestro amigo"
+    ],
+    "zh": [
+      "斑马线停一停！",
+      "绿灯好朋友"
     ]
   },
   "subtitle": {
     "ko": "손을 들고 좌우를 살피는 교통안전 하루",
-    "en": "A traffic-safety day of holding hands and looking both ways"
+    "en": "A traffic-safety day of holding hands and looking both ways",
+    "es": "Un día de seguridad vial: tomar la mano y mirar a los dos lados.",
+    "zh": "举起小手、左右看一看的交通安全一天"
   },
-  "badge": "SAFETY STORY",
+  "badge": {
+    "ko": "SAFETY STORY",
+    "en": "SAFETY STORY",
+    "es": "HISTORIA DE SEGURIDAD",
+    "zh": "安全故事"
+  },
   "freeScenes": 2,
   "bgm": "assets/audio/bgm.mp3",
   "scenes": [
@@ -40,6 +56,14 @@ window.STORY = {
         "en": [
           "A walk with Mama today!",
           "Let's cross the road safely."
+        ],
+        "es": [
+          "¡Hoy, paseo con mamá!",
+          "Cruzamos la calle con seguridad."
+        ],
+        "zh": [
+          "今天和妈妈去散步！",
+          "安安全全过马路。"
         ]
       }
     },
@@ -59,6 +83,14 @@ window.STORY = {
         "en": [
           "Leo holds Mama's paw tight.",
           "Out the gate they go."
+        ],
+        "es": [
+          "Leo aprieta la pata de mamá.",
+          "Los dos salen por la puerta."
+        ],
+        "zh": [
+          "紧紧牵住妈妈的手，",
+          "一起走出家门。"
         ]
       }
     },
@@ -78,6 +110,14 @@ window.STORY = {
         "en": [
           "At the crosswalk, stop!",
           "Feet together. Stand still."
+        ],
+        "es": [
+          "En el paso peatonal, ¡alto!",
+          "Pies juntos, quietecitos."
+        ],
+        "zh": [
+          "到了斑马线前，",
+          "停！两只小脚并并拢。"
         ]
       }
     },
@@ -97,6 +137,14 @@ window.STORY = {
         "en": [
           "The red light says,",
           "“Not yet. Please wait!”"
+        ],
+        "es": [
+          "El rojo le dice:",
+          "“¡Todavía no! ¡Espera!”"
+        ],
+        "zh": [
+          "红灯朋友说：",
+          "“现在还不行哦！”"
         ]
       }
     },
@@ -116,6 +164,14 @@ window.STORY = {
         "en": [
           "Leo counts one, two, three.",
           "Cars zoom past. Wheee!"
+        ],
+        "es": [
+          "Leo cuenta uno, dos, tres.",
+          "Los autos pasan, ¡fiuu, fiuu!"
+        ],
+        "zh": [
+          "数着一、二、三，耐心等一等。",
+          "汽车嗖嗖地开过去。"
         ]
       }
     },
@@ -135,6 +191,14 @@ window.STORY = {
         "en": [
           "The green light smiles at him.",
           "“Now you may cross!”"
+        ],
+        "es": [
+          "El verde le sonríe:",
+          "“¡Ya puedes cruzar!”"
+        ],
+        "zh": [
+          "绿灯朋友笑了：",
+          "“现在可以过啦！”"
         ]
       }
     },
@@ -154,6 +218,14 @@ window.STORY = {
         "en": [
           "Hand up high in the air!",
           "Look left. Look right."
+        ],
+        "es": [
+          "¡Una mano bien arriba!",
+          "Mira a la izquierda. Mira a la derecha."
+        ],
+        "zh": [
+          "高高举起小手，",
+          "往左看，往右看。"
         ]
       }
     },
@@ -173,6 +245,14 @@ window.STORY = {
         "en": [
           "Paw in paw with Mama,",
           "step, step, step they go."
+        ],
+        "es": [
+          "De la pata de mamá,",
+          "paso a paso, paso a paso."
+        ],
+        "zh": [
+          "牵着妈妈的手，",
+          "一步一步稳稳走。"
         ]
       }
     },
@@ -192,6 +272,14 @@ window.STORY = {
         "en": [
           "They made it across!",
           "Leo bows to the green light."
+        ],
+        "es": [
+          "¡Ya cruzaron!",
+          "Leo saluda al semáforo verde."
+        ],
+        "zh": [
+          "过马路啦！",
+          "雷奥向绿灯朋友挥挥手。"
         ]
       }
     },
@@ -214,6 +302,16 @@ window.STORY = {
           "Hold paws on the road.",
           "Never run. That's our promise!",
           "Thank you, green light friend."
+        ],
+        "es": [
+          "En la calle, de la mano.",
+          "Nunca correr. ¡Prometido!",
+          "Gracias, amigo semáforo."
+        ],
+        "zh": [
+          "过马路要牵手，",
+          "绝对不奔跑，拉钩！",
+          "绿灯朋友，谢谢你。"
         ]
       }
     }

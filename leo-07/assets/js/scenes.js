@@ -1,10 +1,11 @@
-/* 이야기 데이터 — 『고맙습니다, 미안해요』 (10페이지 · 표지 + 9장면)
-   낭독 파일: assets/audio/nar-{lang}-{id}.mp3 */
+/* 이야기 데이터 — 고맙습니다, 미안해요 (10페이지 · 표지 + 9장면 · 한국어/English/Español/中文) */
 window.STORY = {
   "id": "leo-07",
   "title": {
     "ko": "고맙습니다, 미안해요",
-    "en": "Thank You, I'm Sorry"
+    "en": "Thank You, I'm Sorry",
+    "es": "Gracias, lo siento",
+    "zh": "谢谢你，对不起"
   },
   "titleLines": {
     "ko": [
@@ -15,13 +16,28 @@ window.STORY = {
     "en": [
       "Leo Says",
       "Thank You and Sorry"
+    ],
+    "es": [
+      "Leo dice",
+      "gracias y perdón"
+    ],
+    "zh": [
+      "雷奥会说",
+      "“谢谢”和“对不起”"
     ]
   },
   "subtitle": {
     "ko": "예쁜 말로 마음을 전하는 하루",
-    "en": "A gentle story about thank you, sorry, and kind hearts."
+    "en": "A gentle story about thank you, sorry, and kind hearts.",
+    "es": "Una historia suave sobre decir gracias, pedir perdón y tener buen corazón.",
+    "zh": "用甜甜的话表达心意的一天"
   },
-  "badge": "MANNERS STORY",
+  "badge": {
+    "ko": "MANNERS STORY",
+    "en": "MANNERS STORY",
+    "es": "HISTORIA DE MODALES",
+    "zh": "礼貌故事"
+  },
   "freeScenes": 2,
   "bgm": "assets/audio/bgm.mp3",
   "scenes": [
@@ -41,6 +57,14 @@ window.STORY = {
         "en": [
           "Good morning, sunshine!",
           "A happy day of kind words!"
+        ],
+        "es": [
+          "¡Buenos días, sol!",
+          "¡Un día feliz con palabras bonitas!"
+        ],
+        "zh": [
+          "早上好，太阳公公！",
+          "用甜甜的话开始新的一天！"
         ]
       }
     },
@@ -62,6 +86,16 @@ window.STORY = {
           "Mama brings Leo warm milk.",
           "“Thank you!” he says.",
           "Two paws feel warm and cozy."
+        ],
+        "es": [
+          "Mamá le trae leche calentita.",
+          "“¡Gracias!”, dice Leo.",
+          "Dos patitas reciben la taza con cariño."
+        ],
+        "zh": [
+          "妈妈端来温热的牛奶。",
+          "“谢谢！”",
+          "双手接过，心里也暖暖的。"
         ]
       }
     },
@@ -83,6 +117,16 @@ window.STORY = {
           "A friend lends him a crayon.",
           "“Thank you!”",
           "Borrowed things go back."
+        ],
+        "es": [
+          "Un amigo le presta un crayón.",
+          "“¡Gracias!”",
+          "Lo prestado siempre se devuelve."
+        ],
+        "zh": [
+          "朋友借给他一支蜡笔。",
+          "“谢谢！”",
+          "借来的东西要记得还。"
         ]
       }
     },
@@ -102,6 +146,14 @@ window.STORY = {
         "en": [
           "Leo runs off, fast and happy.",
           "Bump! He meets a friend."
+        ],
+        "es": [
+          "Leo corre muy contento",
+          "y ¡pum! choca con un amigo."
+        ],
+        "zh": [
+          "开开心心地跑着跑着，",
+          "砰！和朋友撞到了一起。"
         ]
       }
     },
@@ -121,6 +173,14 @@ window.STORY = {
         "en": [
           "Oh no! Look at the drawing.",
           "His friend's ears droop low."
+        ],
+        "es": [
+          "¡Ay! El dibujo quedó arruinado.",
+          "Las orejas del amigo se bajan."
+        ],
+        "zh": [
+          "朋友的画被弄花了。",
+          "朋友垂下了耳朵，好难过。"
         ]
       }
     },
@@ -140,6 +200,14 @@ window.STORY = {
         "en": [
           "Leo looks into his eyes.",
           "“I'm sorry. Are you okay?”"
+        ],
+        "es": [
+          "Leo mira a su amigo a los ojos.",
+          "“Lo siento. ¿Estás bien?”"
+        ],
+        "zh": [
+          "雷奥看着朋友的眼睛说：",
+          "“对不起，你没事吧？”"
         ]
       }
     },
@@ -159,6 +227,14 @@ window.STORY = {
         "en": [
           "Together they draw it again.",
           "Sorry turns into helping."
+        ],
+        "es": [
+          "Juntos vuelven a dibujar.",
+          "Pedir perdón se demuestra ayudando."
+        ],
+        "zh": [
+          "两个人一起重新画。",
+          "心里的歉意，用行动来表达！"
         ]
       }
     },
@@ -178,6 +254,14 @@ window.STORY = {
         "en": [
           "His friend grins ear to ear.",
           "“Thank you!”"
+        ],
+        "es": [
+          "Su amigo sonríe de oreja a oreja.",
+          "“¡Gracias!”"
+        ],
+        "zh": [
+          "朋友露出了灿烂的笑容。",
+          "“谢谢你！”"
         ]
       }
     },
@@ -198,6 +282,15 @@ window.STORY = {
         "en": [
           "Kind words make hearts glow.",
           "His friend is happy. Leo too."
+        ],
+        "es": [
+          "Las palabras bonitas brillan",
+          "y hacen feliz al amigo... ¡y a Leo!"
+        ],
+        "zh": [
+          "说甜甜的话，",
+          "心里会亮闪闪的。",
+          "朋友开心，我也开心。"
         ]
       }
     },
@@ -220,6 +313,16 @@ window.STORY = {
           "Good night, Mama.",
           "“Thank you for today.”",
           "Kind words again tomorrow."
+        ],
+        "es": [
+          "Buenas noches, mamá.",
+          "“Gracias por hoy.”",
+          "Mañana diré más palabras bonitas."
+        ],
+        "zh": [
+          "晚安，妈妈。",
+          "“今天也要谢谢你。”",
+          "明天我还要说甜甜的话。"
         ]
       }
     }

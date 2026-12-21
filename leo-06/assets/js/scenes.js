@@ -1,10 +1,11 @@
-/* 이야기 데이터 — 『내 차례를 기다려요』 (10페이지 · 표지 + 9장면)
-   낭독 파일: assets/audio/nar-{lang}-{id}.mp3 */
+/* 이야기 데이터 — 내 차례를 기다려요 (10페이지 · 표지 + 9장면 · 한국어/English/Español/中文) */
 window.STORY = {
   "id": "leo-06",
   "title": {
     "ko": "내 차례를 기다려요",
-    "en": "Leo Waits for His Turn"
+    "en": "Leo Waits for His Turn",
+    "es": "Leo espera su turno",
+    "zh": "雷奥乖乖等轮到自己"
   },
   "titleLines": {
     "ko": [
@@ -14,13 +15,28 @@ window.STORY = {
     "en": [
       "Leo Waits",
       "for His Turn"
+    ],
+    "es": [
+      "Leo espera",
+      "su turno"
+    ],
+    "zh": [
+      "雷奥乖乖",
+      "等轮到自己"
     ]
   },
   "subtitle": {
     "ko": "줄을 서고, 차례를 지키고, 친구를 배려하는 하루",
-    "en": "A gentle story about lining up, waiting your turn, and being kind to friends."
+    "en": "A gentle story about lining up, waiting your turn, and being kind to friends.",
+    "es": "Una historia suave sobre hacer fila, esperar tu turno y ser amable con los amigos.",
+    "zh": "排队、等轮到自己、体贴朋友的一天"
   },
-  "badge": "PLAYGROUND STORY",
+  "badge": {
+    "ko": "PLAYGROUND STORY",
+    "en": "PLAYGROUND STORY",
+    "es": "HISTORIA DEL PARQUE",
+    "zh": "游乐场故事"
+  },
   "freeScenes": 2,
   "bgm": "assets/audio/bgm.mp3",
   "scenes": [
@@ -40,6 +56,14 @@ window.STORY = {
         "en": [
           "Off to the playground!",
           "What a fun day with Leo!"
+        ],
+        "es": [
+          "¡Llegamos al parque!",
+          "¡Un día divertido con Leo!"
+        ],
+        "zh": [
+          "到游乐场啦。",
+          "小狮子雷奥开心的一天！"
         ]
       }
     },
@@ -61,6 +85,16 @@ window.STORY = {
           "Leo runs to the playground.",
           "His friends are all lined up",
           "in front of the slide."
+        ],
+        "es": [
+          "Leo corre al parque.",
+          "Sus amigos hacen fila",
+          "frente al tobogán."
+        ],
+        "zh": [
+          "雷奥跑到游乐场。",
+          "小伙伴们正排着队",
+          "站在滑梯前面。"
         ]
       }
     },
@@ -80,6 +114,14 @@ window.STORY = {
         "en": [
           "Leo lines up too.",
           "Right at the back, one by one."
+        ],
+        "es": [
+          "Leo también hace fila.",
+          "Al final, uno por uno."
+        ],
+        "zh": [
+          "雷奥也去排队。",
+          "排在最后，一个接一个。"
         ]
       }
     },
@@ -101,6 +143,16 @@ window.STORY = {
           "While he waits, Leo counts.",
           "One, two, three!",
           "Counting makes waiting fun!"
+        ],
+        "es": [
+          "Mientras espera, Leo cuenta.",
+          "¡Uno, dos, tres!",
+          "¡Contar hace la espera divertida!"
+        ],
+        "zh": [
+          "等的时候数一数。",
+          "一、二、三！",
+          "等轮到自己也不无聊啦。"
         ]
       }
     },
@@ -122,6 +174,16 @@ window.STORY = {
           "Rabbit whooshes down.",
           "Wheee! Down the slide!",
           "Wow, that looks like fun!"
+        ],
+        "es": [
+          "La conejita baja feliz",
+          "deslizándose por el tobogán.",
+          "¡Guau, qué divertido!"
+        ],
+        "zh": [
+          "小兔朋友开心地",
+          "哧溜一下滑下滑梯。",
+          "哇，看起来真好玩！"
         ]
       }
     },
@@ -141,6 +203,14 @@ window.STORY = {
         "en": [
           "Now only one friend is left.",
           "His heart goes thump, thump."
+        ],
+        "es": [
+          "Ya solo queda un amigo.",
+          "Su corazón hace pum, pum."
+        ],
+        "zh": [
+          "现在只剩一个朋友了。",
+          "雷奥的心扑通扑通跳。"
         ]
       }
     },
@@ -162,6 +232,16 @@ window.STORY = {
           "A wish wiggles inside him!",
           "“I want to go first!”",
           "But cutting in line is not okay."
+        ],
+        "es": [
+          "Dentro de él algo se mueve:",
+          "“¡Quiero ir primero!”",
+          "Pero colarse no está bien."
+        ],
+        "zh": [
+          "心里有个小声音在动：",
+          "“我想先玩！”",
+          "可是插队是不可以的。"
         ]
       }
     },
@@ -181,6 +261,14 @@ window.STORY = {
         "en": [
           "Leo takes one small step back.",
           "What a patient little lion!"
+        ],
+        "es": [
+          "Leo da un pasito atrás.",
+          "¡Qué leoncito tan paciente!"
+        ],
+        "zh": [
+          "雷奥乖乖往后退一步。",
+          "等轮到自己，真了不起！"
         ]
       }
     },
@@ -200,6 +288,14 @@ window.STORY = {
         "en": [
           "At last, it is Leo's turn!",
           "Zoom! Down the slide he goes!"
+        ],
+        "es": [
+          "¡Por fin es el turno de Leo!",
+          "¡Fiuu! ¡A bajar por el tobogán!"
+        ],
+        "zh": [
+          "终于轮到雷奥啦！",
+          "嗖——开心地滑下滑梯！"
         ]
       }
     },
@@ -222,6 +318,16 @@ window.STORY = {
           "Leo turns around.",
           "“Your turn now!” he says.",
           "Waiting makes us all smile."
+        ],
+        "es": [
+          "Leo se da la vuelta y dice:",
+          "“¡Ahora es tu turno!”",
+          "Si esperamos, todos sonreímos."
+        ],
+        "zh": [
+          "滑下来，他对朋友说：",
+          "“现在轮到你啦！”",
+          "耐心等一等，大家都开心。"
         ]
       }
     }

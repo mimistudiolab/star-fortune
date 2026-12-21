@@ -1,10 +1,11 @@
-/* 이야기 데이터 — 아기 사자 레오 시리즈 『안녕! 어린이집 가는 날』
-   10페이지(표지 + 9장면) · 낭독 파일은 장면 id 기준: assets/audio/nar-{lang}-{id}.mp3 */
+/* 이야기 데이터 — 안녕! 어린이집 가는 날 (10페이지 · 표지 + 9장면 · 한국어/English/Español/中文) */
 window.STORY = {
   "id": "leo-04",
   "title": {
     "ko": "안녕! 어린이집 가는 날",
-    "en": "Hello, Daycare Day"
+    "en": "Hello, Daycare Day",
+    "es": "¡Hola, día de guardería!",
+    "zh": "你好，上幼儿园的日子"
   },
   "titleLines": {
     "ko": [
@@ -14,15 +15,27 @@ window.STORY = {
     "en": [
       "Hello,",
       "Daycare Day"
+    ],
+    "es": [
+      "¡Hola,",
+      "día de guardería!"
+    ],
+    "zh": [
+      "你好，",
+      "上幼儿园的日子"
     ]
   },
   "subtitle": {
     "ko": "처음 등원하는 날, 용기 내어 인사하는 이야기",
-    "en": "A brave little story about the very first day at daycare"
+    "en": "A brave little story about the very first day at daycare",
+    "es": "Una dulce historia sobre el primer día de guardería y el valor de saludar.",
+    "zh": "第一次上幼儿园，鼓起勇气说声你好的故事"
   },
   "badge": {
     "ko": "FIRST DAY",
-    "en": "FIRST DAY"
+    "en": "FIRST DAY",
+    "es": "PRIMER DÍA",
+    "zh": "入园第一天"
   },
   "freeScenes": 0,
   "bgm": "assets/audio/bgm.mp3",
@@ -42,6 +55,14 @@ window.STORY = {
         "en": [
           "Today is daycare day.",
           "Off goes Leo on a little adventure!"
+        ],
+        "es": [
+          "Hoy es el día de guardería.",
+          "¡La pequeña aventura de Leo!"
+        ],
+        "zh": [
+          "今天要去幼儿园啦。",
+          "雷奥的小小冒险！"
         ]
       },
       "video": "assets/video/cover.mp4"
@@ -61,6 +82,14 @@ window.STORY = {
         "en": [
           "At the door, his tummy goes flippity-flop.",
           "“Mama, I feel a little scared.”"
+        ],
+        "es": [
+          "En la puerta, su panza hace gorgoritos.",
+          "“Mamá, tengo un poquito de miedo.”"
+        ],
+        "zh": [
+          "到了门口，肚子咕噜咕噜。",
+          "“妈妈，我有点害怕。”"
         ]
       },
       "video": "assets/video/tummy.mp4"
@@ -80,6 +109,14 @@ window.STORY = {
         "en": [
           "Mama Lion holds both of his paws.",
           "“I'll come back before the sun goes down.”"
+        ],
+        "es": [
+          "Mamá Leona le toma las dos patitas.",
+          "“Volveré antes de que se ponga el sol.”"
+        ],
+        "zh": [
+          "狮子妈妈握住他的两只小手。",
+          "“太阳落山前，我一定来接你。”"
         ]
       },
       "video": "assets/video/promise.mp4"
@@ -99,6 +136,14 @@ window.STORY = {
         "en": [
           "High five! A kiss! A little wave.",
           "“Bye-bye, Mama!”"
+        ],
+        "es": [
+          "¡Choca esos cinco! ¡Un beso! ¡Adiós!",
+          "“¡Adiós, mamá!”"
+        ],
+        "zh": [
+          "击个掌！亲一个！挥挥小手。",
+          "“妈妈，再见！”"
         ]
       },
       "video": "assets/video/bye.mp4"
@@ -118,6 +163,14 @@ window.STORY = {
         "en": [
           "His teacher smiles a great big smile.",
           "“Leo! Come on in!”"
+        ],
+        "es": [
+          "Su maestra le da una gran sonrisa.",
+          "“¡Leo, pasa, te esperábamos!”"
+        ],
+        "zh": [
+          "老师露出灿烂的笑容。",
+          "“雷奥，快来呀！”"
         ]
       },
       "video": "assets/video/teacher.mp4"
@@ -137,6 +190,14 @@ window.STORY = {
         "en": [
           "Mia the bunny hops over.",
           "“Want to play?” “Yes, please!”"
+        ],
+        "es": [
+          "Mia, la conejita, llega saltando.",
+          "“¿Jugamos?” “¡Sí, claro!”"
+        ],
+        "zh": [
+          "小兔朋友米娅跳了过来。",
+          "“一起玩吗？”“好呀！”"
         ]
       },
       "video": "assets/video/friend.mp4"
@@ -156,6 +217,14 @@ window.STORY = {
         "en": [
           "They build a tall block castle.",
           "Wobble, crash! They build it again."
+        ],
+        "es": [
+          "Hacen un castillo alto con bloques.",
+          "¡Se cae y lo arman otra vez!"
+        ],
+        "zh": [
+          "用积木搭起高高的城堡。",
+          "倒了就再搭一次，一、二！"
         ]
       },
       "video": "assets/video/blocks.mp4"
@@ -175,6 +244,14 @@ window.STORY = {
         "en": [
           "Yum, yum, snack time.",
           "Then a cozy little nap."
+        ],
+        "es": [
+          "Rico snack y una siestecita.",
+          "¡El tiempo pasó volando!"
+        ],
+        "zh": [
+          "好吃的点心，香香的午睡。",
+          "时间一下子就过去啦。"
         ]
       },
       "video": "assets/video/nap.mp4"
@@ -194,6 +271,14 @@ window.STORY = {
         "en": [
           "The door opens. It's Mama Lion!",
           "Leo runs and hugs her tight."
+        ],
+        "es": [
+          "Se abre la puerta. ¡Es Mamá Leona!",
+          "Leo corre y la abraza fuerte."
+        ],
+        "zh": [
+          "门开了，是狮子妈妈！",
+          "雷奥跑过去紧紧抱住她。"
         ]
       },
       "video": "assets/video/pick.mp4"
@@ -213,6 +298,14 @@ window.STORY = {
         "en": [
           "Daycare was a happy place.",
           "“Hello again, friends! See you tomorrow!”"
+        ],
+        "es": [
+          "La guardería es un lugar feliz.",
+          "“¡Hola, amigos! ¡Hasta mañana!”"
+        ],
+        "zh": [
+          "幼儿园真是快乐的地方。",
+          "“你好，明天见！”"
         ]
       },
       "video": "assets/video/ending.mp4",

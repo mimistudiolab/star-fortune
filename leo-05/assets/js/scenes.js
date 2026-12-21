@@ -1,10 +1,11 @@
-/* 이야기 데이터 — 아기 사자 레오 시리즈 『화가 났을 땐 후~ 심호흡』
-   10페이지(표지 + 9장면) · 낭독 파일은 장면 id 기준: assets/audio/nar-{lang}-{id}.mp3 */
+/* 이야기 데이터 — 화가 났을 땐 후~ 심호흡 (10페이지 · 표지 + 9장면 · 한국어/English/Español/中文) */
 window.STORY = {
   "id": "leo-05",
   "title": {
     "ko": "화가 났을 땐 후~ 심호흡",
-    "en": "When You're Mad, Hoo... Breathe"
+    "en": "When You're Mad, Hoo... Breathe",
+    "es": "Cuando te enojas: fu... respira",
+    "zh": "生气的时候，呼——深呼吸"
   },
   "titleLines": {
     "ko": [
@@ -14,15 +15,27 @@ window.STORY = {
     "en": [
       "When You're Mad,",
       "Hoo... Breathe"
+    ],
+    "es": [
+      "Cuando te enojas:",
+      "fu... respira"
+    ],
+    "zh": [
+      "生气的时候，",
+      "呼——深呼吸"
     ]
   },
   "subtitle": {
     "ko": "떼쓰기 대신 숨 고르고 말로 표현하는 이야기",
-    "en": "A story about breathing slowly and using words instead of a tantrum"
+    "en": "A story about breathing slowly and using words instead of a tantrum",
+    "es": "Una historia sobre respirar despacio y decir con palabras lo que sientes, sin rabietas.",
+    "zh": "不哭不闹，先深呼吸，再用语言说出心里话的故事"
   },
   "badge": {
     "ko": "FEELINGS",
-    "en": "FEELINGS"
+    "en": "FEELINGS",
+    "es": "EMOCIONES",
+    "zh": "情绪管理"
   },
   "freeScenes": 0,
   "bgm": "assets/audio/bgm.mp3",
@@ -42,6 +55,14 @@ window.STORY = {
         "en": [
           "Leo is very, very mad today.",
           "Hoo... one big breath makes it lighter."
+        ],
+        "es": [
+          "Hoy Leo está muy, muy enojado.",
+          "¡Un buen soplido lo aligera!"
+        ],
+        "zh": [
+          "今天雷奥非常非常生气。",
+          "呼地一吹，心就轻多啦！"
         ]
       },
       "video": "assets/video/cover.mp4"
@@ -61,6 +82,14 @@ window.STORY = {
         "en": [
           "Thump! A friend bumps the block castle.",
           "Crash! Down it tumbles."
+        ],
+        "es": [
+          "¡Pum! Un amigo choca el castillo.",
+          "¡Cataplum! Todo se derrumba."
+        ],
+        "zh": [
+          "朋友跑过来，哐地撞到积木城堡！",
+          "哗啦一声，全倒了。"
         ]
       },
       "video": "assets/video/crash.mp4"
@@ -80,6 +109,14 @@ window.STORY = {
         "en": [
           "His cheeks grow hot.",
           "His little paws squeeze tight."
+        ],
+        "es": [
+          "Sus mejillas se ponen calientes.",
+          "Sus patitas se aprietan fuerte."
+        ],
+        "zh": [
+          "小脸通红，拳头攥得紧紧的。",
+          "火气一下子冲到了头顶。"
         ]
       },
       "video": "assets/video/hot.mp4"
@@ -99,6 +136,14 @@ window.STORY = {
         "en": [
           "He wants to shout and flop on the floor.",
           "But that would hurt his heart more."
+        ],
+        "es": [
+          "Quiere gritar y tirarse al suelo.",
+          "Pero eso le duele más al corazón."
+        ],
+        "zh": [
+          "想大喊大叫，想躺在地上打滚。",
+          "可是那样，心里会更难受。"
         ]
       },
       "video": "assets/video/floor.mp4"
@@ -120,6 +165,16 @@ window.STORY = {
           "Mama sits down beside him.",
           "“Smell a flower... hoo...”",
           "“Blow out a candle... hoo...”"
+        ],
+        "es": [
+          "Mamá se sienta a su lado.",
+          "“Huele una flor... fu...”",
+          "“Sopla una vela... fu...”"
+        ],
+        "zh": [
+          "妈妈坐在他身旁。",
+          "“像闻花香一样，呼——”",
+          "“像吹蜡烛一样，呼——”"
         ]
       },
       "video": "assets/video/breath.mp4"
@@ -139,6 +194,14 @@ window.STORY = {
         "en": [
           "One, two, three.",
           "The mad feeling grows smaller and smaller."
+        ],
+        "es": [
+          "Uno, dos, tres.",
+          "El enojo se hace cada vez más pequeño."
+        ],
+        "zh": [
+          "一、二、三。",
+          "生气的火苗一点点变小啦。"
         ]
       },
       "video": "assets/video/count.mp4"
@@ -158,6 +221,14 @@ window.STORY = {
         "en": [
           "Leo takes a breath and says,",
           "“I feel sad. My castle fell down.”"
+        ],
+        "es": [
+          "Leo respira y dice:",
+          "“Estoy triste. Se cayó mi castillo.”"
+        ],
+        "zh": [
+          "雷奥深呼吸，开口说道：",
+          "“城堡倒了，我好难过。”"
         ]
       },
       "video": "assets/video/words.mp4"
@@ -177,6 +248,14 @@ window.STORY = {
         "en": [
           "“I'm sorry.” “It's okay.”",
           "Together they build it again."
+        ],
+        "es": [
+          "“Lo siento.” “Está bien.”",
+          "Juntos vuelven a construir el castillo."
+        ],
+        "zh": [
+          "“对不起。”“没关系。”",
+          "两个人一起重新搭起城堡。"
         ]
       },
       "video": "assets/video/together.mp4"
@@ -196,6 +275,14 @@ window.STORY = {
         "en": [
           "A giggle pops out.",
           "“Ha, ha!” His heart feels light."
+        ],
+        "es": [
+          "Una risita se le escapa.",
+          "Su corazón se siente ligero."
+        ],
+        "zh": [
+          "扑哧，笑出声来啦。",
+          "心里呼地一下，轻松多了。"
         ]
       },
       "video": "assets/video/smile.mp4"
@@ -217,6 +304,16 @@ window.STORY = {
           "When you feel mad, hoo... breathe.",
           "Then say it with words.",
           "Well done, Leo!"
+        ],
+        "es": [
+          "Si te enojas, fu... respira hondo,",
+          "y dilo con palabras.",
+          "¡Muy bien, Leo!"
+        ],
+        "zh": [
+          "生气的时候，呼——深呼吸，",
+          "再用语言说出来。",
+          "雷奥，你真棒！"
         ]
       },
       "ending": true
