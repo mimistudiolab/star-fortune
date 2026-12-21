@@ -1,10 +1,11 @@
-/* 이야기 데이터 — 『무섭지 않아, 병원 놀이』 (10페이지 · 표지 + 9장면)
-   낭독 파일: assets/audio/nar-{lang}-{id}.mp3 */
+/* 이야기 데이터 — 무섭지 않아, 병원 놀이 (10페이지 · 표지 + 9장면 · 한국어/English/Español/中文) */
 window.STORY = {
   "id": "leo-12",
   "title": {
     "ko": "무섭지 않아, 병원 놀이",
-    "en": "Not Scary, Hospital Play!"
+    "en": "Not Scary, Hospital Play!",
+    "es": "No da miedo: ¡a jugar al doctor!",
+    "zh": "不怕不怕，玩医院游戏"
   },
   "titleLines": {
     "ko": [
@@ -14,13 +15,28 @@ window.STORY = {
     "en": [
       "Not Scary,",
       "Hospital Play!"
+    ],
+    "es": [
+      "No da miedo,",
+      "¡al doctor!"
+    ],
+    "zh": [
+      "不怕不怕，",
+      "玩医院游戏"
     ]
   },
   "subtitle": {
     "ko": "병원 놀이로 용기 내는 하루",
-    "en": "Playing doctor turns a little worry into a big brave smile"
+    "en": "Playing doctor turns a little worry into a big brave smile",
+    "es": "Jugar al doctor convierte un miedito en una gran sonrisa valiente",
+    "zh": "玩一场医院游戏，把小小的担心变成大大的勇敢"
   },
-  "badge": "DOCTOR PLAY STORY",
+  "badge": {
+    "ko": "DOCTOR PLAY STORY",
+    "en": "DOCTOR PLAY STORY",
+    "es": "HISTORIA DE DOCTOR",
+    "zh": "医生游戏故事"
+  },
   "freeScenes": 2,
   "bgm": "assets/audio/bgm.mp3",
   "scenes": [
@@ -40,6 +56,14 @@ window.STORY = {
         "en": [
           "Today is hospital play day!",
           "Not scary at all, one two!"
+        ],
+        "es": [
+          "¡Hoy es día de jugar al hospital!",
+          "No da miedo, ¡uno, dos!"
+        ],
+        "zh": [
+          "今天玩医院游戏！",
+          "不怕不怕，一二！"
         ]
       }
     },
@@ -59,6 +83,14 @@ window.STORY = {
         "en": [
           "Tomorrow I visit the doctor.",
           "Shots are a little scary."
+        ],
+        "es": [
+          "Mañana voy al doctor.",
+          "Las inyecciones dan un poquito de miedo."
+        ],
+        "zh": [
+          "明天要去医院，",
+          "打针有一点点害怕。"
         ]
       }
     },
@@ -78,6 +110,14 @@ window.STORY = {
         "en": [
           "Mama gives a gentle cuddle.",
           "Let's play hospital first, okay?"
+        ],
+        "es": [
+          "Mamá le da un abrazo suave.",
+          "¿Jugamos al hospital primero?"
+        ],
+        "zh": [
+          "妈妈轻轻抱住他，",
+          "“我们先来玩医院游戏吧！”"
         ]
       }
     },
@@ -97,6 +137,14 @@ window.STORY = {
         "en": [
           "Doctor Leo is on the case!",
           "Teddy, where does it hurt?"
+        ],
+        "es": [
+          "¡El doctor Leo está listo!",
+          "Osito, ¿dónde te duele?"
+        ],
+        "zh": [
+          "今天雷奥是医生！",
+          "小熊，你哪里不舒服呀？"
         ]
       }
     },
@@ -116,6 +164,14 @@ window.STORY = {
         "en": [
           "Stethoscope on, listen close.",
           "Your heartbeat sounds strong!"
+        ],
+        "es": [
+          "Con el estetoscopio en el pecho:",
+          "¡pum, pum, se oye muy fuerte!"
+        ],
+        "zh": [
+          "听诊器放在胸口，",
+          "扑通扑通，听得好清楚！"
         ]
       }
     },
@@ -135,6 +191,14 @@ window.STORY = {
         "en": [
           "A bandage for the little owie.",
           "One, two, three, all done!"
+        ],
+        "es": [
+          "Una curita en la heridita.",
+          "¡Uno, dos, tres, listo!"
+        ],
+        "zh": [
+          "在疼的地方贴上创可贴，",
+          "一、二、三，贴好啦！"
         ]
       }
     },
@@ -154,6 +218,14 @@ window.STORY = {
         "en": [
           "A shot is just a tiny pinch.",
           "Count to three, and it's done!"
+        ],
+        "es": [
+          "La inyección es solo un pellizquito.",
+          "¡Cuenta hasta tres y ya está!"
+        ],
+        "zh": [
+          "打针就是轻轻一下，",
+          "数到三就好啦！"
         ]
       }
     },
@@ -173,6 +245,14 @@ window.STORY = {
         "en": [
           "Teddy, you were oh so brave!",
           "Here is a shiny star sticker!"
+        ],
+        "es": [
+          "¡Osito, qué valiente fuiste!",
+          "¡Aquí tienes una estrella brillante!"
+        ],
+        "zh": [
+          "小熊真勇敢！",
+          "贴上一颗闪闪的星星贴纸。"
         ]
       }
     },
@@ -192,6 +272,14 @@ window.STORY = {
         "en": [
           "The real doctor smiles hello.",
           "Let's listen, one, two, three!"
+        ],
+        "es": [
+          "En el hospital real, el doctor",
+          "sonríe y le dice: ¡hola!"
+        ],
+        "zh": [
+          "到了真正的医院，医生笑着，",
+          "热情地和他打招呼。"
         ]
       }
     },
@@ -214,6 +302,16 @@ window.STORY = {
           "Not scary at all, hospital play!",
           "A brave sticker on my hand!",
           "Now I am super brave!"
+        ],
+        "es": [
+          "¡No da miedo jugar al doctor!",
+          "¡Una pegatina de valiente en la mano!",
+          "¡Ahora sí soy muy valiente!"
+        ],
+        "zh": [
+          "不怕不怕，医院游戏！",
+          "手背上亮闪闪，是勇敢的贴纸！",
+          "现在的雷奥，真的超级勇敢！"
         ]
       }
     }

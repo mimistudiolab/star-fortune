@@ -1,10 +1,11 @@
-/* 이야기 데이터 — 『뚝딱뚝딱 스스로 옷 입기』 (10페이지 · 표지 + 9장면)
-   낭독 파일: assets/audio/nar-{lang}-{id}.mp3 */
+/* 이야기 데이터 — 뚝딱뚝딱 스스로 옷 입기 (10페이지 · 표지 + 9장면 · 한국어/English/Español/中文) */
 window.STORY = {
   "id": "leo-09",
   "title": {
     "ko": "뚝딱뚝딱 스스로 옷 입기",
-    "en": "Button by Button, I Dress Myself"
+    "en": "Button by Button, I Dress Myself",
+    "es": "Botón a botón, me visto solo",
+    "zh": "一颗一颗，自己穿衣服"
   },
   "titleLines": {
     "ko": [
@@ -14,13 +15,28 @@ window.STORY = {
     "en": [
       "Button by Button,",
       "I Dress Myself"
+    ],
+    "es": [
+      "Botón a botón,",
+      "me visto solo"
+    ],
+    "zh": [
+      "一颗一颗，",
+      "自己穿衣服"
     ]
   },
   "subtitle": {
     "ko": "단추도 신발도 내 손으로, 자립심의 하루",
-    "en": "Buttons, socks and shoes, all by himself"
+    "en": "Buttons, socks and shoes, all by himself",
+    "es": "Botones, calcetines y zapatos: todo con sus propias patitas",
+    "zh": "扣子、袜子、鞋子，自己的事情自己做"
   },
-  "badge": "GROWING UP STORY",
+  "badge": {
+    "ko": "GROWING UP STORY",
+    "en": "GROWING UP STORY",
+    "es": "HISTORIA DE AUTONOMÍA",
+    "zh": "自理故事"
+  },
   "freeScenes": 2,
   "bgm": "assets/audio/bgm.mp3",
   "scenes": [
@@ -40,6 +56,14 @@ window.STORY = {
         "en": [
           "Morning sunshine, sparkle!",
           "Today Leo dresses himself."
+        ],
+        "es": [
+          "¡El sol de la mañana brilla!",
+          "Hoy Leo se viste solo."
+        ],
+        "zh": [
+          "早晨的阳光亮晶晶！",
+          "今天我自己穿衣服。"
         ]
       }
     },
@@ -59,6 +83,14 @@ window.STORY = {
         "en": [
           "Morning is here!",
           "A big stretch in bed."
+        ],
+        "es": [
+          "¡Ya es de día!",
+          "Un gran estirón en la cama."
+        ],
+        "zh": [
+          "早上到啦！",
+          "在被窝里伸个大懒腰！"
         ]
       }
     },
@@ -78,6 +110,14 @@ window.STORY = {
         "en": [
           "The closet opens wide.",
           "Leo picks his very own clothes."
+        ],
+        "es": [
+          "El armario se abre de par en par.",
+          "Leo elige su ropa favorita."
+        ],
+        "zh": [
+          "打开衣柜门，",
+          "挑一挑想穿的衣服。"
         ]
       }
     },
@@ -97,6 +137,14 @@ window.STORY = {
         "en": [
           "Head into the shirt... pop!",
           "Out comes his fluffy mane."
+        ],
+        "es": [
+          "La cabeza entra en la camisa... ¡pop!",
+          "Sale su melena esponjosa."
+        ],
+        "zh": [
+          "脑袋钻进衬衫里——",
+          "扑！蓬松的鬃毛露出来啦。"
         ]
       }
     },
@@ -116,6 +164,14 @@ window.STORY = {
         "en": [
           "One arm in. Then the other.",
           "Slip, slip, through!"
+        ],
+        "es": [
+          "Un brazo, luego el otro.",
+          "¡Slip, slip, adentro!"
+        ],
+        "zh": [
+          "一只胳膊，再一只胳膊。",
+          "伸进去，伸进去！"
         ]
       }
     },
@@ -135,6 +191,14 @@ window.STORY = {
         "en": [
           "Buttons: one, two, three.",
           "Click, click, click!"
+        ],
+        "es": [
+          "Botones: uno, dos, tres.",
+          "¡Clic, clic, clic!"
+        ],
+        "zh": [
+          "扣子一颗、两颗、三颗，",
+          "咔哒，咔哒，扣好啦！"
         ]
       }
     },
@@ -154,6 +218,14 @@ window.STORY = {
         "en": [
           "Both feet in the shorts,",
           "then pull them up, up, up."
+        ],
+        "es": [
+          "Los dos pies en el pantalón,",
+          "y ¡hala, hacia arriba!"
+        ],
+        "zh": [
+          "两条腿伸进裤子里，",
+          "往上一提！"
         ]
       }
     },
@@ -173,6 +245,14 @@ window.STORY = {
         "en": [
           "Socks on his toes.",
           "Tug, tug, up they go."
+        ],
+        "es": [
+          "Calcetines en los deditos.",
+          "Tirón, tirón, ¡arriba!"
+        ],
+        "zh": [
+          "抓住袜尖套上小脚丫，",
+          "往上拉，往上拉。"
         ]
       }
     },
@@ -192,6 +272,14 @@ window.STORY = {
         "en": [
           "Right shoe, left shoe.",
           "Rrrip! Velcro is closed."
+        ],
+        "es": [
+          "Zapato derecho, zapato izquierdo.",
+          "¡Rrrip! El velcro quedó cerrado."
+        ],
+        "zh": [
+          "一只右脚，一只左脚，",
+          "刺啦！自己粘好魔术贴。"
         ]
       }
     },
@@ -214,6 +302,16 @@ window.STORY = {
           "A handsome Leo in the mirror!",
           "“I did it all myself!”",
           "Doing it alone feels great."
+        ],
+        "es": [
+          "¡Un Leo guapísimo en el espejo!",
+          "“¡Lo hice todo yo solito!”",
+          "Hacerlo solo se siente genial."
+        ],
+        "zh": [
+          "镜子里的雷奥真帅气！",
+          "“全部都是我自己穿的！”",
+          "自己做，心里真开心。"
         ]
       }
     }

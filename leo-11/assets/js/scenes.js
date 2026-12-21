@@ -1,10 +1,11 @@
-/* 이야기 데이터 — 『반짝반짝 정리는 내 친구』 (10페이지 · 표지 + 9장면)
-   낭독 파일: assets/audio/nar-{lang}-{id}.mp3 */
+/* 이야기 데이터 — 반짝반짝 정리는 내 친구 (10페이지 · 표지 + 9장면 · 한국어/English/Español/中文) */
 window.STORY = {
   "id": "leo-11",
   "title": {
     "ko": "반짝반짝 정리는 내 친구",
-    "en": "Tidy Up, Sparkle Up!"
+    "en": "Tidy Up, Sparkle Up!",
+    "es": "¡A ordenar y a brillar!",
+    "zh": "闪闪亮亮，整理是好朋友"
   },
   "titleLines": {
     "ko": [
@@ -14,13 +15,28 @@ window.STORY = {
     "en": [
       "Tidy Up,",
       "Sparkle Up!"
+    ],
+    "es": [
+      "¡A ordenar",
+      "y a brillar!"
+    ],
+    "zh": [
+      "闪闪亮亮，",
+      "整理是好朋友"
     ]
   },
   "subtitle": {
     "ko": "장난감은 제자리에, 스스로 정리하는 하루",
-    "en": "Putting every toy back in its special place"
+    "en": "Putting every toy back in its special place",
+    "es": "Cada juguete en su lugar: un día de ordenar solito",
+    "zh": "玩具回到自己的家，自己动手整理的一天"
   },
-  "badge": "CLEAN-UP STORY",
+  "badge": {
+    "ko": "CLEAN-UP STORY",
+    "en": "CLEAN-UP STORY",
+    "es": "HISTORIA DEL ORDEN",
+    "zh": "整理故事"
+  },
   "freeScenes": 2,
   "bgm": "assets/audio/bgm.mp3",
   "scenes": [
@@ -40,6 +56,14 @@ window.STORY = {
         "en": [
           "Playtime's over! Now what?",
           "Time to tidy up!"
+        ],
+        "es": [
+          "¡Se acabó el juego! ¿Y ahora?",
+          "¡Hora de ordenar y brillar!"
+        ],
+        "zh": [
+          "玩好啦！接下来做什么？",
+          "闪闪亮亮，开始整理！"
         ]
       }
     },
@@ -59,6 +83,14 @@ window.STORY = {
         "en": [
           "Toys are all over the floor!",
           "Where do I even start?"
+        ],
+        "es": [
+          "¡Hay juguetes por todo el suelo!",
+          "¿Por dónde empiezo?"
+        ],
+        "zh": [
+          "玩具撒得满地都是，",
+          "从哪里开始收拾呢？"
         ]
       }
     },
@@ -78,6 +110,14 @@ window.STORY = {
         "en": [
           "A good idea pops up!",
           "One toy at a time!"
+        ],
+        "es": [
+          "¡Le llega una buena idea!",
+          "¡Uno por uno, con calma!"
+        ],
+        "zh": [
+          "想到一个好办法！",
+          "一样一样，整整齐齐！"
         ]
       }
     },
@@ -97,6 +137,14 @@ window.STORY = {
         "en": [
           "Blocks, here is your home!",
           "Square blocks, square box!"
+        ],
+        "es": [
+          "Bloques, ¡esta es su casa!",
+          "¡Bloques cuadrados, caja cuadrada!"
+        ],
+        "zh": [
+          "积木呀，你的家在这里。",
+          "方积木，回方盒子！"
         ]
       }
     },
@@ -116,6 +164,14 @@ window.STORY = {
         "en": [
           "Books go back on the shelf.",
           "Stand up straight, all in a row!"
+        ],
+        "es": [
+          "Los libros, a la estantería.",
+          "¡Firmes y en fila, como soldaditos!"
+        ],
+        "zh": [
+          "书本站上书架，",
+          "排排站好，真精神。"
         ]
       }
     },
@@ -135,6 +191,14 @@ window.STORY = {
         "en": [
           "Crayons hop in the cup!",
           "Snap the lid shut tight!"
+        ],
+        "es": [
+          "Los crayones, al vaso arcoíris.",
+          "¡Y la tapa bien cerrada!"
+        ],
+        "zh": [
+          "蜡笔跳进彩虹筒，",
+          "盖子也要盖盖好。"
         ]
       }
     },
@@ -154,6 +218,14 @@ window.STORY = {
         "en": [
           "Night-night, Bunny.",
           "Stuffies hop into the basket."
+        ],
+        "es": [
+          "Buenas noches, conejita.",
+          "Los peluches, a su canasta."
+        ],
+        "zh": [
+          "小兔，晚安。",
+          "玩偶朋友们回篮子里。"
         ]
       }
     },
@@ -173,6 +245,14 @@ window.STORY = {
         "en": [
           "Where did the ball roll?",
           "There it is, under the sofa!"
+        ],
+        "es": [
+          "¿Dónde está la pelota? ¡Ahí!",
+          "La pelota rodó bajo el sofá."
+        ],
+        "zh": [
+          "球去哪儿了？啊，在这里！",
+          "滚到沙发底下的球也带回来。"
         ]
       }
     },
@@ -192,6 +272,14 @@ window.STORY = {
         "en": [
           "Wow, it really sparkles!",
           "The room feels so bright!"
+        ],
+        "es": [
+          "¡Guau, todo brilla!",
+          "¡La habitación se ve más luminosa!"
+        ],
+        "zh": [
+          "哇，亮晶晶！",
+          "整理之后，房间都变亮啦。"
         ]
       }
     },
@@ -214,6 +302,16 @@ window.STORY = {
           "Tidy up, sparkle up!",
           "Everything back in its place!",
           "Let's play again tomorrow!"
+        ],
+        "es": [
+          "¡Ordenar es mi buen amigo!",
+          "¡Todo en su sitio y el corazón feliz!",
+          "¡Mañana jugamos otra vez!"
+        ],
+        "zh": [
+          "闪闪亮亮，整理是好朋友！",
+          "东西归位，心也安啦！",
+          "明天再一起玩！"
         ]
       }
     }

@@ -10,7 +10,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="미미스튜디오랩">
+<meta property="og:site_name" content="MM Studio Lab">
 <meta property="og:title" content="쉬야 마려울 땐 화장실로!">
 <meta property="og:description" content="쉬야가 마려우면 화장실로 달려가는 아기 사자 레오의 하루. 한영 낭독과 움직이는 그림이 흐르는 웹 동화책.">
 <meta property="og:url" content="https://mimistudiolab.github.io/star-fortune/leo-10/">
@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Baloo+2:wght@700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Baloo+2:wght@700;800&family=Noto+Sans+SC:wght@700;800;900&display=swap">
 <link rel="stylesheet" href="assets/css/app.css?v=202612180752">
 </head>
 <body data-lang="ko">
@@ -32,9 +32,12 @@
 
 <header class="topbar">
   <div class="top-actions">
-    <button id="langBtn" class="pill pill-lang" type="button" aria-label="언어 바꾸기 / Switch language">
-      <span class="lang-cur">한국어</span>
-    </button>
+    <div id="langBar" class="lang-bar" role="group" aria-label="언어 / Language">
+      <button class="lang-btn" type="button" data-lang="ko" aria-label="한국어" aria-pressed="true">KO</button>
+      <button class="lang-btn" type="button" data-lang="en" aria-label="English" aria-pressed="false">EN</button>
+      <button class="lang-btn" type="button" data-lang="es" aria-label="Español" aria-pressed="false">ES</button>
+      <button class="lang-btn" type="button" data-lang="zh" aria-label="中文" aria-pressed="false">中文</button>
+    </div>
     <button id="soundBtn" class="pill pill-icon" type="button" aria-pressed="true" aria-label="소리 켜기/끄기">
       <span class="ico ico-on" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3L11.5 5v14L7 14.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18 6.5a7.5 7.5 0 0 1 0 11"/></svg></span>
       <span class="ico ico-off" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3L11.5 5v14L7 14.5H4z"/><path d="M16 10l4 4M20 10l-4 4"/></svg></span>

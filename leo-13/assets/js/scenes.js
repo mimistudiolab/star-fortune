@@ -1,10 +1,11 @@
-/* 이야기 데이터 — 『조용조용 도서관 탐험』 (10페이지 · 표지 + 9장면)
-   낭독 파일: assets/audio/nar-{lang}-{id}.mp3 */
+/* 이야기 데이터 — 조용조용 도서관 탐험 (10페이지 · 표지 + 9장면 · 한국어/English/Español/中文) */
 window.STORY = {
   "id": "leo-13",
   "title": {
     "ko": "조용조용 도서관 탐험",
-    "en": "Quiet, Quiet Library Adventure"
+    "en": "Quiet, Quiet Library Adventure",
+    "es": "Aventura en la biblioteca",
+    "zh": "悄悄的图书馆大冒险"
   },
   "titleLines": {
     "ko": [
@@ -14,13 +15,28 @@ window.STORY = {
     "en": [
       "Quiet, Quiet",
       "Library Adventure"
+    ],
+    "es": [
+      "Aventura",
+      "en la biblioteca"
+    ],
+    "zh": [
+      "悄悄的",
+      "图书馆大冒险"
     ]
   },
   "subtitle": {
     "ko": "작은 목소리로 떠나는 신나는 책 속 여행",
-    "en": "A whisper-small voice opens a big world of stories"
+    "en": "A whisper-small voice opens a big world of stories",
+    "es": "Con voz de susurro, un viaje enorme por el mundo de los libros",
+    "zh": "小小声音，出发去书里的大大世界"
   },
-  "badge": "LIBRARY STORY",
+  "badge": {
+    "ko": "LIBRARY STORY",
+    "en": "LIBRARY STORY",
+    "es": "HISTORIA DE LA BIBLIOTECA",
+    "zh": "图书馆故事"
+  },
   "freeScenes": 2,
   "bgm": "assets/audio/bgm.mp3",
   "scenes": [
@@ -40,6 +56,14 @@ window.STORY = {
         "en": [
           "Today we visit the library!",
           "Quiet, quiet! What's inside?"
+        ],
+        "es": [
+          "¡Hoy vamos a la biblioteca!",
+          "¡Shhh! ¿Qué libro nos espera?"
+        ],
+        "zh": [
+          "今天去图书馆！",
+          "悄悄的，有什么书在等着呢？"
         ]
       }
     },
@@ -59,6 +83,14 @@ window.STORY = {
         "en": [
           "Leo tiptoes through the door.",
           "\"Hello,\" he whispers softly."
+        ],
+        "es": [
+          "Leo abre la puerta de puntitas.",
+          "“Hola”, saluda muy bajito."
+        ],
+        "zh": [
+          "踮着脚尖，推开图书馆的门。",
+          "“你好！”小声打招呼。"
         ]
       }
     },
@@ -78,6 +110,14 @@ window.STORY = {
         "en": [
           "In the library, we whisper.",
           "\"Shh! Like this,\" Leo shows."
+        ],
+        "es": [
+          "En la biblioteca hablamos bajito.",
+          "“¡Shh! Así”, enseña Leo."
+        ],
+        "zh": [
+          "在图书馆里要小声说话。",
+          "“嘘，这样哦！”"
         ]
       }
     },
@@ -97,6 +137,14 @@ window.STORY = {
         "en": [
           "So many picture books to see!",
           "Leo's eyes grow big and round."
+        ],
+        "es": [
+          "¡Cuentos por todos lados!",
+          "Los ojos de Leo se hacen grandes."
+        ],
+        "zh": [
+          "高高的书架上摆满图画书！",
+          "雷奥的眼睛瞪得圆圆的。"
         ]
       }
     },
@@ -116,6 +164,14 @@ window.STORY = {
         "en": [
           "Leo picks one special book.",
           "He pulls it out very gently."
+        ],
+        "es": [
+          "Leo elige un cuento especial.",
+          "Lo saca con mucho cuidado."
+        ],
+        "zh": [
+          "雷奥挑了一本图画书，",
+          "小心翼翼的，轻轻抽出来。"
         ]
       }
     },
@@ -135,6 +191,14 @@ window.STORY = {
         "en": [
           "On a soft cushion, Leo reads.",
           "Quietly he slips inside."
+        ],
+        "es": [
+          "En un cojín blandito, Leo lee.",
+          "Y en silencio se mete en el cuento."
+        ],
+        "zh": [
+          "坐在软软的垫子上，",
+          "悄悄的，走进书里去。"
         ]
       }
     },
@@ -154,6 +218,14 @@ window.STORY = {
         "en": [
           "Stars dance out of the book!",
           "\"Whoa...\" Leo gasps in wonder."
+        ],
+        "es": [
+          "¡Estrellas salen del libro!",
+          "“Guau...” Leo se queda sin aliento."
+        ],
+        "zh": [
+          "书里的星空一下子闪亮！",
+          "“哇……”雷奥屏住了呼吸。"
         ]
       }
     },
@@ -173,6 +245,14 @@ window.STORY = {
         "en": [
           "Oh no! The book slips down!",
           "Leo gasps, cheeks bright pink!"
+        ],
+        "es": [
+          "¡Plaf! El libro cae al suelo.",
+          "“¡Ay!” Leo se asusta mucho."
+        ],
+        "zh": [
+          "书“咚”地掉在地上。",
+          "“啊！”雷奥吓了一跳。"
         ]
       }
     },
@@ -192,6 +272,14 @@ window.STORY = {
         "en": [
           "Leo bows low to the kind owl.",
           "\"Sorry! I will be careful.\""
+        ],
+        "es": [
+          "Leo se inclina ante la búho.",
+          "“Lo siento, tendré cuidado.”"
+        ],
+        "zh": [
+          "向猫头鹰老师鞠个躬：",
+          "“对不起，我会小心的。”"
         ]
       }
     },
@@ -214,6 +302,16 @@ window.STORY = {
           "Leo kept his quiet promise!",
           "What a happy library friend!",
           "See you next time, library!"
+        ],
+        "es": [
+          "¡Leo cumplió su promesa de silencio!",
+          "¡Qué buen amigo de la biblioteca!",
+          "¡Hasta la próxima, biblioteca!"
+        ],
+        "zh": [
+          "悄悄的，遵守了约定！",
+          "雷奥真是图书馆的好朋友！",
+          "下次再来哦！"
         ]
       }
     }
