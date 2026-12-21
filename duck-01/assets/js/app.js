@@ -483,7 +483,7 @@
     if (on) {
       if (!bgm.getAttribute("src")) bgm.src = STORY.bgm;
       bgm.play().catch(() => {});
-      fadeBgm(0.26);
+      fadeBgm(0.30);
     } else {
       fadeBgm(0);
       setTimeout(() => { if (!state.bgmOn) bgm.pause(); }, 500);
@@ -499,7 +499,7 @@
   }
   function duckBgm(duck) {
     if (!state.bgmOn) return;
-    fadeBgm(duck ? 0.09 : 0.26);
+    fadeBgm(duck ? 0.16 : 0.30);
   }
 
   /* ---------- sound effects (WebAudio) ---------- */
