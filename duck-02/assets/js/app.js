@@ -19,8 +19,9 @@
   // The buyer full edition build (duck-02-full) sets FULL_OPEN = true to open every page.
   const FULL_OPEN = false;
 
+  const LANG_PARAM = (() => { const v = new URLSearchParams(location.search).get("lang"); return v === "en" || v === "ko" || v === "es" || v === "zh" ? v : null; })();
   const state = {
-    lang: "en",
+    lang: LANG_PARAM || (["ko", "en", "es", "zh"].indexOf(LS.get("lang", "en")) >= 0 ? LS.get("lang", "en") : "en"),
     index: 0,
     unlocked: FULL_OPEN,
     autoRead: LS.get("auto", "1") !== "0",
@@ -37,10 +38,13 @@
       langLabel: "English",
       lockEyebrow: "From here",
       lockTitle: "The rest of the story is waiting!",
-      lockDesc: "All 10 pages, narration on every page, gentle music and 5 printable coloring pages.",
-      lockItem1: "All 10 pages \u00b7 English narration",
-      lockItem2: "Animated scenes \u00b7 background music",
+      lockDesc: "All 10 pages, narration in English, Korean, Spanish & Chinese, gentle music and 5 printable coloring pages.",
+      lockItem1: "All 10 pages · 4-language narration",
+      lockItem2: "Animated scenes · background music",
       lockItem3: "5 printable coloring pages (PDF)",
+      lockCta: "Get the full storybook · $7.99",
+      lockNote: "Secure checkout on Gumroad. Your download includes the full storybook link and the coloring pages.",
+      previewBtn: "Back to the free preview",
       readPlay: "Read to me",
       readPause: "Pause reading",
       autoOn: "Auto-read", autoOff: "Auto-read",
@@ -50,10 +54,76 @@
       again: "Read it again!",
       toastAudioMissing: "The narration is still being prepared.",
       swipe: "Swipe to turn"
+    },
+    ko: {
+      brand: "MM Studio Lab",
+      langLabel: "한국어",
+      lockEyebrow: "여기부터",
+      lockTitle: "이야기의 나머지가 기다리고 있어요!",
+      lockDesc: "전체 10장면, 한국어·영어·스페인어·중국어 낭독, 잔잔한 음악과 색칠 도안 5장까지.",
+      lockItem1: "전체 10장면 · 4개 국어 낭독",
+      lockItem2: "움직이는 장면 · 배경음악",
+      lockItem3: "색칠 도안 5장 (PDF)",
+      lockCta: "전체 동화책 보기 · $7.99",
+      lockNote: "Gumroad에서 안전하게 결제합니다. 구매 후 전체 동화책 링크와 색칠 도안을 받으실 수 있어요.",
+      previewBtn: "무료 맛보기로 돌아가기",
+      readPlay: "읽어 주기",
+      readPause: "읽기 멈춤",
+      autoOn: "자동 읽기", autoOff: "자동 읽기",
+      bgmOn: "음악", bgmOff: "음악",
+      endedTitle: "끝",
+      endedDesc: "함께 둥둥 즐거웠어요!",
+      again: "다시 읽기!",
+      toastAudioMissing: "낭독을 준비 중이에요.",
+      swipe: "밀어서 넘기기"
+    },
+    es: {
+      brand: "MM Studio Lab",
+      langLabel: "Español",
+      lockEyebrow: "Desde aquí",
+      lockTitle: "¡El resto de la historia te espera!",
+      lockDesc: "Las 10 páginas, narración en español, inglés, coreano y chino, música suave y 5 páginas para colorear.",
+      lockItem1: "Las 10 páginas · narración en 4 idiomas",
+      lockItem2: "Escenas animadas · música de fondo",
+      lockItem3: "5 páginas para colorear (PDF)",
+      lockCta: "Ver el cuento completo · $7.99",
+      lockNote: "Pago seguro en Gumroad. Tu compra incluye el enlace al cuento completo y las páginas para colorear.",
+      previewBtn: "Volver a la vista gratuita",
+      readPlay: "Léeme",
+      readPause: "Pausar lectura",
+      autoOn: "Lectura automática", autoOff: "Lectura automática",
+      bgmOn: "Música", bgmOff: "Música",
+      endedTitle: "Fin",
+      endedDesc: "¡Gracias por flotar conmigo!",
+      again: "¡Leer otra vez!",
+      toastAudioMissing: "La narración todavía se está preparando.",
+      swipe: "Desliza para girar"
+    },
+    zh: {
+      brand: "MM Studio Lab",
+      langLabel: "中文",
+      lockEyebrow: "从这里开始",
+      lockTitle: "故事的后续在等你！",
+      lockDesc: "全部10页，中文、英文、韩文、西班牙文朗读，轻柔音乐和5张涂色画。",
+      lockItem1: "全部10页 · 四种语言朗读",
+      lockItem2: "动态画面 · 背景音乐",
+      lockItem3: "5张可打印涂色画（PDF）",
+      lockCta: "看完整绘本 · $7.99",
+      lockNote: "在 Gumroad 安全结账。购买后可获得完整绘本链接和涂色画。",
+      previewBtn: "回到免费试读",
+      readPlay: "读给我听",
+      readPause: "暂停朗读",
+      autoOn: "自动朗读", autoOff: "自动朗读",
+      bgmOn: "音乐", bgmOff: "音乐",
+      endedTitle: "故事结束",
+      endedDesc: "谢谢你一起漂呀漂！",
+      again: "再读一遍！",
+      toastAudioMissing: "朗读还在准备中。",
+      swipe: "滑动翻页"
     }
   };
-  const t = (k) => (I18N.en && I18N.en[k]) || "";
-  const pageLabel = (n) => "Page " + n;
+  const t = (k) => (I18N[state.lang] && I18N[state.lang][k]) || I18N.en[k] || "";
+  const pageLabel = (n) => (state.lang === "ko" ? n + "번째 장면" : state.lang === "es" ? "Página " + n : state.lang === "zh" ? "第 " + n + " 页" : "Page " + n);
 
   /* ---------- DOM ---------- */
   const stage = $("#stage");
@@ -143,7 +213,7 @@
 
     STORY.scenes.forEach((s, i) => {
       const sec = els[i];
-      const lines = (s.lines && s.lines[state.lang]) || (s.lines && s.lines.ko) || [];
+      const lines = (s.lines && s.lines[state.lang]) || (s.lines && s.lines.en) || [];
       const box = $(".caption-inner", sec);
       box.innerHTML = "";
       lines.forEach((line, li) => {
@@ -178,7 +248,16 @@
       const key = el.dataset.i18n;
       if (I18N[state.lang][key] !== undefined) el.innerHTML = I18N[state.lang][key];
     });
-    const A = { stage: "Storybook", sound: "Sound on and off", prev: "Previous page", next: "Next page", dots: "Choose a page" };
+    document.querySelectorAll(".lang-btn").forEach((b) => {
+      b.setAttribute("aria-pressed", b.dataset.lang === state.lang ? "true" : "false");
+    });
+    const A = state.lang === "en"
+      ? { stage: "Storybook", sound: "Sound on and off", prev: "Previous page", next: "Next page", dots: "Choose a page" }
+      : state.lang === "es"
+      ? { stage: "Cuento", sound: "Sonido encendido y apagado", prev: "Página anterior", next: "Página siguiente", dots: "Elegir página" }
+      : state.lang === "zh"
+      ? { stage: "绘本", sound: "声音开/关", prev: "上一页", next: "下一页", dots: "选择页面" }
+      : { stage: "동화책", sound: "소리 켜기/끄기", prev: "이전 장면", next: "다음 장면", dots: "장면 선택" };
     stage.setAttribute("aria-label", A.stage);
     soundBtn.setAttribute("aria-label", A.sound);
     prevBtn.setAttribute("aria-label", A.prev);
@@ -246,7 +325,7 @@
       const b = document.createElement("button");
       b.type = "button";
       b.className = "dot" + (i === state.index ? " active" : "") + (i >= STORY.freeScenes && !state.unlocked ? " locked" : "");
-      b.setAttribute("aria-label", "Page " + (i + 1));
+      b.setAttribute("aria-label", pageLabel(i + 1));
       b.addEventListener("click", () => go(i));
       dotsEl.appendChild(b);
     });
@@ -316,7 +395,7 @@
 
   function sceneText() {
     const s = STORY.scenes[state.index];
-    const lines = (s.lines && (s.lines[state.lang] || s.lines.ko)) || [];
+    const lines = (s.lines && (s.lines[state.lang] || s.lines.en)) || [];
     return lines.join(" ");
   }
 
@@ -326,11 +405,11 @@
     if (!text) return false;
     try { speechSynthesis.cancel(); } catch (e) {}
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = "en-US";
+    u.lang = state.lang === "ko" ? "ko-KR" : state.lang === "es" ? "es-419" : state.lang === "zh" ? "zh-CN" : "en-US";
     u.rate = 0.86; u.pitch = 1.03; u.volume = 0.95;
     const pick = () => {
       const vs = speechSynthesis.getVoices() || [];
-      const want = "en";
+      const want = state.lang === "ko" ? "ko" : state.lang === "es" ? "es" : state.lang === "zh" ? "zh" : "en";
       return vs.find((v) => v.lang && v.lang.toLowerCase().indexOf(want) === 0);
     };
     const v0 = pick();
@@ -716,6 +795,23 @@
   }
   document.addEventListener("pointerdown", markStarted, { once: true });
   document.addEventListener("keydown", markStarted, { once: true });
+
+  const langBar = $("#langBar");
+  if (langBar) {
+    langBar.addEventListener("click", (e) => {
+      const b = e.target.closest(".lang-btn");
+      if (!b) return;
+      const next = b.dataset.lang;
+      if (!next || next === state.lang) return;
+      state.lang = next;
+      LS.set("lang", state.lang);
+      stopNarration();
+      applyText();
+      updateChrome();
+      if (state.autoRead) setTimeout(playNarration, 260);
+      burst(window.innerWidth * 0.5, window.innerHeight * 0.42, 18, "star");
+    });
+  }
 
   soundBtn.addEventListener("click", () => {
     state.sound = !state.sound;
