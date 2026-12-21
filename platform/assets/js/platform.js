@@ -365,6 +365,7 @@
     var pLang = VIEW === 'en' ? 'en' : (VIEW === 'kr' ? 'ko' : LANG);
     var title = it[LANG].title, other = it[LANG === 'ko' ? 'en' : 'ko'].title;
     var sub = it[LANG].sub;
+    var leoSeg = '<div class="seg" id="pvLang"><button data-l="ko">한국어</button><button data-l="en">English</button>' + (it.es ? '<button data-l="es">Español</button>' : '') + (it.zh ? '<button data-l="zh">中文</button>' : '') + '</div>';
     var priceRow = VIEW === 'en'
       ? '<span class="price-big">' + fmtUsd(it.priceUsd) + '</span><span class="price-usd">' + L('1편 소장', 'one storybook') + '</span>'
       : (VIEW === 'kr'
@@ -389,14 +390,14 @@
       '<button class="pv-play" id="pvPlayBig" aria-label="재생"><i></i></button>' +
       '</div><div class="pv-bar">' +
       '<button class="btn small primary" id="pvToggle"><span class="ico"></span>' + L('1장면 맛보기 재생', 'Play scene preview') + '</button>' +
-      '<div class="seg" id="pvLang"><button data-l="ko">한국어</button><button data-l="en">English</button></div>' +
+      leoSeg +
       '</div></div>' +
       '<div class="detail-info">' +
       '<span class="kicker">LEO MOTION STORYBOOK · ' + pad2(it.num) + '</span>' +
       '<h2>' + esc(title) + '</h2>' +
       '<div class="en-title">' + esc(other) + '</div>' +
       '<p class="lede">' + esc(sub) + '</p>' +
-      '<p class="meta">' + L('10페이지 모션 그림책 · 한/영 낭독 · 움직이는 그림과 소리', '10 animated pages · English & Korean narration · gentle music') + '</p>' +
+      '<p class="meta">' + (it.zh ? L('10페이지 모션 그림책 · 한/영/스페인어/중국어 낭독 · 움직이는 그림과 소리', '10 animated pages · English · Español · 中文 · Korean narration · gentle music') : L('10페이지 모션 그림책 · 한/영 낭독 · 움직이는 그림과 소리', '10 animated pages · English & Korean narration · gentle music')) + '</p>' +
       '<div class="price-row">' + priceRow + '</div>' +
       '<div class="action-row">' + actions + '</div>' +
       '<p class="fineprint">' + L('미리보기는 표지 장면 1장면입니다. 전체 이야기는 동화 페이지에서 이어집니다.', 'This preview plays the cover scene. The full story continues on the storybook page.') + '</p>' +

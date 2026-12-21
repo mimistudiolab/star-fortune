@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "brand": {
     "ko": "미미스튜디오랩",
     "en": "Mimi Studio Lab"
@@ -406,6 +406,55 @@
         "en": "assets/leo/leo-13/cover.en.mp3"
       },
       "gumroad": "https://mimistudiolab.gumroad.com/l/quiet-quiet-library-adventure",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-14",
+      "num": 14,
+      "dir": "leo-14",
+      "badge": "SHARING STORY",
+      "ko": {
+        "title": "함께 놀면 두 배로 즐거워",
+        "sub": "장난감을 나누면 즐거움이 두 배로 쑥쑥!",
+        "lines": [
+          "오늘은 공원에서 놀아요!",
+          "레오의 빨간 트럭이 반짝!"
+        ]
+      },
+      "en": {
+        "title": "Together, Twice the Fun!",
+        "sub": "Sharing toys makes the fun grow twice as big",
+        "lines": [
+          "Today we play at the park!",
+          "Leo's shiny red truck!"
+        ]
+      },
+      "es": {
+        "title": "¡Juntos es doble diversión!",
+        "sub": "Compartir los juguetes hace que la diversión crezca el doble",
+        "lines": [
+          "¡Hoy jugamos en el parque!",
+          "¡El camión rojo de Leo!"
+        ]
+      },
+      "zh": {
+        "title": "一起玩，快乐加倍！",
+        "sub": "分享玩具，快乐加倍",
+        "lines": [
+          "今天我们在公园里玩！",
+          "雷奥的红色小卡车亮闪闪！"
+        ]
+      },
+      "cover": "assets/leo/leo-14/cover.webp",
+      "video": "assets/leo/leo-14/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-14/cover.ko.mp3",
+        "en": "assets/leo/leo-14/cover.en.mp3",
+        "es": "assets/leo/leo-14/cover.es.mp3",
+        "zh": "assets/leo/leo-14/cover.zh.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/together-twice-the-fun",
       "priceUsd": 7.99,
       "freeKo": true
     }
