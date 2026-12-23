@@ -649,7 +649,6 @@
   });
   fullAudio.addEventListener("ended", () => {
     stopFullSong();
-    if (state.autoRead) setTimeout(playNarration, 500);
   });
   fullAudio.addEventListener("error", () => { if (fullActive) stopFullSong(); });
 
