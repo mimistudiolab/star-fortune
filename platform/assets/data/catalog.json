@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "brand": {
     "ko": "미미스튜디오랩",
     "en": "Mimi Studio Lab"
@@ -455,6 +455,55 @@
         "zh": "assets/leo/leo-14/cover.zh.mp3"
       },
       "gumroad": "https://mimistudiolab.gumroad.com/l/together-twice-the-fun",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-15",
+      "num": 15,
+      "dir": "leo-15",
+      "badge": "SING-ALONG STORY",
+      "ko": {
+        "title": "달콤한 건 조금만!",
+        "sub": "간식도 화면도 약속만큼만! 신나는 노래 동화",
+        "lines": [
+          "달콤한 건 조금만!",
+          "레오의 신나는 약속 노래!"
+        ]
+      },
+      "en": {
+        "title": "Just a Little Sweet Treat!",
+        "sub": "Sweets and screens, just as promised — a sing-along story!",
+        "lines": [
+          "Just a little sweet, hooray!",
+          "Leo's happy promise song!"
+        ]
+      },
+      "es": {
+        "title": "¡Solo un poquito de dulce!",
+        "sub": "Dulces y pantallas, ¡solo lo prometido! Un cuento cantado",
+        "lines": [
+          "¡Solo un poquito de dulce!",
+          "¡La canción de la promesa de Leo!"
+        ]
+      },
+      "zh": {
+        "title": "甜甜的，只吃一点点！",
+        "sub": "零食和屏幕，都按约定来！雷奥的唱歌绘本",
+        "lines": [
+          "甜甜的，只吃一点点！",
+          "雷奥的快乐约定歌！"
+        ]
+      },
+      "cover": "assets/leo/leo-15/cover.webp",
+      "video": "assets/leo/leo-15/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-15/cover.ko.mp3",
+        "en": "assets/leo/leo-15/cover.en.mp3",
+        "es": "assets/leo/leo-15/cover.es.mp3",
+        "zh": "assets/leo/leo-15/cover.zh.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/just-a-little-sweet-treat",
       "priceUsd": 7.99,
       "freeKo": true
     }
