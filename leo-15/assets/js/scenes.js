@@ -36,7 +36,120 @@ window.STORY = {
   "freeScenes": 2,
   "bgm": "assets/audio/bgm.mp3",
   "singalong": true,
-  "song": {},
+  "song": {
+    "ko": {
+      "src": "assets/audio/song-ko.mp3",
+      "start": [
+        0.0,
+        20.088,
+        40.416,
+        61.08,
+        81.168,
+        99.48,
+        119.808,
+        140.256,
+        161.52,
+        181.656
+      ],
+      "dur": [
+        20.088,
+        20.328,
+        20.664,
+        20.088,
+        18.312,
+        20.328,
+        20.448,
+        21.264,
+        20.136,
+        21.456
+      ],
+      "total": 203.112
+    },
+    "en": {
+      "src": "assets/audio/song-en.mp3",
+      "start": [
+        0.0,
+        20.328,
+        40.656,
+        61.32,
+        81.456,
+        101.952,
+        122.088,
+        142.536,
+        163.152,
+        184.44
+      ],
+      "dur": [
+        20.328,
+        20.328,
+        20.664,
+        20.136,
+        20.496,
+        20.136,
+        20.448,
+        20.616,
+        21.288,
+        20.376
+      ],
+      "total": 204.816
+    },
+    "es": {
+      "src": "assets/audio/song-es.mp3",
+      "start": [
+        0.0,
+        20.136,
+        40.344,
+        60.84,
+        81.264,
+        101.28,
+        121.896,
+        142.32,
+        162.936,
+        182.784
+      ],
+      "dur": [
+        20.136,
+        20.208,
+        20.496,
+        20.424,
+        20.016,
+        20.616,
+        20.424,
+        20.616,
+        19.848,
+        20.448
+      ],
+      "total": 203.232
+    },
+    "zh": {
+      "src": "assets/audio/song-zh.mp3",
+      "start": [
+        0.0,
+        20.496,
+        41.064,
+        62.328,
+        82.344,
+        102.768,
+        122.832,
+        143.256,
+        163.56,
+        183.744
+      ],
+      "dur": [
+        20.496,
+        20.568,
+        21.264,
+        20.016,
+        20.424,
+        20.064,
+        20.424,
+        20.304,
+        20.184,
+        19.968
+      ],
+      "total": 203.712
+    }
+  },
   "scenes": [
     {
       "id": "cover",
@@ -213,7 +326,7 @@ window.STORY = {
       "sing": {
         "ko": "assets/audio/sing-ko-think.mp3",
         "en": "assets/audio/sing-en-think.mp3",
-        "es": "assets/audio/nar-es-think.mp3",
+        "es": "assets/audio/sing-es-think.mp3",
         "zh": "assets/audio/sing-zh-think.mp3"
       },
       "video": "assets/video/think.mp4",
@@ -227,8 +340,8 @@ window.STORY = {
           "“But tomorrow, I can have some again!”"
         ],
         "es": [
-          "El corazón le late fuerte, ¡qué pena!",
-          "“¡Mañana puedo comer otro poquito!”"
+          "Le da un poquito de pena,",
+          "“¡Mañana otra vez será!”"
         ],
         "zh": [
           "心里扑通扑通，有点舍不得。",
@@ -310,10 +423,10 @@ window.STORY = {
       "motion": "breathe",
       "ambient": "sparkle",
       "sing": {
-        "ko": "assets/audio/nar-ko-teeth.mp3",
-        "en": "assets/audio/nar-en-teeth.mp3",
-        "es": "assets/audio/nar-es-teeth.mp3",
-        "zh": "assets/audio/nar-zh-teeth.mp3"
+        "ko": "assets/audio/sing-ko-teeth.mp3",
+        "en": "assets/audio/sing-en-teeth.mp3",
+        "es": "assets/audio/sing-es-teeth.mp3",
+        "zh": "assets/audio/sing-zh-teeth.mp3"
       },
       "video": "assets/video/teeth.mp4",
       "lines": {
@@ -343,10 +456,10 @@ window.STORY = {
       "motion": "drift",
       "ambient": "sparkle",
       "sing": {
-        "ko": "assets/audio/nar-ko-bye.mp3",
-        "en": "assets/audio/nar-en-bye.mp3",
-        "es": "assets/audio/nar-es-bye.mp3",
-        "zh": "assets/audio/nar-zh-bye.mp3"
+        "ko": "assets/audio/sing-ko-bye.mp3",
+        "en": "assets/audio/sing-en-bye.mp3",
+        "es": "assets/audio/sing-es-bye.mp3",
+        "zh": "assets/audio/sing-zh-bye.mp3"
       },
       "video": "assets/video/bye.mp4",
       "ending": true,
