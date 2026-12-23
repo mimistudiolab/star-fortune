@@ -409,6 +409,7 @@ body[data-lang="zh"] .caption-inner{max-width:none; width:100%; padding:11px 12p
 .pill-full{font-size:12px; padding:0 11px; white-space:nowrap;}
 .mini-toggles{gap:5px;}
 .mini-toggles .chip{font-size:12px; padding:6px 10px; white-space:nowrap;}
+.caption-inner .line{text-wrap:balance;}
 body.singing .caption-inner{
   background:linear-gradient(180deg, rgba(12,8,28,.72), rgba(8,6,20,.90));
   border-color:rgba(255,214,150,.40);
@@ -419,6 +420,7 @@ body.singing .caption-inner .line{
   animation:none !important; opacity:.66; transform:none;
   transition:opacity .26s ease, transform .26s ease, filter .26s ease;
 }
+body.singing .scene[data-state="active"] .caption-inner .line.sing-now,
 body.singing .caption-inner .line.sing-now{
   opacity:1; transform:scale(1.05);
   filter:drop-shadow(0 0 16px rgba(255,196,90,.8));
