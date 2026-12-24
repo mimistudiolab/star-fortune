@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "brand": {
     "ko": "미미스튜디오랩",
     "en": "Mimi Studio Lab"
@@ -504,6 +504,55 @@
         "zh": "assets/leo/leo-15/cover.zh.mp3"
       },
       "gumroad": "https://mimistudiolab.gumroad.com/l/just-a-little-sweet-treat",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-16",
+      "num": 16,
+      "dir": "leo-16",
+      "badge": "WEATHER STORY",
+      "ko": {
+        "title": "비 오는 날 노란 우산",
+        "sub": "톡톡 빗소리, 무지개, 그리고 안전한 약속",
+        "lines": [
+          "톡톡톡, 비가 와요!",
+          "레오의 노란 우산!"
+        ]
+      },
+      "en": {
+        "title": "Rainy Day, Yellow Umbrella!",
+        "sub": "Pitter-patter rain, a rainbow, and a safe little promise",
+        "lines": [
+          "Pitter-patter, rain is here!",
+          "Leo's big yellow umbrella!"
+        ]
+      },
+      "es": {
+        "title": "¡Día de lluvia, paraguas amarillo!",
+        "sub": "Repiqueteo de lluvia, un arcoíris y una promesa segura",
+        "lines": [
+          "¡Toc, toc! ¡Está lloviendo!",
+          "¡El paraguas de Leo!"
+        ]
+      },
+      "zh": {
+        "title": "下雨天的黄色雨伞",
+        "sub": "滴答小雨声、彩虹和安全的约定",
+        "lines": [
+          "滴答滴答，下雨啦！",
+          "雷奥的黄色雨伞！"
+        ]
+      },
+      "cover": "assets/leo/leo-16/cover.webp",
+      "video": "assets/leo/leo-16/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-16/cover.ko.mp3",
+        "en": "assets/leo/leo-16/cover.en.mp3",
+        "es": "assets/leo/leo-16/cover.es.mp3",
+        "zh": "assets/leo/leo-16/cover.zh.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/rainy-day-yellow-umbrella",
       "priceUsd": 7.99,
       "freeKo": true
     }
