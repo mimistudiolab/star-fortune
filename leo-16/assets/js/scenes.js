@@ -131,7 +131,7 @@ window.STORY = {
           "엄마 손 꼭 잡고 걸어요."
         ],
         "en": [
-          "Step carefully round puddles!",
+          "Step around the puddles!",
           "Hold Mommy's paw tight!"
         ],
         "es": [
@@ -185,11 +185,11 @@ window.STORY = {
           "우산을 꼭 잡아요!"
         ],
         "en": [
-          "Whoosh! The wind is blowing!",
+          "Whoosh! The wind blows!",
           "Hold the umbrella tight!"
         ],
         "es": [
-          "¡Fiuuu! ¡Sopla mucho viento!",
+          "¡Fiuuu! ¡Sopla el viento!",
           "¡Sujeta bien el paraguas!"
         ],
         "zh": [
@@ -244,11 +244,11 @@ window.STORY = {
         ],
         "es": [
           "¡Milo está todo mojado!",
-          "“¡Compartamos!” Leo sonríe."
+          "“¡Compartamos!” dice Leo."
         ],
         "zh": [
           "米洛没有带雨伞。",
-          "“一起打吧！”雷奥笑着说。"
+          "“一起打吧！”雷奥笑了。"
         ]
       }
     },
