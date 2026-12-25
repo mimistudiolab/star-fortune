@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "brand": {
     "ko": "미미스튜디오랩",
     "en": "Mimi Studio Lab"
@@ -553,6 +553,55 @@
         "zh": "assets/leo/leo-16/cover.zh.mp3"
       },
       "gumroad": "https://mimistudiolab.gumroad.com/l/rainy-day-yellow-umbrella",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-17",
+      "num": 17,
+      "dir": "leo-17",
+      "badge": "BRAVERY STORY",
+      "ko": {
+        "title": "용기 내어 해 볼래!",
+        "sub": "넘어져도 다시, 실수해도 한 번 더!",
+        "lines": [
+          "오늘은 새 자전거!",
+          "용기 내어 해 볼래!"
+        ]
+      },
+      "en": {
+        "title": "I'll Be Brave and Try!",
+        "sub": "Fall down, get up — try one more time!",
+        "lines": [
+          "A shiny new bike today!",
+          "I'll be brave and try!"
+        ]
+      },
+      "es": {
+        "title": "¡Me armo de valor y lo intento!",
+        "sub": "Si me caigo, me levanto: ¡otra vez!",
+        "lines": [
+          "¡Hoy hay bici nueva!",
+          "¡Me armo de valor!"
+        ]
+      },
+      "zh": {
+        "title": "鼓起勇气试一试！",
+        "sub": "摔倒了再站起来，做错了再试一次！",
+        "lines": [
+          "今天有辆新自行车！",
+          "鼓起勇气试一试！"
+        ]
+      },
+      "cover": "assets/leo/leo-17/cover.webp",
+      "video": "assets/leo/leo-17/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-17/cover.ko.mp3",
+        "en": "assets/leo/leo-17/cover.en.mp3",
+        "es": "assets/leo/leo-17/cover.es.mp3",
+        "zh": "assets/leo/leo-17/cover.zh.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/brave-and-try-again",
       "priceUsd": 7.99,
       "freeKo": true
     }

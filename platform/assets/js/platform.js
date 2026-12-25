@@ -122,7 +122,7 @@
     var count = '<b>' + CAT.leo.length + '</b>' + L('편', ' stories');
     return '<section class="sec" data-cat="leo">' + secHead('LITTLE LEO · MOTION STORYBOOKS',
       L('레오 모션 동화', 'Little Leo Motion Storybooks'),
-      L('아기 사자 레오의 움직이는 동화 전 16편 · 1장면 바로 맛보기 · 국내 무료 전체 열람', 'Interactive motion storybooks with narration · preview a scene right here'),
+      L('아기 사자 레오의 움직이는 동화 전 17편 · 1장면 바로 맛보기 · 국내 무료 전체 열람', 'Interactive motion storybooks with narration · preview a scene right here'),
       count) + '<div class="grid leo-grid">' + cards + '</div></section>';
   }
   function coloringSectionHTML() {
