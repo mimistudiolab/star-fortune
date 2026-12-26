@@ -198,7 +198,7 @@
     // header
     ctx.fillStyle = pal.accent; ctx.font = font(17, 800, SANS);
     ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
-    ctx.fillText('MIMI STUDIO LAB · LEO HEALING STUDIO', 56, 62);
+    ctx.fillText('MM STUDIO LAB · LEO HEALING STUDIO', 56, 62);
     ctx.textAlign = 'right'; ctx.fillStyle = pal.sub; ctx.font = font(16, 600, SANS);
     ctx.fillText(dateLabel(), W - 56, 62);
 
@@ -243,7 +243,7 @@
 
     // footer
     ctx.fillStyle = pal.sub; ctx.font = font(15, 600, SANS); ctx.textAlign = 'left';
-    ctx.fillText('미미스튜디오랩 · Mimi Studio Lab', 56, 1160);
+    ctx.fillText('MM 스튜디오 랩 · MM Studio Lab', 56, 1160);
     ctx.textAlign = 'right';
     ctx.fillText('mimistudiolab.github.io/star-fortune/platform', W - 56, 1160);
   }
@@ -265,7 +265,7 @@
     ctx.fillStyle = rg; ctx.fillRect(0, 0, W, H);
 
     ctx.textAlign = 'left'; ctx.fillStyle = pal.accent; ctx.font = font(17, 800, SANS);
-    ctx.fillText('A GIFT CARD FROM MIMI STUDIO LAB', 56, 62);
+    ctx.fillText('A GIFT CARD FROM MM STUDIO LAB', 56, 62);
     ctx.textAlign = 'right'; ctx.fillStyle = pal.sub; ctx.font = font(16, 600, SANS);
     ctx.fillText(dateLabel(), W - 56, 62);
 
@@ -289,7 +289,7 @@
       ctx.fillText('— ' + (lang === 'ko' ? 'From. ' : 'From, ') + from, W / 2, 1040);
     }
     ctx.fillStyle = pal.sub; ctx.font = font(15, 600, SANS); ctx.textAlign = 'left';
-    ctx.fillText('미미스튜디오랩 · Mimi Studio Lab', 56, 1160);
+    ctx.fillText('MM 스튜디오 랩 · MM Studio Lab', 56, 1160);
     ctx.textAlign = 'right';
     ctx.fillText('mimistudiolab.github.io/star-fortune/platform', W - 56, 1160);
   }
@@ -449,7 +449,7 @@
         if (!blob) return;
         var file = new File([blob], 'mimi-leo-card.png', { type: 'image/png' });
         if (navigator.canShare && navigator.canShare({ files: [file] })) {
-          navigator.share({ files: [file], title: 'Mimi Studio Lab · Leo Card', text: lang === 'ko' ? '오늘의 레오 힐링 카드' : 'A healing Leo card for today' })
+          navigator.share({ files: [file], title: 'MM Studio Lab · Leo Card', text: lang === 'ko' ? '오늘의 레오 힐링 카드' : 'A healing Leo card for today' })
             .then(function () { $('#stMsg').textContent = t.shared; })
             .catch(function () {});
         } else {

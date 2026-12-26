@@ -1,4 +1,4 @@
-# 미미스튜디오랩 콘텐츠 플랫폼 (Mimi Studio Lab — Content Platform)
+# MM 스튜디오 랩 콘텐츠 플랫폼 (MM Studio Lab — Content Platform)
 
 `mimistudiolab.github.io` (repo: `mimistudiolab/star-fortune`) 안의 `/platform/` 웹앱입니다.
 한·영 통합 허브, 국내 전용(원화), 글로벌 영문(달러) 세 가지 화면이 **하나의 카탈로그 JSON**(`assets/data/catalog.json`)을 공유합니다.
@@ -92,5 +92,5 @@ platform/
 
 ## 브랜드 표기
 
-모든 화면·카탈로그에는 `미미스튜디오랩` / `Mimi Studio Lab` 만 사용합니다. (실명·소속 없음)
+모든 화면·카탈로그에는 `MM 스튜디오 랩` / `MM Studio Lab` 만 사용합니다. (실명·소속 없음)
 전자책 표지 중 실명이 들어 있던 2종(그록봇·마음의 퇴근 시간)은 플랫폼용 썸네일에서 브랜드 표기로 정리했습니다.

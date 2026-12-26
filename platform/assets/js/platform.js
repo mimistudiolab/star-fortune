@@ -1,5 +1,5 @@
 /* ============================================================
-   Mimi Studio Lab — Content Platform (hub / kr / en)
+   MM Studio Lab — Content Platform (hub / kr / en)
    - catalog.json 한 곳에서 카탈로그를 불러와 세 뷰를 렌더링
    - 레오 12편 이후 추가: catalog.json 의 leo 배열에 한 줄만 추가
    ============================================================ */
