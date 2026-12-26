@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "brand": {
     "ko": "미미스튜디오랩",
     "en": "Mimi Studio Lab"
@@ -602,6 +602,55 @@
         "zh": "assets/leo/leo-17/cover.zh.mp3"
       },
       "gumroad": "https://mimistudiolab.gumroad.com/l/brave-and-try-again",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-18",
+      "num": 18,
+      "dir": "leo-18",
+      "badge": "GREEN EARTH STORY",
+      "ko": {
+        "title": "지구를 지키는 작은 손",
+        "sub": "물도 아끼고 불도 끄고, 작은 실천!",
+        "lines": [
+          "물 아끼고 불 끄고,",
+          "지구를 지켜요!"
+        ]
+      },
+      "en": {
+        "title": "Little Hands, Green Earth!",
+        "sub": "Save water, switch off lights — small steps!",
+        "lines": [
+          "Save water, lights off —",
+          "let's love our Earth!"
+        ]
+      },
+      "es": {
+        "title": "¡Mis manitas cuidan la Tierra!",
+        "sub": "¡Ahorro agua y luz, paso a pasito!",
+        "lines": [
+          "¡Agua y luz al ahorro!",
+          "¡Cuido mi Tierra!"
+        ]
+      },
+      "zh": {
+        "title": "守护地球的小小手",
+        "sub": "节约用水，随手关灯，小小行动！",
+        "lines": [
+          "节约用水关好灯，",
+          "一起爱护地球！"
+        ]
+      },
+      "cover": "assets/leo/leo-18/cover.webp",
+      "video": "assets/leo/leo-18/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-18/cover.ko.mp3",
+        "en": "assets/leo/leo-18/cover.en.mp3",
+        "es": "assets/leo/leo-18/cover.es.mp3",
+        "zh": "assets/leo/leo-18/cover.zh.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/little-hands-green-earth",
       "priceUsd": 7.99,
       "freeKo": true
     }
