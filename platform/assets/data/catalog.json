@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "brand": {
     "ko": "MM 스튜디오 랩",
     "en": "MM Studio Lab"
@@ -651,6 +651,55 @@
         "zh": "assets/leo/leo-18/cover.zh.mp3"
       },
       "gumroad": "https://mimistudiolab.gumroad.com/l/little-hands-green-earth",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-19",
+      "num": 19,
+      "dir": "leo-19",
+      "badge": "FAMILY LOVE STORY",
+      "ko": {
+        "title": "사랑해 엄마, 사랑해 아빠",
+        "sub": "엄마 아빠가 최고야, 사랑을 전해요!",
+        "lines": [
+          "사랑해 엄마, 사랑해 아빠!",
+          "우리 가족이 최고야!"
+        ]
+      },
+      "en": {
+        "title": "I Love You, Mommy! I Love You, Daddy!",
+        "sub": "Mommy and Daddy, I love you so!",
+        "lines": [
+          "Mommy, Daddy, I love you!",
+          "My family is the best!"
+        ]
+      },
+      "es": {
+        "title": "¡Te quiero, mamá! ¡Te quiero, papá!",
+        "sub": "¡Mamá y papá, los quiero mucho!",
+        "lines": [
+          "¡Mamá, papá, los quiero!",
+          "¡Mi familia es lo mejor!"
+        ]
+      },
+      "zh": {
+        "title": "爱你，妈妈！爱你，爸爸！",
+        "sub": "爸爸妈妈，我爱你们！",
+        "lines": [
+          "妈妈爸爸，我爱你们！",
+          "我家最棒啦！"
+        ]
+      },
+      "cover": "assets/leo/leo-19/cover.webp",
+      "video": "assets/leo/leo-19/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-19/cover.ko.mp3",
+        "en": "assets/leo/leo-19/cover.en.mp3",
+        "es": "assets/leo/leo-19/cover.es.mp3",
+        "zh": "assets/leo/leo-19/cover.zh.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/love-you-mommy-daddy",
       "priceUsd": 7.99,
       "freeKo": true
     }
