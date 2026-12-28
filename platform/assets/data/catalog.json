@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "brand": {
     "ko": "MM 스튜디오 랩",
     "en": "MM Studio Lab"
@@ -700,6 +700,55 @@
         "zh": "assets/leo/leo-19/cover.zh.mp3"
       },
       "gumroad": "https://mimistudiolab.gumroad.com/l/love-you-mommy-daddy",
+      "priceUsd": 7.99,
+      "freeKo": true
+    },
+    {
+      "id": "leo-20",
+      "num": 20,
+      "dir": "leo-20",
+      "badge": "BIRTHDAY STORY",
+      "ko": {
+        "title": "생일 축하해, 레오!",
+        "sub": "네 살 생일, 친구들과 함께!",
+        "lines": [
+          "생일 축하해, 레오!",
+          "오늘은 내 생일!"
+        ]
+      },
+      "en": {
+        "title": "Happy Birthday, Leo!",
+        "sub": "Happy fourth birthday, Leo!",
+        "lines": [
+          "Happy Birthday, Leo!",
+          "Today is my big day!"
+        ]
+      },
+      "es": {
+        "title": "¡Feliz cumpleaños, Leo!",
+        "sub": "¡Feliz cuarto cumpleaños!",
+        "lines": [
+          "¡Feliz cumpleaños, Leo!",
+          "¡Hoy es mi gran día!"
+        ]
+      },
+      "zh": {
+        "title": "生日快乐，雷奥！",
+        "sub": "四岁生日，和朋友们一起！",
+        "lines": [
+          "生日快乐，雷奥！",
+          "今天是我的生日！"
+        ]
+      },
+      "cover": "assets/leo/leo-20/cover.webp",
+      "video": "assets/leo/leo-20/cover.mp4",
+      "audio": {
+        "ko": "assets/leo/leo-20/cover.ko.mp3",
+        "en": "assets/leo/leo-20/cover.en.mp3",
+        "es": "assets/leo/leo-20/cover.es.mp3",
+        "zh": "assets/leo/leo-20/cover.zh.mp3"
+      },
+      "gumroad": "https://mimistudiolab.gumroad.com/l/happy-birthday-leo",
       "priceUsd": 7.99,
       "freeKo": true
     }
