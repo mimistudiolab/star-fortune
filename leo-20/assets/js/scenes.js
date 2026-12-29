@@ -286,6 +286,7 @@ window.STORY = {
       "audio": "assets/audio/nar-{lang}-bye.mp3",
       "motion": "drift",
       "ambient": "sparkle",
+      "video": "assets/video/bye.mp4",
       "ending": true,
       "lines": {
         "ko": [
